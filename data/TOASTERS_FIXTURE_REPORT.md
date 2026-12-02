@@ -1,18 +1,18 @@
 # 🍞 Disgruntled Toasters — Fixture Command Center
 
-Updated (UTC): 2026-11-27T12:17:31.642217+00:00
-**Next unfinished GW:** 12 · **Squad snapshot:** GW11
+Updated (UTC): 2026-12-02T15:07:51.039377+00:00
+**Next unfinished GW:** 13 · **Squad snapshot:** GW13
 
 ## Six-gameweek fixture watch
 
 | GW | Deadline (UTC) | Blank teams | Double teams | Toasters affected |
 |---|---|---|---|---|
-| 12 | 2026-11-27T18:30:00Z | — | — | — |
 | 13 | 2026-12-01T18:30:00Z | — | — | — |
 | 14 | 2026-12-05T11:00:00Z | — | — | — |
 | 15 | 2026-12-12T13:30:00Z | — | — | — |
 | 16 | 2026-12-19T11:00:00Z | — | — | — |
 | 17 | 2026-12-26T11:00:00Z | — | — | — |
+| 18 | 2026-12-29T18:00:00Z | — | — | — |
 
 ## Fixture changes since previous run
 
