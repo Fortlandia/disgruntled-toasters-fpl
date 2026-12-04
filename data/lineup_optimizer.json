@@ -1,5 +1,5 @@
 {
-  "gameweek": 13,
+  "gameweek": 14,
   "squad_source_gameweek": 13,
   "methodology": "Formation optimization using five-week heuristic scouting scores. Not projected FPL points. Players excluded from the rankings due to availability or minimum minutes are not considered. Results require manual review.",
   "recommended_lineup": {
@@ -15,9 +15,9 @@
         "minutes": 1170,
         "form": 4.2,
         "xgi_per90": 0.0,
-        "average_fixture_difficulty": 3.2,
+        "average_fixture_difficulty": 2.8,
         "fixtures_evaluated": 5,
-        "score": 14.0,
+        "score": 14.8,
         "already_owned": true,
         "club_full": true
       },
@@ -31,9 +31,9 @@
         "minutes": 1071,
         "form": 3.5,
         "xgi_per90": 0.45,
-        "average_fixture_difficulty": 2.8,
+        "average_fixture_difficulty": 2.6,
         "fixtures_evaluated": 5,
-        "score": 15.63,
+        "score": 16.03,
         "already_owned": true,
         "club_full": false
       },
@@ -47,9 +47,9 @@
         "minutes": 1170,
         "form": 4.0,
         "xgi_per90": 0.1,
-        "average_fixture_difficulty": 2.8,
+        "average_fixture_difficulty": 3.0,
         "fixtures_evaluated": 5,
-        "score": 14.88,
+        "score": 14.48,
         "already_owned": true,
         "club_full": false
       },
@@ -63,9 +63,9 @@
         "minutes": 946,
         "form": 3.0,
         "xgi_per90": 0.13,
-        "average_fixture_difficulty": 3.2,
+        "average_fixture_difficulty": 3.4,
         "fixtures_evaluated": 5,
-        "score": 12.27,
+        "score": 11.87,
         "already_owned": true,
         "club_full": false
       },
@@ -79,9 +79,9 @@
         "minutes": 841,
         "form": 7.0,
         "xgi_per90": 0.47,
-        "average_fixture_difficulty": 2.8,
+        "average_fixture_difficulty": 3.0,
         "fixtures_evaluated": 5,
-        "score": 22.76,
+        "score": 22.36,
         "already_owned": true,
         "club_full": false
       },
@@ -95,9 +95,9 @@
         "minutes": 1048,
         "form": 5.5,
         "xgi_per90": 0.63,
-        "average_fixture_difficulty": 3.2,
+        "average_fixture_difficulty": 2.8,
         "fixtures_evaluated": 5,
-        "score": 19.74,
+        "score": 20.54,
         "already_owned": true,
         "club_full": true
       },
@@ -111,9 +111,9 @@
         "minutes": 1150,
         "form": 4.8,
         "xgi_per90": 0.53,
-        "average_fixture_difficulty": 2.8,
+        "average_fixture_difficulty": 2.6,
         "fixtures_evaluated": 5,
-        "score": 18.65,
+        "score": 19.05,
         "already_owned": true,
         "club_full": false
       },
@@ -127,9 +127,9 @@
         "minutes": 1071,
         "form": 4.2,
         "xgi_per90": 0.12,
-        "average_fixture_difficulty": 3.2,
+        "average_fixture_difficulty": 2.8,
         "fixtures_evaluated": 5,
-        "score": 14.61,
+        "score": 15.41,
         "already_owned": true,
         "club_full": false
       },
@@ -143,9 +143,9 @@
         "minutes": 1089,
         "form": 6.0,
         "xgi_per90": 0.58,
-        "average_fixture_difficulty": 3.2,
+        "average_fixture_difficulty": 2.8,
         "fixtures_evaluated": 5,
-        "score": 20.48,
+        "score": 21.28,
         "already_owned": true,
         "club_full": true
       },
@@ -175,14 +175,14 @@
         "minutes": 949,
         "form": 4.2,
         "xgi_per90": 0.49,
-        "average_fixture_difficulty": 2.8,
+        "average_fixture_difficulty": 3.0,
         "fixtures_evaluated": 5,
-        "score": 17.27,
+        "score": 16.87,
         "already_owned": true,
         "club_full": false
       }
     ],
-    "score": 190.17
+    "score": 192.57
   },
   "bench": [
     {
@@ -211,9 +211,9 @@
       "minutes": 911,
       "form": 2.5,
       "xgi_per90": 0.07,
-      "average_fixture_difficulty": 3.0,
+      "average_fixture_difficulty": 2.8,
       "fixtures_evaluated": 5,
-      "score": 11.35,
+      "score": 11.75,
       "already_owned": true,
       "club_full": false
     },
@@ -227,9 +227,9 @@
       "minutes": 1144,
       "form": 1.5,
       "xgi_per90": 0.18,
-      "average_fixture_difficulty": 3.0,
+      "average_fixture_difficulty": 3.2,
       "fixtures_evaluated": 5,
-      "score": 9.88,
+      "score": 9.48,
       "already_owned": true,
       "club_full": false
     },
@@ -243,9 +243,9 @@
       "minutes": 1149,
       "form": 2.8,
       "xgi_per90": 0.0,
-      "average_fixture_difficulty": 3.0,
+      "average_fixture_difficulty": 2.8,
       "fixtures_evaluated": 5,
-      "score": 11.6,
+      "score": 12.0,
       "already_owned": true,
       "club_full": false
     }
@@ -260,9 +260,9 @@
     "minutes": 841,
     "form": 7.0,
     "xgi_per90": 0.47,
-    "average_fixture_difficulty": 2.8,
+    "average_fixture_difficulty": 3.0,
     "fixtures_evaluated": 5,
-    "score": 22.76,
+    "score": 22.36,
     "already_owned": true,
     "club_full": false
   },
@@ -276,9 +276,9 @@
     "minutes": 1089,
     "form": 6.0,
     "xgi_per90": 0.58,
-    "average_fixture_difficulty": 3.2,
+    "average_fixture_difficulty": 2.8,
     "fixtures_evaluated": 5,
-    "score": 20.48,
+    "score": 21.28,
     "already_owned": true,
     "club_full": true
   }
