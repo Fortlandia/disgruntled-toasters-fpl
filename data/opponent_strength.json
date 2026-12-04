@@ -1,147 +1,147 @@
 {
   "gameweek": 13,
   "methodology": "Experimental opponent-strength adjustment using season goals scored/conceded, six-match shrinkage toward league averages, and capped multipliers. Not backtested. Does not replace the baseline projections.",
-  "league_average_goals_per_team_match": 1.4,
+  "league_average_goals_per_team_match": 1.377,
   "team_strength": {
     "Arsenal": {
       "position": 1,
-      "attack_goals_per_match": 1.522,
-      "conceded_goals_per_match": 0.967,
-      "attack_index": 1.087,
-      "defensive_vulnerability_index": 0.69
+      "attack_goals_per_match": 1.487,
+      "conceded_goals_per_match": 0.961,
+      "attack_index": 1.08,
+      "defensive_vulnerability_index": 0.698
     },
     "Man City": {
       "position": 2,
-      "attack_goals_per_match": 1.8,
-      "conceded_goals_per_match": 1.356,
-      "attack_index": 1.286,
-      "defensive_vulnerability_index": 0.968
-    },
-    "Brighton": {
-      "position": 3,
-      "attack_goals_per_match": 1.911,
-      "conceded_goals_per_match": 1.022,
-      "attack_index": 1.365,
-      "defensive_vulnerability_index": 0.73
+      "attack_goals_per_match": 1.803,
+      "conceded_goals_per_match": 1.277,
+      "attack_index": 1.31,
+      "defensive_vulnerability_index": 0.927
     },
     "Liverpool": {
+      "position": 3,
+      "attack_goals_per_match": 1.54,
+      "conceded_goals_per_match": 1.066,
+      "attack_index": 1.118,
+      "defensive_vulnerability_index": 0.774
+    },
+    "Brighton": {
       "position": 4,
-      "attack_goals_per_match": 1.522,
-      "conceded_goals_per_match": 1.078,
-      "attack_index": 1.087,
-      "defensive_vulnerability_index": 0.77
+      "attack_goals_per_match": 1.803,
+      "conceded_goals_per_match": 0.961,
+      "attack_index": 1.31,
+      "defensive_vulnerability_index": 0.698
     },
     "Bournemouth": {
       "position": 5,
-      "attack_goals_per_match": 1.578,
-      "conceded_goals_per_match": 1.3,
-      "attack_index": 1.127,
-      "defensive_vulnerability_index": 0.929
+      "attack_goals_per_match": 1.487,
+      "conceded_goals_per_match": 1.224,
+      "attack_index": 1.08,
+      "defensive_vulnerability_index": 0.889
     },
     "Brentford": {
       "position": 6,
-      "attack_goals_per_match": 1.8,
-      "conceded_goals_per_match": 1.078,
-      "attack_index": 1.286,
-      "defensive_vulnerability_index": 0.77
+      "attack_goals_per_match": 1.751,
+      "conceded_goals_per_match": 1.066,
+      "attack_index": 1.271,
+      "defensive_vulnerability_index": 0.774
     },
     "Leeds": {
       "position": 7,
-      "attack_goals_per_match": 1.411,
-      "conceded_goals_per_match": 0.967,
-      "attack_index": 1.008,
-      "defensive_vulnerability_index": 0.69
+      "attack_goals_per_match": 1.33,
+      "conceded_goals_per_match": 1.014,
+      "attack_index": 0.966,
+      "defensive_vulnerability_index": 0.736
     },
     "Spurs": {
       "position": 8,
-      "attack_goals_per_match": 1.244,
-      "conceded_goals_per_match": 1.078,
+      "attack_goals_per_match": 1.224,
+      "conceded_goals_per_match": 1.066,
       "attack_index": 0.889,
-      "defensive_vulnerability_index": 0.77
-    },
-    "Hull City": {
-      "position": 9,
-      "attack_goals_per_match": 1.356,
-      "conceded_goals_per_match": 1.189,
-      "attack_index": 0.968,
-      "defensive_vulnerability_index": 0.849
-    },
-    "Everton": {
-      "position": 10,
-      "attack_goals_per_match": 1.189,
-      "conceded_goals_per_match": 1.3,
-      "attack_index": 0.849,
-      "defensive_vulnerability_index": 0.929
+      "defensive_vulnerability_index": 0.774
     },
     "Chelsea": {
-      "position": 11,
-      "attack_goals_per_match": 1.689,
-      "conceded_goals_per_match": 1.744,
-      "attack_index": 1.206,
-      "defensive_vulnerability_index": 1.246
+      "position": 9,
+      "attack_goals_per_match": 1.698,
+      "conceded_goals_per_match": 1.698,
+      "attack_index": 1.233,
+      "defensive_vulnerability_index": 1.233
     },
     "Newcastle": {
-      "position": 12,
-      "attack_goals_per_match": 1.356,
-      "conceded_goals_per_match": 1.467,
-      "attack_index": 0.968,
-      "defensive_vulnerability_index": 1.048
+      "position": 10,
+      "attack_goals_per_match": 1.382,
+      "conceded_goals_per_match": 1.435,
+      "attack_index": 1.004,
+      "defensive_vulnerability_index": 1.042
+    },
+    "Hull City": {
+      "position": 11,
+      "attack_goals_per_match": 1.33,
+      "conceded_goals_per_match": 1.172,
+      "attack_index": 0.966,
+      "defensive_vulnerability_index": 0.851
     },
     "Aston Villa": {
+      "position": 12,
+      "attack_goals_per_match": 1.382,
+      "conceded_goals_per_match": 1.487,
+      "attack_index": 1.004,
+      "defensive_vulnerability_index": 1.08
+    },
+    "Everton": {
       "position": 13,
-      "attack_goals_per_match": 1.356,
-      "conceded_goals_per_match": 1.522,
-      "attack_index": 0.968,
-      "defensive_vulnerability_index": 1.087
-    },
-    "Nott'm Forest": {
-      "position": 14,
-      "attack_goals_per_match": 1.133,
-      "conceded_goals_per_match": 1.411,
-      "attack_index": 0.81,
-      "defensive_vulnerability_index": 1.008
-    },
-    "Ipswich Town": {
-      "position": 15,
-      "attack_goals_per_match": 1.411,
-      "conceded_goals_per_match": 1.8,
-      "attack_index": 1.008,
-      "defensive_vulnerability_index": 1.286
+      "attack_goals_per_match": 1.172,
+      "conceded_goals_per_match": 1.33,
+      "attack_index": 0.851,
+      "defensive_vulnerability_index": 0.966
     },
     "Coventry City": {
-      "position": 16,
-      "attack_goals_per_match": 1.189,
-      "conceded_goals_per_match": 1.8,
-      "attack_index": 0.849,
-      "defensive_vulnerability_index": 1.286
+      "position": 14,
+      "attack_goals_per_match": 1.224,
+      "conceded_goals_per_match": 1.698,
+      "attack_index": 0.889,
+      "defensive_vulnerability_index": 1.233
+    },
+    "Nott'm Forest": {
+      "position": 15,
+      "attack_goals_per_match": 1.119,
+      "conceded_goals_per_match": 1.382,
+      "attack_index": 0.813,
+      "defensive_vulnerability_index": 1.004
     },
     "Fulham": {
+      "position": 16,
+      "attack_goals_per_match": 1.119,
+      "conceded_goals_per_match": 1.277,
+      "attack_index": 0.813,
+      "defensive_vulnerability_index": 0.927
+    },
+    "Ipswich Town": {
       "position": 17,
-      "attack_goals_per_match": 1.133,
-      "conceded_goals_per_match": 1.3,
-      "attack_index": 0.81,
-      "defensive_vulnerability_index": 0.929
+      "attack_goals_per_match": 1.33,
+      "conceded_goals_per_match": 1.803,
+      "attack_index": 0.966,
+      "defensive_vulnerability_index": 1.31
     },
     "Sunderland": {
       "position": 18,
-      "attack_goals_per_match": 0.911,
-      "conceded_goals_per_match": 1.522,
-      "attack_index": 0.651,
-      "defensive_vulnerability_index": 1.087
+      "attack_goals_per_match": 0.909,
+      "conceded_goals_per_match": 1.54,
+      "attack_index": 0.66,
+      "defensive_vulnerability_index": 1.118
     },
     "Man Utd": {
       "position": 19,
-      "attack_goals_per_match": 1.244,
-      "conceded_goals_per_match": 1.967,
+      "attack_goals_per_match": 1.224,
+      "conceded_goals_per_match": 1.961,
       "attack_index": 0.889,
-      "defensive_vulnerability_index": 1.405
+      "defensive_vulnerability_index": 1.424
     },
     "Crystal Palace": {
       "position": 20,
-      "attack_goals_per_match": 1.244,
-      "conceded_goals_per_match": 2.133,
+      "attack_goals_per_match": 1.224,
+      "conceded_goals_per_match": 2.119,
       "attack_index": 0.889,
-      "defensive_vulnerability_index": 1.524
+      "defensive_vulnerability_index": 1.539
     }
   },
   "my_players": [
@@ -160,11 +160,11 @@
       "projected_points": 4.61,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 4.75,
-      "opponent_adjustment": 0.14,
+      "strength_adjusted_points": 4.8,
+      "opponent_adjustment": 0.19,
       "opponent_league_position": 18,
-      "opponent_attack_index": 0.651,
-      "opponent_defensive_vulnerability_index": 1.087
+      "opponent_attack_index": 0.66,
+      "opponent_defensive_vulnerability_index": 1.118
     },
     {
       "id": 40,
@@ -185,7 +185,7 @@
       "opponent_adjustment": 0.38,
       "opponent_league_position": 20,
       "opponent_attack_index": 0.889,
-      "opponent_defensive_vulnerability_index": 1.524
+      "opponent_defensive_vulnerability_index": 1.539
     },
     {
       "id": 411,
@@ -205,8 +205,8 @@
       "strength_adjusted_points": 4.67,
       "opponent_adjustment": -0.45,
       "opponent_league_position": 7,
-      "opponent_attack_index": 1.008,
-      "opponent_defensive_vulnerability_index": 0.69
+      "opponent_attack_index": 0.966,
+      "opponent_defensive_vulnerability_index": 0.736
     },
     {
       "id": 356,
@@ -223,11 +223,11 @@
       "projected_points": 4.21,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 4.39,
-      "opponent_adjustment": 0.18,
+      "strength_adjusted_points": 4.4,
+      "opponent_adjustment": 0.19,
       "opponent_league_position": 18,
-      "opponent_attack_index": 0.651,
-      "opponent_defensive_vulnerability_index": 1.087
+      "opponent_attack_index": 0.66,
+      "opponent_defensive_vulnerability_index": 1.118
     },
     {
       "id": 173,
@@ -244,11 +244,11 @@
       "projected_points": 4.03,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 4.15,
-      "opponent_adjustment": 0.12,
-      "opponent_league_position": 15,
-      "opponent_attack_index": 1.008,
-      "opponent_defensive_vulnerability_index": 1.286
+      "strength_adjusted_points": 4.17,
+      "opponent_adjustment": 0.14,
+      "opponent_league_position": 17,
+      "opponent_attack_index": 0.966,
+      "opponent_defensive_vulnerability_index": 1.31
     },
     {
       "id": 68,
@@ -267,9 +267,9 @@
       "news": "",
       "strength_adjusted_points": 4.14,
       "opponent_adjustment": -0.4,
-      "opponent_league_position": 3,
-      "opponent_attack_index": 1.365,
-      "opponent_defensive_vulnerability_index": 0.73
+      "opponent_league_position": 4,
+      "opponent_attack_index": 1.31,
+      "opponent_defensive_vulnerability_index": 0.698
     },
     {
       "id": 469,
@@ -288,9 +288,9 @@
       "news": "",
       "strength_adjusted_points": 4.11,
       "opponent_adjustment": -0.06,
-      "opponent_league_position": 9,
-      "opponent_attack_index": 0.968,
-      "opponent_defensive_vulnerability_index": 0.849
+      "opponent_league_position": 11,
+      "opponent_attack_index": 0.966,
+      "opponent_defensive_vulnerability_index": 0.851
     },
     {
       "id": 115,
@@ -310,8 +310,8 @@
       "strength_adjusted_points": 4.04,
       "opponent_adjustment": -0.1,
       "opponent_league_position": 5,
-      "opponent_attack_index": 1.127,
-      "opponent_defensive_vulnerability_index": 0.929
+      "opponent_attack_index": 1.08,
+      "opponent_defensive_vulnerability_index": 0.889
     },
     {
       "id": 124,
@@ -328,11 +328,11 @@
       "projected_points": 4.08,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 3.98,
-      "opponent_adjustment": -0.1,
+      "strength_adjusted_points": 3.92,
+      "opponent_adjustment": -0.16,
       "opponent_league_position": 5,
-      "opponent_attack_index": 1.127,
-      "opponent_defensive_vulnerability_index": 0.929
+      "opponent_attack_index": 1.08,
+      "opponent_defensive_vulnerability_index": 0.889
     },
     {
       "id": 79,
@@ -351,9 +351,9 @@
       "news": "",
       "strength_adjusted_points": 3.49,
       "opponent_adjustment": -0.34,
-      "opponent_league_position": 3,
-      "opponent_attack_index": 1.365,
-      "opponent_defensive_vulnerability_index": 0.73
+      "opponent_league_position": 4,
+      "opponent_attack_index": 1.31,
+      "opponent_defensive_vulnerability_index": 0.698
     },
     {
       "id": 166,
@@ -370,18 +370,18 @@
       "projected_points": 3.42,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 3.34,
-      "opponent_adjustment": -0.08,
-      "opponent_league_position": 10,
-      "opponent_attack_index": 0.849,
-      "opponent_defensive_vulnerability_index": 0.929
+      "strength_adjusted_points": 3.38,
+      "opponent_adjustment": -0.04,
+      "opponent_league_position": 13,
+      "opponent_attack_index": 0.851,
+      "opponent_defensive_vulnerability_index": 0.966
     },
     {
       "id": 31,
       "name": "Konsa",
       "club": "Arsenal",
       "position": 2,
-      "price": 4.9,
+      "price": 4.8,
       "opponent": "Brentford",
       "home": false,
       "difficulty": 4,
@@ -394,8 +394,8 @@
       "strength_adjusted_points": 2.86,
       "opponent_adjustment": -0.18,
       "opponent_league_position": 6,
-      "opponent_attack_index": 1.286,
-      "opponent_defensive_vulnerability_index": 0.77
+      "opponent_attack_index": 1.271,
+      "opponent_defensive_vulnerability_index": 0.774
     },
     {
       "id": 57,
@@ -414,9 +414,9 @@
       "news": "",
       "strength_adjusted_points": 2.72,
       "opponent_adjustment": -0.18,
-      "opponent_league_position": 3,
-      "opponent_attack_index": 1.365,
-      "opponent_defensive_vulnerability_index": 0.73
+      "opponent_league_position": 4,
+      "opponent_attack_index": 1.31,
+      "opponent_defensive_vulnerability_index": 0.698
     },
     {
       "id": 1,
@@ -436,8 +436,8 @@
       "strength_adjusted_points": 2.53,
       "opponent_adjustment": -0.16,
       "opponent_league_position": 6,
-      "opponent_attack_index": 1.286,
-      "opponent_defensive_vulnerability_index": 0.77
+      "opponent_attack_index": 1.271,
+      "opponent_defensive_vulnerability_index": 0.774
     },
     {
       "id": 98,
@@ -457,32 +457,11 @@
       "strength_adjusted_points": 2.39,
       "opponent_adjustment": -0.23,
       "opponent_league_position": 1,
-      "opponent_attack_index": 1.087,
-      "opponent_defensive_vulnerability_index": 0.69
+      "opponent_attack_index": 1.08,
+      "opponent_defensive_vulnerability_index": 0.698
     }
   ],
   "top_players": [
-    {
-      "id": 601,
-      "name": "Williams-Barnett",
-      "club": "Spurs",
-      "position": 3,
-      "price": 4.4,
-      "opponent": "Fulham",
-      "home": true,
-      "difficulty": 2,
-      "expected_minutes": 90,
-      "xg90": 0.801,
-      "xa90": 0.445,
-      "projected_points": 8.54,
-      "status": "a",
-      "news": "",
-      "strength_adjusted_points": 8.33,
-      "opponent_adjustment": -0.21,
-      "opponent_league_position": 17,
-      "opponent_attack_index": 0.81,
-      "opponent_defensive_vulnerability_index": 0.929
-    },
     {
       "id": 320,
       "name": "Akpom",
@@ -498,11 +477,11 @@
       "projected_points": 5.92,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 6.44,
-      "opponent_adjustment": 0.52,
-      "opponent_league_position": 16,
-      "opponent_attack_index": 0.849,
-      "opponent_defensive_vulnerability_index": 1.286
+      "strength_adjusted_points": 6.4,
+      "opponent_adjustment": 0.48,
+      "opponent_league_position": 14,
+      "opponent_attack_index": 0.889,
+      "opponent_defensive_vulnerability_index": 1.233
     },
     {
       "id": 170,
@@ -523,7 +502,7 @@
       "opponent_adjustment": 0.47,
       "opponent_league_position": 20,
       "opponent_attack_index": 0.889,
-      "opponent_defensive_vulnerability_index": 1.524
+      "opponent_defensive_vulnerability_index": 1.539
     },
     {
       "id": 123,
@@ -540,11 +519,53 @@
       "projected_points": 5.88,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 5.73,
-      "opponent_adjustment": -0.15,
+      "strength_adjusted_points": 5.65,
+      "opponent_adjustment": -0.23,
       "opponent_league_position": 5,
-      "opponent_attack_index": 1.127,
-      "opponent_defensive_vulnerability_index": 0.929
+      "opponent_attack_index": 1.08,
+      "opponent_defensive_vulnerability_index": 0.889
+    },
+    {
+      "id": 601,
+      "name": "Williams-Barnett",
+      "club": "Spurs",
+      "position": 3,
+      "price": 4.4,
+      "opponent": "Fulham",
+      "home": true,
+      "difficulty": 2,
+      "expected_minutes": 90,
+      "xg90": 0.418,
+      "xa90": 0.239,
+      "projected_points": 5.67,
+      "status": "a",
+      "news": "",
+      "strength_adjusted_points": 5.53,
+      "opponent_adjustment": -0.14,
+      "opponent_league_position": 16,
+      "opponent_attack_index": 0.813,
+      "opponent_defensive_vulnerability_index": 0.927
+    },
+    {
+      "id": 369,
+      "name": "Ngumoha",
+      "club": "Liverpool",
+      "position": 3,
+      "price": 5.7,
+      "opponent": "Sunderland",
+      "home": true,
+      "difficulty": 2,
+      "expected_minutes": 90,
+      "xg90": 0.241,
+      "xa90": 0.424,
+      "projected_points": 5.29,
+      "status": "a",
+      "news": "",
+      "strength_adjusted_points": 5.51,
+      "opponent_adjustment": 0.22,
+      "opponent_league_position": 18,
+      "opponent_attack_index": 0.66,
+      "opponent_defensive_vulnerability_index": 1.118
     },
     {
       "id": 568,
@@ -565,28 +586,7 @@
       "opponent_adjustment": 0.44,
       "opponent_league_position": 20,
       "opponent_attack_index": 0.889,
-      "opponent_defensive_vulnerability_index": 1.524
-    },
-    {
-      "id": 369,
-      "name": "Ngumoha",
-      "club": "Liverpool",
-      "position": 3,
-      "price": 5.7,
-      "opponent": "Sunderland",
-      "home": true,
-      "difficulty": 2,
-      "expected_minutes": 90,
-      "xg90": 0.241,
-      "xa90": 0.424,
-      "projected_points": 5.29,
-      "status": "a",
-      "news": "",
-      "strength_adjusted_points": 5.45,
-      "opponent_adjustment": 0.16,
-      "opponent_league_position": 18,
-      "opponent_attack_index": 0.651,
-      "opponent_defensive_vulnerability_index": 1.087
+      "opponent_defensive_vulnerability_index": 1.539
     },
     {
       "id": 100,
@@ -606,8 +606,8 @@
       "strength_adjusted_points": 5.41,
       "opponent_adjustment": -0.52,
       "opponent_league_position": 1,
-      "opponent_attack_index": 1.087,
-      "opponent_defensive_vulnerability_index": 0.69
+      "opponent_attack_index": 1.08,
+      "opponent_defensive_vulnerability_index": 0.698
     },
     {
       "id": 480,
@@ -626,9 +626,9 @@
       "news": "",
       "strength_adjusted_points": 5.38,
       "opponent_adjustment": -0.3,
-      "opponent_league_position": 9,
-      "opponent_attack_index": 0.968,
-      "opponent_defensive_vulnerability_index": 0.849
+      "opponent_league_position": 11,
+      "opponent_attack_index": 0.966,
+      "opponent_defensive_vulnerability_index": 0.851
     },
     {
       "id": 453,
@@ -649,7 +649,7 @@
       "opponent_adjustment": 0.42,
       "opponent_league_position": 19,
       "opponent_attack_index": 0.889,
-      "opponent_defensive_vulnerability_index": 1.405
+      "opponent_defensive_vulnerability_index": 1.424
     },
     {
       "id": 77,
@@ -668,30 +668,9 @@
       "news": "",
       "strength_adjusted_points": 5.22,
       "opponent_adjustment": -0.5,
-      "opponent_league_position": 3,
-      "opponent_attack_index": 1.365,
-      "opponent_defensive_vulnerability_index": 0.73
-    },
-    {
-      "id": 427,
-      "name": "Mbeumo",
-      "club": "Man Utd",
-      "position": 3,
-      "price": 7.7,
-      "opponent": "Newcastle",
-      "home": false,
-      "difficulty": 3,
-      "expected_minutes": 90,
-      "xg90": 0.466,
-      "xa90": 0.193,
-      "projected_points": 4.99,
-      "status": "a",
-      "news": "",
-      "strength_adjusted_points": 5.07,
-      "opponent_adjustment": 0.08,
-      "opponent_league_position": 12,
-      "opponent_attack_index": 0.968,
-      "opponent_defensive_vulnerability_index": 1.048
+      "opponent_league_position": 4,
+      "opponent_attack_index": 1.31,
+      "opponent_defensive_vulnerability_index": 0.698
     },
     {
       "id": 379,
@@ -708,74 +687,32 @@
       "projected_points": 4.92,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 5.07,
-      "opponent_adjustment": 0.15,
+      "strength_adjusted_points": 5.12,
+      "opponent_adjustment": 0.2,
       "opponent_league_position": 18,
-      "opponent_attack_index": 0.651,
-      "opponent_defensive_vulnerability_index": 1.087
+      "opponent_attack_index": 0.66,
+      "opponent_defensive_vulnerability_index": 1.118
     },
     {
-      "id": 112,
-      "name": "Van Hecke",
-      "club": "Spurs",
-      "position": 2,
-      "price": 5.3,
-      "opponent": "Fulham",
-      "home": true,
-      "difficulty": 2,
+      "id": 427,
+      "name": "Mbeumo",
+      "club": "Man Utd",
+      "position": 3,
+      "price": 7.7,
+      "opponent": "Newcastle",
+      "home": false,
+      "difficulty": 3,
       "expected_minutes": 90,
-      "xg90": 0.149,
-      "xa90": 0.073,
+      "xg90": 0.466,
+      "xa90": 0.193,
       "projected_points": 4.99,
       "status": "a",
       "news": "",
       "strength_adjusted_points": 5.06,
       "opponent_adjustment": 0.07,
-      "opponent_league_position": 17,
-      "opponent_attack_index": 0.81,
-      "opponent_defensive_vulnerability_index": 0.929
-    },
-    {
-      "id": 426,
-      "name": "B.Fernandes",
-      "club": "Man Utd",
-      "position": 3,
-      "price": 11.6,
-      "opponent": "Newcastle",
-      "home": false,
-      "difficulty": 3,
-      "expected_minutes": 90,
-      "xg90": 0.384,
-      "xa90": 0.219,
-      "projected_points": 4.92,
-      "status": "a",
-      "news": "",
-      "strength_adjusted_points": 5.0,
-      "opponent_adjustment": 0.08,
-      "opponent_league_position": 12,
-      "opponent_attack_index": 0.968,
-      "opponent_defensive_vulnerability_index": 1.048
-    },
-    {
-      "id": 249,
-      "name": "Barry",
-      "club": "Everton",
-      "position": 4,
-      "price": 5.7,
-      "opponent": "Aston Villa",
-      "home": false,
-      "difficulty": 3,
-      "expected_minutes": 83.8,
-      "xg90": 0.696,
-      "xa90": 0.041,
-      "projected_points": 4.82,
-      "status": "a",
-      "news": "",
-      "strength_adjusted_points": 4.97,
-      "opponent_adjustment": 0.15,
-      "opponent_league_position": 13,
-      "opponent_attack_index": 0.968,
-      "opponent_defensive_vulnerability_index": 1.087
+      "opponent_league_position": 10,
+      "opponent_attack_index": 1.004,
+      "opponent_defensive_vulnerability_index": 1.042
     },
     {
       "id": 366,
@@ -792,32 +729,95 @@
       "projected_points": 4.8,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 4.95,
-      "opponent_adjustment": 0.15,
+      "strength_adjusted_points": 5.0,
+      "opponent_adjustment": 0.2,
       "opponent_league_position": 18,
-      "opponent_attack_index": 0.651,
-      "opponent_defensive_vulnerability_index": 1.087
+      "opponent_attack_index": 0.66,
+      "opponent_defensive_vulnerability_index": 1.118
     },
     {
-      "id": 640,
-      "name": "Flemming",
-      "club": "Ipswich Town",
-      "position": 4,
-      "price": 5.5,
-      "opponent": "Coventry City",
+      "id": 426,
+      "name": "B.Fernandes",
+      "club": "Man Utd",
+      "position": 3,
+      "price": 11.6,
+      "opponent": "Newcastle",
       "home": false,
-      "difficulty": 2,
+      "difficulty": 3,
       "expected_minutes": 90,
-      "xg90": 0.622,
-      "xa90": 0.013,
-      "projected_points": 4.54,
+      "xg90": 0.384,
+      "xa90": 0.219,
+      "projected_points": 4.92,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 4.94,
-      "opponent_adjustment": 0.4,
-      "opponent_league_position": 16,
-      "opponent_attack_index": 0.849,
-      "opponent_defensive_vulnerability_index": 1.286
+      "strength_adjusted_points": 4.99,
+      "opponent_adjustment": 0.07,
+      "opponent_league_position": 10,
+      "opponent_attack_index": 1.004,
+      "opponent_defensive_vulnerability_index": 1.042
+    },
+    {
+      "id": 387,
+      "name": "O'Reilly",
+      "club": "Man City",
+      "position": 2,
+      "price": 6.2,
+      "opponent": "Leeds",
+      "home": true,
+      "difficulty": 3,
+      "expected_minutes": 90,
+      "xg90": 0.293,
+      "xa90": 0.131,
+      "projected_points": 5.09,
+      "status": "a",
+      "news": "",
+      "strength_adjusted_points": 4.95,
+      "opponent_adjustment": -0.14,
+      "opponent_league_position": 7,
+      "opponent_attack_index": 0.966,
+      "opponent_defensive_vulnerability_index": 0.736
+    },
+    {
+      "id": 249,
+      "name": "Barry",
+      "club": "Everton",
+      "position": 4,
+      "price": 5.7,
+      "opponent": "Aston Villa",
+      "home": false,
+      "difficulty": 3,
+      "expected_minutes": 83.8,
+      "xg90": 0.696,
+      "xa90": 0.041,
+      "projected_points": 4.82,
+      "status": "a",
+      "news": "",
+      "strength_adjusted_points": 4.95,
+      "opponent_adjustment": 0.13,
+      "opponent_league_position": 12,
+      "opponent_attack_index": 1.004,
+      "opponent_defensive_vulnerability_index": 1.08
+    },
+    {
+      "id": 627,
+      "name": "Barcola",
+      "club": "Liverpool",
+      "position": 3,
+      "price": 8.1,
+      "opponent": "Sunderland",
+      "home": true,
+      "difficulty": 2,
+      "expected_minutes": 83.3,
+      "xg90": 0.337,
+      "xa90": 0.197,
+      "projected_points": 4.75,
+      "status": "a",
+      "news": "",
+      "strength_adjusted_points": 4.95,
+      "opponent_adjustment": 0.2,
+      "opponent_league_position": 18,
+      "opponent_attack_index": 0.66,
+      "opponent_defensive_vulnerability_index": 1.118
     },
     {
       "id": 398,
@@ -837,71 +837,29 @@
       "strength_adjusted_points": 4.93,
       "opponent_adjustment": -0.47,
       "opponent_league_position": 7,
-      "opponent_attack_index": 1.008,
-      "opponent_defensive_vulnerability_index": 0.69
+      "opponent_attack_index": 0.966,
+      "opponent_defensive_vulnerability_index": 0.736
     },
     {
-      "id": 387,
-      "name": "O'Reilly",
-      "club": "Man City",
-      "position": 2,
-      "price": 6.2,
-      "opponent": "Leeds",
-      "home": true,
-      "difficulty": 3,
-      "expected_minutes": 90,
-      "xg90": 0.293,
-      "xa90": 0.131,
-      "projected_points": 5.09,
-      "status": "a",
-      "news": "",
-      "strength_adjusted_points": 4.93,
-      "opponent_adjustment": -0.16,
-      "opponent_league_position": 7,
-      "opponent_attack_index": 1.008,
-      "opponent_defensive_vulnerability_index": 0.69
-    },
-    {
-      "id": 627,
-      "name": "Barcola",
-      "club": "Liverpool",
-      "position": 3,
-      "price": 8.1,
-      "opponent": "Sunderland",
-      "home": true,
-      "difficulty": 2,
-      "expected_minutes": 83.3,
-      "xg90": 0.337,
-      "xa90": 0.197,
-      "projected_points": 4.75,
-      "status": "a",
-      "news": "",
-      "strength_adjusted_points": 4.89,
-      "opponent_adjustment": 0.14,
-      "opponent_league_position": 18,
-      "opponent_attack_index": 0.651,
-      "opponent_defensive_vulnerability_index": 1.087
-    },
-    {
-      "id": 305,
-      "name": "Davis",
+      "id": 640,
+      "name": "Flemming",
       "club": "Ipswich Town",
-      "position": 2,
-      "price": 4.0,
+      "position": 4,
+      "price": 5.5,
       "opponent": "Coventry City",
       "home": false,
       "difficulty": 2,
-      "expected_minutes": 89.4,
-      "xg90": 0.14,
-      "xa90": 0.058,
-      "projected_points": 4.64,
+      "expected_minutes": 90,
+      "xg90": 0.622,
+      "xa90": 0.013,
+      "projected_points": 4.54,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 4.87,
-      "opponent_adjustment": 0.23,
-      "opponent_league_position": 16,
-      "opponent_attack_index": 0.849,
-      "opponent_defensive_vulnerability_index": 1.286
+      "strength_adjusted_points": 4.91,
+      "opponent_adjustment": 0.37,
+      "opponent_league_position": 14,
+      "opponent_attack_index": 0.889,
+      "opponent_defensive_vulnerability_index": 1.233
     },
     {
       "id": 490,
@@ -920,9 +878,72 @@
       "news": "",
       "strength_adjusted_points": 4.85,
       "opponent_adjustment": -0.27,
-      "opponent_league_position": 9,
-      "opponent_attack_index": 0.968,
-      "opponent_defensive_vulnerability_index": 0.849
+      "opponent_league_position": 11,
+      "opponent_attack_index": 0.966,
+      "opponent_defensive_vulnerability_index": 0.851
+    },
+    {
+      "id": 305,
+      "name": "Davis",
+      "club": "Ipswich Town",
+      "position": 2,
+      "price": 4.0,
+      "opponent": "Coventry City",
+      "home": false,
+      "difficulty": 2,
+      "expected_minutes": 89.4,
+      "xg90": 0.14,
+      "xa90": 0.058,
+      "projected_points": 4.64,
+      "status": "a",
+      "news": "",
+      "strength_adjusted_points": 4.84,
+      "opponent_adjustment": 0.2,
+      "opponent_league_position": 14,
+      "opponent_attack_index": 0.889,
+      "opponent_defensive_vulnerability_index": 1.233
+    },
+    {
+      "id": 112,
+      "name": "Van Hecke",
+      "club": "Spurs",
+      "position": 2,
+      "price": 5.3,
+      "opponent": "Fulham",
+      "home": true,
+      "difficulty": 2,
+      "expected_minutes": 86.5,
+      "xg90": 0.145,
+      "xa90": 0.071,
+      "projected_points": 4.76,
+      "status": "a",
+      "news": "",
+      "strength_adjusted_points": 4.83,
+      "opponent_adjustment": 0.07,
+      "opponent_league_position": 16,
+      "opponent_attack_index": 0.813,
+      "opponent_defensive_vulnerability_index": 0.927
+    },
+    {
+      "id": 368,
+      "name": "Szoboszlai",
+      "club": "Liverpool",
+      "position": 3,
+      "price": 6.8,
+      "opponent": "Sunderland",
+      "home": true,
+      "difficulty": 2,
+      "expected_minutes": 84.1,
+      "xg90": 0.229,
+      "xa90": 0.243,
+      "projected_points": 4.61,
+      "status": "a",
+      "news": "",
+      "strength_adjusted_points": 4.8,
+      "opponent_adjustment": 0.19,
+      "opponent_league_position": 18,
+      "opponent_attack_index": 0.66,
+      "opponent_defensive_vulnerability_index": 1.118
     },
     {
       "id": 617,
@@ -941,30 +962,30 @@
       "news": "",
       "strength_adjusted_points": 4.78,
       "opponent_adjustment": 0.01,
-      "opponent_league_position": 14,
-      "opponent_attack_index": 0.81,
-      "opponent_defensive_vulnerability_index": 1.008
+      "opponent_league_position": 15,
+      "opponent_attack_index": 0.813,
+      "opponent_defensive_vulnerability_index": 1.004
     },
     {
-      "id": 368,
-      "name": "Szoboszlai",
-      "club": "Liverpool",
-      "position": 3,
-      "price": 6.8,
-      "opponent": "Sunderland",
+      "id": 656,
+      "name": "Mfuni",
+      "club": "Coventry City",
+      "position": 2,
+      "price": 4.0,
+      "opponent": "Ipswich Town",
       "home": true,
       "difficulty": 2,
-      "expected_minutes": 84.1,
-      "xg90": 0.229,
-      "xa90": 0.243,
-      "projected_points": 4.61,
+      "expected_minutes": 90,
+      "xg90": 0.095,
+      "xa90": 0.064,
+      "projected_points": 4.56,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 4.75,
-      "opponent_adjustment": 0.14,
-      "opponent_league_position": 18,
-      "opponent_attack_index": 0.651,
-      "opponent_defensive_vulnerability_index": 1.087
+      "strength_adjusted_points": 4.72,
+      "opponent_adjustment": 0.16,
+      "opponent_league_position": 17,
+      "opponent_attack_index": 0.966,
+      "opponent_defensive_vulnerability_index": 1.31
     },
     {
       "id": 157,
@@ -985,49 +1006,7 @@
       "opponent_adjustment": 0.38,
       "opponent_league_position": 20,
       "opponent_attack_index": 0.889,
-      "opponent_defensive_vulnerability_index": 1.524
-    },
-    {
-      "id": 499,
-      "name": "Pedro Porro",
-      "club": "Spurs",
-      "position": 2,
-      "price": 5.3,
-      "opponent": "Fulham",
-      "home": true,
-      "difficulty": 2,
-      "expected_minutes": 84.4,
-      "xg90": 0.119,
-      "xa90": 0.128,
-      "projected_points": 4.64,
-      "status": "a",
-      "news": "",
-      "strength_adjusted_points": 4.71,
-      "opponent_adjustment": 0.07,
-      "opponent_league_position": 17,
-      "opponent_attack_index": 0.81,
-      "opponent_defensive_vulnerability_index": 0.929
-    },
-    {
-      "id": 656,
-      "name": "Mfuni",
-      "club": "Coventry City",
-      "position": 2,
-      "price": 4.0,
-      "opponent": "Ipswich Town",
-      "home": true,
-      "difficulty": 2,
-      "expected_minutes": 90,
-      "xg90": 0.095,
-      "xa90": 0.064,
-      "projected_points": 4.56,
-      "status": "a",
-      "news": "",
-      "strength_adjusted_points": 4.7,
-      "opponent_adjustment": 0.14,
-      "opponent_league_position": 15,
-      "opponent_attack_index": 1.008,
-      "opponent_defensive_vulnerability_index": 1.286
+      "opponent_defensive_vulnerability_index": 1.539
     },
     {
       "id": 40,
@@ -1048,7 +1027,7 @@
       "opponent_adjustment": 0.38,
       "opponent_league_position": 20,
       "opponent_attack_index": 0.889,
-      "opponent_defensive_vulnerability_index": 1.524
+      "opponent_defensive_vulnerability_index": 1.539
     },
     {
       "id": 411,
@@ -1068,8 +1047,8 @@
       "strength_adjusted_points": 4.67,
       "opponent_adjustment": -0.45,
       "opponent_league_position": 7,
-      "opponent_attack_index": 1.008,
-      "opponent_defensive_vulnerability_index": 0.69
+      "opponent_attack_index": 0.966,
+      "opponent_defensive_vulnerability_index": 0.736
     },
     {
       "id": 224,
@@ -1086,11 +1065,11 @@
       "projected_points": 4.28,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 4.65,
-      "opponent_adjustment": 0.37,
-      "opponent_league_position": 11,
-      "opponent_attack_index": 1.206,
-      "opponent_defensive_vulnerability_index": 1.246
+      "strength_adjusted_points": 4.63,
+      "opponent_adjustment": 0.35,
+      "opponent_league_position": 9,
+      "opponent_attack_index": 1.233,
+      "opponent_defensive_vulnerability_index": 1.233
     },
     {
       "id": 313,
@@ -1107,11 +1086,11 @@
       "projected_points": 4.27,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 4.64,
-      "opponent_adjustment": 0.37,
-      "opponent_league_position": 16,
-      "opponent_attack_index": 0.849,
-      "opponent_defensive_vulnerability_index": 1.286
+      "strength_adjusted_points": 4.62,
+      "opponent_adjustment": 0.35,
+      "opponent_league_position": 14,
+      "opponent_attack_index": 0.889,
+      "opponent_defensive_vulnerability_index": 1.233
     },
     {
       "id": 579,
@@ -1128,11 +1107,11 @@
       "projected_points": 4.39,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 4.57,
-      "opponent_adjustment": 0.18,
+      "strength_adjusted_points": 4.59,
+      "opponent_adjustment": 0.2,
       "opponent_league_position": 18,
-      "opponent_attack_index": 0.651,
-      "opponent_defensive_vulnerability_index": 1.087
+      "opponent_attack_index": 0.66,
+      "opponent_defensive_vulnerability_index": 1.118
     },
     {
       "id": 183,
@@ -1151,9 +1130,30 @@
       "news": "",
       "strength_adjusted_points": 4.56,
       "opponent_adjustment": 0.37,
-      "opponent_league_position": 15,
-      "opponent_attack_index": 1.008,
-      "opponent_defensive_vulnerability_index": 1.286
+      "opponent_league_position": 17,
+      "opponent_attack_index": 0.966,
+      "opponent_defensive_vulnerability_index": 1.31
+    },
+    {
+      "id": 502,
+      "name": "Robertson",
+      "club": "Spurs",
+      "position": 2,
+      "price": 4.3,
+      "opponent": "Fulham",
+      "home": true,
+      "difficulty": 2,
+      "expected_minutes": 86.9,
+      "xg90": 0.031,
+      "xa90": 0.227,
+      "projected_points": 4.49,
+      "status": "a",
+      "news": "",
+      "strength_adjusted_points": 4.55,
+      "opponent_adjustment": 0.06,
+      "opponent_league_position": 16,
+      "opponent_attack_index": 0.813,
+      "opponent_defensive_vulnerability_index": 0.927
     },
     {
       "id": 78,
@@ -1172,9 +1172,9 @@
       "news": "",
       "strength_adjusted_points": 4.49,
       "opponent_adjustment": -0.43,
-      "opponent_league_position": 3,
-      "opponent_attack_index": 1.365,
-      "opponent_defensive_vulnerability_index": 0.73
+      "opponent_league_position": 4,
+      "opponent_attack_index": 1.31,
+      "opponent_defensive_vulnerability_index": 0.698
     },
     {
       "id": 201,
@@ -1193,51 +1193,9 @@
       "news": "",
       "strength_adjusted_points": 4.48,
       "opponent_adjustment": -0.07,
-      "opponent_league_position": 9,
-      "opponent_attack_index": 0.968,
-      "opponent_defensive_vulnerability_index": 0.849
-    },
-    {
-      "id": 502,
-      "name": "Robertson",
-      "club": "Spurs",
-      "position": 2,
-      "price": 4.3,
-      "opponent": "Fulham",
-      "home": true,
-      "difficulty": 2,
-      "expected_minutes": 85.0,
-      "xg90": 0.032,
-      "xa90": 0.232,
-      "projected_points": 4.38,
-      "status": "a",
-      "news": "",
-      "strength_adjusted_points": 4.45,
-      "opponent_adjustment": 0.07,
-      "opponent_league_position": 17,
-      "opponent_attack_index": 0.81,
-      "opponent_defensive_vulnerability_index": 0.929
-    },
-    {
-      "id": 430,
-      "name": "Mount",
-      "club": "Man Utd",
-      "position": 3,
-      "price": 5.4,
-      "opponent": "Newcastle",
-      "home": false,
-      "difficulty": 3,
-      "expected_minutes": 90,
-      "xg90": 0.432,
-      "xa90": 0.083,
-      "projected_points": 4.34,
-      "status": "a",
-      "news": "",
-      "strength_adjusted_points": 4.41,
-      "opponent_adjustment": 0.07,
-      "opponent_league_position": 12,
-      "opponent_attack_index": 0.968,
-      "opponent_defensive_vulnerability_index": 1.048
+      "opponent_league_position": 11,
+      "opponent_attack_index": 0.966,
+      "opponent_defensive_vulnerability_index": 0.851
     },
     {
       "id": 472,
@@ -1254,11 +1212,32 @@
       "projected_points": 4.46,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 4.39,
-      "opponent_adjustment": -0.07,
-      "opponent_league_position": 9,
-      "opponent_attack_index": 0.968,
-      "opponent_defensive_vulnerability_index": 0.849
+      "strength_adjusted_points": 4.4,
+      "opponent_adjustment": -0.06,
+      "opponent_league_position": 11,
+      "opponent_attack_index": 0.966,
+      "opponent_defensive_vulnerability_index": 0.851
+    },
+    {
+      "id": 430,
+      "name": "Mount",
+      "club": "Man Utd",
+      "position": 3,
+      "price": 5.4,
+      "opponent": "Newcastle",
+      "home": false,
+      "difficulty": 3,
+      "expected_minutes": 90,
+      "xg90": 0.432,
+      "xa90": 0.083,
+      "projected_points": 4.34,
+      "status": "a",
+      "news": "",
+      "strength_adjusted_points": 4.4,
+      "opponent_adjustment": 0.06,
+      "opponent_league_position": 10,
+      "opponent_attack_index": 1.004,
+      "opponent_defensive_vulnerability_index": 1.042
     },
     {
       "id": 356,
@@ -1275,11 +1254,11 @@
       "projected_points": 4.21,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 4.39,
-      "opponent_adjustment": 0.18,
+      "strength_adjusted_points": 4.4,
+      "opponent_adjustment": 0.19,
       "opponent_league_position": 18,
-      "opponent_attack_index": 0.651,
-      "opponent_defensive_vulnerability_index": 1.087
+      "opponent_attack_index": 0.66,
+      "opponent_defensive_vulnerability_index": 1.118
     },
     {
       "id": 362,
@@ -1296,11 +1275,11 @@
       "projected_points": 4.18,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 4.36,
-      "opponent_adjustment": 0.18,
+      "strength_adjusted_points": 4.37,
+      "opponent_adjustment": 0.19,
       "opponent_league_position": 18,
-      "opponent_attack_index": 0.651,
-      "opponent_defensive_vulnerability_index": 1.087
+      "opponent_attack_index": 0.66,
+      "opponent_defensive_vulnerability_index": 1.118
     },
     {
       "id": 271,
@@ -1312,16 +1291,58 @@
       "home": false,
       "difficulty": 3,
       "expected_minutes": 90,
-      "xg90": 0.604,
-      "xa90": 0.02,
-      "projected_points": 4.62,
+      "xg90": 0.555,
+      "xa90": 0.027,
+      "projected_points": 4.72,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 4.25,
+      "strength_adjusted_points": 4.35,
       "opponent_adjustment": -0.37,
       "opponent_league_position": 8,
       "opponent_attack_index": 0.889,
-      "opponent_defensive_vulnerability_index": 0.77
+      "opponent_defensive_vulnerability_index": 0.774
+    },
+    {
+      "id": 499,
+      "name": "Pedro Porro",
+      "club": "Spurs",
+      "position": 2,
+      "price": 5.3,
+      "opponent": "Fulham",
+      "home": true,
+      "difficulty": 2,
+      "expected_minutes": 77.8,
+      "xg90": 0.118,
+      "xa90": 0.125,
+      "projected_points": 4.28,
+      "status": "a",
+      "news": "",
+      "strength_adjusted_points": 4.34,
+      "opponent_adjustment": 0.06,
+      "opponent_league_position": 16,
+      "opponent_attack_index": 0.813,
+      "opponent_defensive_vulnerability_index": 0.927
+    },
+    {
+      "id": 45,
+      "name": "McGinn",
+      "club": "Aston Villa",
+      "position": 3,
+      "price": 5.5,
+      "opponent": "Everton",
+      "home": true,
+      "difficulty": 3,
+      "expected_minutes": 89.7,
+      "xg90": 0.313,
+      "xa90": 0.132,
+      "projected_points": 4.21,
+      "status": "a",
+      "news": "",
+      "strength_adjusted_points": 4.16,
+      "opponent_adjustment": -0.05,
+      "opponent_league_position": 13,
+      "opponent_attack_index": 0.851,
+      "opponent_defensive_vulnerability_index": 0.966
     },
     {
       "id": 68,
@@ -1340,30 +1361,9 @@
       "news": "",
       "strength_adjusted_points": 4.14,
       "opponent_adjustment": -0.4,
-      "opponent_league_position": 3,
-      "opponent_attack_index": 1.365,
-      "opponent_defensive_vulnerability_index": 0.73
-    },
-    {
-      "id": 45,
-      "name": "McGinn",
-      "club": "Aston Villa",
-      "position": 3,
-      "price": 5.5,
-      "opponent": "Everton",
-      "home": true,
-      "difficulty": 3,
-      "expected_minutes": 89.7,
-      "xg90": 0.313,
-      "xa90": 0.132,
-      "projected_points": 4.21,
-      "status": "a",
-      "news": "",
-      "strength_adjusted_points": 4.11,
-      "opponent_adjustment": -0.1,
-      "opponent_league_position": 10,
-      "opponent_attack_index": 0.849,
-      "opponent_defensive_vulnerability_index": 0.929
+      "opponent_league_position": 4,
+      "opponent_attack_index": 1.31,
+      "opponent_defensive_vulnerability_index": 0.698
     },
     {
       "id": 469,
@@ -1382,9 +1382,9 @@
       "news": "",
       "strength_adjusted_points": 4.11,
       "opponent_adjustment": -0.06,
-      "opponent_league_position": 9,
-      "opponent_attack_index": 0.968,
-      "opponent_defensive_vulnerability_index": 0.849
+      "opponent_league_position": 11,
+      "opponent_attack_index": 0.966,
+      "opponent_defensive_vulnerability_index": 0.851
     },
     {
       "id": 115,
@@ -1404,8 +1404,8 @@
       "strength_adjusted_points": 4.04,
       "opponent_adjustment": -0.1,
       "opponent_league_position": 5,
-      "opponent_attack_index": 1.127,
-      "opponent_defensive_vulnerability_index": 0.929
+      "opponent_attack_index": 1.08,
+      "opponent_defensive_vulnerability_index": 0.889
     },
     {
       "id": 474,
@@ -1424,9 +1424,9 @@
       "news": "",
       "strength_adjusted_points": 4.03,
       "opponent_adjustment": -0.06,
-      "opponent_league_position": 9,
-      "opponent_attack_index": 0.968,
-      "opponent_defensive_vulnerability_index": 0.849
+      "opponent_league_position": 11,
+      "opponent_attack_index": 0.966,
+      "opponent_defensive_vulnerability_index": 0.851
     },
     {
       "id": 124,
@@ -1443,11 +1443,11 @@
       "projected_points": 4.08,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 3.98,
-      "opponent_adjustment": -0.1,
+      "strength_adjusted_points": 3.92,
+      "opponent_adjustment": -0.16,
       "opponent_league_position": 5,
-      "opponent_attack_index": 1.127,
-      "opponent_defensive_vulnerability_index": 0.929
+      "opponent_attack_index": 1.08,
+      "opponent_defensive_vulnerability_index": 0.889
     },
     {
       "id": 399,
@@ -1467,8 +1467,8 @@
       "strength_adjusted_points": 3.82,
       "opponent_adjustment": -0.37,
       "opponent_league_position": 7,
-      "opponent_attack_index": 1.008,
-      "opponent_defensive_vulnerability_index": 0.69
+      "opponent_attack_index": 0.966,
+      "opponent_defensive_vulnerability_index": 0.736
     },
     {
       "id": 17,
@@ -1488,8 +1488,8 @@
       "strength_adjusted_points": 3.8,
       "opponent_adjustment": -0.33,
       "opponent_league_position": 6,
-      "opponent_attack_index": 1.286,
-      "opponent_defensive_vulnerability_index": 0.77
+      "opponent_attack_index": 1.271,
+      "opponent_defensive_vulnerability_index": 0.774
     },
     {
       "id": 14,
@@ -1506,11 +1506,11 @@
       "projected_points": 4.1,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 3.77,
-      "opponent_adjustment": -0.33,
+      "strength_adjusted_points": 3.78,
+      "opponent_adjustment": -0.32,
       "opponent_league_position": 6,
-      "opponent_attack_index": 1.286,
-      "opponent_defensive_vulnerability_index": 0.77
+      "opponent_attack_index": 1.271,
+      "opponent_defensive_vulnerability_index": 0.774
     }
   ]
 }

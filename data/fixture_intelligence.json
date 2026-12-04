@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-03T17:17:50.835497+00:00",
+  "generated_utc": "2026-12-04T09:40:20.139932+00:00",
   "source": "Official FPL API via fetch_fpl.py; optional manually maintained football_calendar.json",
   "current_gameweek": 13,
   "squad_source_gameweek": 13,
@@ -23,7 +23,7 @@
               "opponent": "Brentford",
               "home": false,
               "kickoff": "2026-12-02T20:15:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": [
@@ -42,7 +42,7 @@
               "opponent": "Everton",
               "home": true,
               "kickoff": "2026-12-02T20:15:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": [
@@ -60,7 +60,7 @@
               "opponent": "Brighton",
               "home": true,
               "kickoff": "2026-12-02T20:15:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": [
@@ -80,7 +80,7 @@
               "opponent": "Arsenal",
               "home": true,
               "kickoff": "2026-12-02T20:15:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": [
@@ -98,7 +98,7 @@
               "opponent": "Bournemouth",
               "home": false,
               "kickoff": "2026-12-02T20:15:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": [
@@ -117,7 +117,7 @@
               "opponent": "Crystal Palace",
               "home": true,
               "kickoff": "2026-12-02T19:30:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": [
@@ -135,7 +135,7 @@
               "opponent": "Ipswich Town",
               "home": true,
               "kickoff": "2026-12-01T20:00:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": [
@@ -153,7 +153,7 @@
               "opponent": "Chelsea",
               "home": false,
               "kickoff": "2026-12-02T19:30:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": []
@@ -169,7 +169,7 @@
               "opponent": "Aston Villa",
               "home": false,
               "kickoff": "2026-12-02T20:15:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": []
@@ -185,7 +185,7 @@
               "opponent": "Spurs",
               "home": false,
               "kickoff": "2026-12-03T20:00:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": []
@@ -201,7 +201,7 @@
               "opponent": "Nott'm Forest",
               "home": true,
               "kickoff": "2026-12-02T19:30:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": []
@@ -217,7 +217,7 @@
               "opponent": "Coventry City",
               "home": false,
               "kickoff": "2026-12-01T20:00:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": []
@@ -233,7 +233,7 @@
               "opponent": "Man City",
               "home": false,
               "kickoff": "2026-12-02T19:30:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": []
@@ -249,7 +249,7 @@
               "opponent": "Sunderland",
               "home": true,
               "kickoff": "2026-12-02T19:30:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": [
@@ -268,7 +268,7 @@
               "opponent": "Leeds",
               "home": true,
               "kickoff": "2026-12-02T19:30:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": [
@@ -286,7 +286,7 @@
               "opponent": "Newcastle",
               "home": false,
               "kickoff": "2026-12-02T20:15:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": []
@@ -302,7 +302,7 @@
               "opponent": "Man Utd",
               "home": true,
               "kickoff": "2026-12-02T20:15:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": []
@@ -318,7 +318,7 @@
               "opponent": "Hull City",
               "home": false,
               "kickoff": "2026-12-02T19:30:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": [
@@ -336,7 +336,7 @@
               "opponent": "Fulham",
               "home": true,
               "kickoff": "2026-12-03T20:00:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": []
@@ -352,7 +352,7 @@
               "opponent": "Liverpool",
               "home": false,
               "kickoff": "2026-12-02T19:30:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": []

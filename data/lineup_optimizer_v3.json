@@ -21,9 +21,9 @@
         "news": "",
         "strength_adjusted_points": 2.72,
         "opponent_adjustment": -0.18,
-        "opponent_league_position": 3,
-        "opponent_attack_index": 1.365,
-        "opponent_defensive_vulnerability_index": 0.73
+        "opponent_league_position": 4,
+        "opponent_attack_index": 1.31,
+        "opponent_defensive_vulnerability_index": 0.698
       },
       {
         "id": 356,
@@ -40,11 +40,11 @@
         "projected_points": 4.21,
         "status": "a",
         "news": "",
-        "strength_adjusted_points": 4.39,
-        "opponent_adjustment": 0.18,
+        "strength_adjusted_points": 4.4,
+        "opponent_adjustment": 0.19,
         "opponent_league_position": 18,
-        "opponent_attack_index": 0.651,
-        "opponent_defensive_vulnerability_index": 1.087
+        "opponent_attack_index": 0.66,
+        "opponent_defensive_vulnerability_index": 1.118
       },
       {
         "id": 173,
@@ -61,11 +61,11 @@
         "projected_points": 4.03,
         "status": "a",
         "news": "",
-        "strength_adjusted_points": 4.15,
-        "opponent_adjustment": 0.12,
-        "opponent_league_position": 15,
-        "opponent_attack_index": 1.008,
-        "opponent_defensive_vulnerability_index": 1.286
+        "strength_adjusted_points": 4.17,
+        "opponent_adjustment": 0.14,
+        "opponent_league_position": 17,
+        "opponent_attack_index": 0.966,
+        "opponent_defensive_vulnerability_index": 1.31
       },
       {
         "id": 469,
@@ -84,9 +84,9 @@
         "news": "",
         "strength_adjusted_points": 4.11,
         "opponent_adjustment": -0.06,
-        "opponent_league_position": 9,
-        "opponent_attack_index": 0.968,
-        "opponent_defensive_vulnerability_index": 0.849
+        "opponent_league_position": 11,
+        "opponent_attack_index": 0.966,
+        "opponent_defensive_vulnerability_index": 0.851
       },
       {
         "id": 115,
@@ -106,8 +106,8 @@
         "strength_adjusted_points": 4.04,
         "opponent_adjustment": -0.1,
         "opponent_league_position": 5,
-        "opponent_attack_index": 1.127,
-        "opponent_defensive_vulnerability_index": 0.929
+        "opponent_attack_index": 1.08,
+        "opponent_defensive_vulnerability_index": 0.889
       },
       {
         "id": 368,
@@ -124,11 +124,11 @@
         "projected_points": 4.61,
         "status": "a",
         "news": "",
-        "strength_adjusted_points": 4.75,
-        "opponent_adjustment": 0.14,
+        "strength_adjusted_points": 4.8,
+        "opponent_adjustment": 0.19,
         "opponent_league_position": 18,
-        "opponent_attack_index": 0.651,
-        "opponent_defensive_vulnerability_index": 1.087
+        "opponent_attack_index": 0.66,
+        "opponent_defensive_vulnerability_index": 1.118
       },
       {
         "id": 40,
@@ -149,7 +149,7 @@
         "opponent_adjustment": 0.38,
         "opponent_league_position": 20,
         "opponent_attack_index": 0.889,
-        "opponent_defensive_vulnerability_index": 1.524
+        "opponent_defensive_vulnerability_index": 1.539
       },
       {
         "id": 68,
@@ -168,9 +168,9 @@
         "news": "",
         "strength_adjusted_points": 4.14,
         "opponent_adjustment": -0.4,
-        "opponent_league_position": 3,
-        "opponent_attack_index": 1.365,
-        "opponent_defensive_vulnerability_index": 0.73
+        "opponent_league_position": 4,
+        "opponent_attack_index": 1.31,
+        "opponent_defensive_vulnerability_index": 0.698
       },
       {
         "id": 124,
@@ -187,11 +187,11 @@
         "projected_points": 4.08,
         "status": "a",
         "news": "",
-        "strength_adjusted_points": 3.98,
-        "opponent_adjustment": -0.1,
+        "strength_adjusted_points": 3.92,
+        "opponent_adjustment": -0.16,
         "opponent_league_position": 5,
-        "opponent_attack_index": 1.127,
-        "opponent_defensive_vulnerability_index": 0.929
+        "opponent_attack_index": 1.08,
+        "opponent_defensive_vulnerability_index": 0.889
       },
       {
         "id": 411,
@@ -211,8 +211,8 @@
         "strength_adjusted_points": 4.67,
         "opponent_adjustment": -0.45,
         "opponent_league_position": 7,
-        "opponent_attack_index": 1.008,
-        "opponent_defensive_vulnerability_index": 0.69
+        "opponent_attack_index": 0.966,
+        "opponent_defensive_vulnerability_index": 0.736
       },
       {
         "id": 79,
@@ -231,12 +231,12 @@
         "news": "",
         "strength_adjusted_points": 3.49,
         "opponent_adjustment": -0.34,
-        "opponent_league_position": 3,
-        "opponent_attack_index": 1.365,
-        "opponent_defensive_vulnerability_index": 0.73
+        "opponent_league_position": 4,
+        "opponent_attack_index": 1.31,
+        "opponent_defensive_vulnerability_index": 0.698
       }
     ],
-    "projected_points": 45.13
+    "projected_points": 45.15
   },
   "bench": [
     {
@@ -254,18 +254,18 @@
       "projected_points": 3.42,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 3.34,
-      "opponent_adjustment": -0.08,
-      "opponent_league_position": 10,
-      "opponent_attack_index": 0.849,
-      "opponent_defensive_vulnerability_index": 0.929
+      "strength_adjusted_points": 3.38,
+      "opponent_adjustment": -0.04,
+      "opponent_league_position": 13,
+      "opponent_attack_index": 0.851,
+      "opponent_defensive_vulnerability_index": 0.966
     },
     {
       "id": 31,
       "name": "Konsa",
       "club": "Arsenal",
       "position": 2,
-      "price": 4.9,
+      "price": 4.8,
       "opponent": "Brentford",
       "home": false,
       "difficulty": 4,
@@ -278,8 +278,8 @@
       "strength_adjusted_points": 2.86,
       "opponent_adjustment": -0.18,
       "opponent_league_position": 6,
-      "opponent_attack_index": 1.286,
-      "opponent_defensive_vulnerability_index": 0.77
+      "opponent_attack_index": 1.271,
+      "opponent_defensive_vulnerability_index": 0.774
     },
     {
       "id": 98,
@@ -299,8 +299,8 @@
       "strength_adjusted_points": 2.39,
       "opponent_adjustment": -0.23,
       "opponent_league_position": 1,
-      "opponent_attack_index": 1.087,
-      "opponent_defensive_vulnerability_index": 0.69
+      "opponent_attack_index": 1.08,
+      "opponent_defensive_vulnerability_index": 0.698
     },
     {
       "id": 1,
@@ -320,8 +320,8 @@
       "strength_adjusted_points": 2.53,
       "opponent_adjustment": -0.16,
       "opponent_league_position": 6,
-      "opponent_attack_index": 1.286,
-      "opponent_defensive_vulnerability_index": 0.77
+      "opponent_attack_index": 1.271,
+      "opponent_defensive_vulnerability_index": 0.774
     }
   ],
   "captain": {
@@ -339,11 +339,11 @@
     "projected_points": 4.61,
     "status": "a",
     "news": "",
-    "strength_adjusted_points": 4.75,
-    "opponent_adjustment": 0.14,
+    "strength_adjusted_points": 4.8,
+    "opponent_adjustment": 0.19,
     "opponent_league_position": 18,
-    "opponent_attack_index": 0.651,
-    "opponent_defensive_vulnerability_index": 1.087
+    "opponent_attack_index": 0.66,
+    "opponent_defensive_vulnerability_index": 1.118
   },
   "vice_captain": {
     "id": 40,
@@ -364,14 +364,14 @@
     "opponent_adjustment": 0.38,
     "opponent_league_position": 20,
     "opponent_attack_index": 0.889,
-    "opponent_defensive_vulnerability_index": 1.524
+    "opponent_defensive_vulnerability_index": 1.539
   },
-  "captain_adjusted_total": 49.88,
+  "captain_adjusted_total": 49.95,
   "comparison_to_v2": {
     "previous_formation": "4-4-2",
     "new_formation": "4-4-2",
     "previous_projected_points": 45.94,
-    "new_projected_points": 45.13,
+    "new_projected_points": 45.15,
     "players_added": [],
     "players_removed": [],
     "captain_changed": true,

@@ -11,17 +11,11 @@
       "last_five_minutes": [
         90,
         90,
-        90,
         69,
+        90,
         90
       ],
       "fixture_details": [
-        {
-          "fixture_id": 71,
-          "gameweek": 8,
-          "minutes": 90,
-          "history_record_found": true
-        },
         {
           "fixture_id": 87,
           "gameweek": 9,
@@ -45,12 +39,18 @@
           "gameweek": 12,
           "minutes": 90,
           "history_record_found": true
+        },
+        {
+          "fixture_id": 123,
+          "gameweek": 13,
+          "minutes": 90,
+          "history_record_found": true
         }
       ],
       "missing_history_records": 0,
       "average_minutes": 85.8,
-      "weighted_minutes": 84.4,
-      "expected_minutes": 84.4,
+      "weighted_minutes": 85.8,
+      "expected_minutes": 85.8,
       "appearance_rate": 1.0,
       "sixty_minute_rate": 1.0,
       "minutes_trend": -7,
@@ -66,19 +66,13 @@
       "position": 2,
       "matches_analyzed": 5,
       "last_five_minutes": [
-        59,
         0,
         0,
+        90,
         90,
         90
       ],
       "fixture_details": [
-        {
-          "fixture_id": 74,
-          "gameweek": 8,
-          "minutes": 59,
-          "history_record_found": true
-        },
         {
           "fixture_id": 85,
           "gameweek": 9,
@@ -102,16 +96,22 @@
           "gameweek": 12,
           "minutes": 90,
           "history_record_found": true
+        },
+        {
+          "fixture_id": 125,
+          "gameweek": 13,
+          "minutes": 90,
+          "history_record_found": true
         }
       ],
       "missing_history_records": 0,
-      "average_minutes": 47.8,
-      "weighted_minutes": 57.9,
-      "expected_minutes": 57.9,
+      "average_minutes": 54,
+      "weighted_minutes": 72.0,
+      "expected_minutes": 72.0,
       "appearance_rate": 0.6,
-      "sixty_minute_rate": 0.4,
-      "minutes_trend": 30.5,
-      "missed_recently": true,
+      "sixty_minute_rate": 0.6,
+      "minutes_trend": 90,
+      "missed_recently": false,
       "rotation_risk": "Medium",
       "status": "a",
       "news": ""
@@ -130,12 +130,6 @@
         90
       ],
       "fixture_details": [
-        {
-          "fixture_id": 78,
-          "gameweek": 8,
-          "minutes": 90,
-          "history_record_found": true
-        },
         {
           "fixture_id": 87,
           "gameweek": 9,
@@ -157,6 +151,12 @@
         {
           "fixture_id": 114,
           "gameweek": 12,
+          "minutes": 90,
+          "history_record_found": true
+        },
+        {
+          "fixture_id": 127,
+          "gameweek": 13,
           "minutes": 90,
           "history_record_found": true
         }
@@ -180,19 +180,13 @@
       "position": 2,
       "matches_analyzed": 5,
       "last_five_minutes": [
-        83,
         90,
         90,
         71,
+        90,
         90
       ],
       "fixture_details": [
-        {
-          "fixture_id": 77,
-          "gameweek": 8,
-          "minutes": 83,
-          "history_record_found": true
-        },
         {
           "fixture_id": 83,
           "gameweek": 9,
@@ -216,15 +210,21 @@
           "gameweek": 12,
           "minutes": 90,
           "history_record_found": true
+        },
+        {
+          "fixture_id": 126,
+          "gameweek": 13,
+          "minutes": 90,
+          "history_record_found": true
         }
       ],
       "missing_history_records": 0,
-      "average_minutes": 84.8,
-      "weighted_minutes": 84.5,
-      "expected_minutes": 84.5,
+      "average_minutes": 86.2,
+      "weighted_minutes": 86.2,
+      "expected_minutes": 86.2,
       "appearance_rate": 1.0,
       "sixty_minute_rate": 1.0,
-      "minutes_trend": -2.8,
+      "minutes_trend": -6.3,
       "missed_recently": false,
       "rotation_risk": "Low",
       "status": "a",
@@ -237,19 +237,13 @@
       "position": 3,
       "matches_analyzed": 5,
       "last_five_minutes": [
-        0,
         32,
         68,
+        90,
         90,
         90
       ],
       "fixture_details": [
-        {
-          "fixture_id": 78,
-          "gameweek": 8,
-          "minutes": 0,
-          "history_record_found": true
-        },
         {
           "fixture_id": 87,
           "gameweek": 9,
@@ -273,17 +267,23 @@
           "gameweek": 12,
           "minutes": 90,
           "history_record_found": true
+        },
+        {
+          "fixture_id": 127,
+          "gameweek": 13,
+          "minutes": 90,
+          "history_record_found": true
         }
       ],
       "missing_history_records": 0,
-      "average_minutes": 56,
-      "weighted_minutes": 71.9,
-      "expected_minutes": 71.9,
-      "appearance_rate": 0.8,
-      "sixty_minute_rate": 0.6,
-      "minutes_trend": 66.7,
+      "average_minutes": 74,
+      "weighted_minutes": 83.2,
+      "expected_minutes": 83.2,
+      "appearance_rate": 1.0,
+      "sixty_minute_rate": 0.8,
+      "minutes_trend": 40,
       "missed_recently": false,
-      "rotation_risk": "Medium",
+      "rotation_risk": "Low",
       "status": "a",
       "news": ""
     },
@@ -301,12 +301,6 @@
         90
       ],
       "fixture_details": [
-        {
-          "fixture_id": 78,
-          "gameweek": 8,
-          "minutes": 90,
-          "history_record_found": true
-        },
         {
           "fixture_id": 88,
           "gameweek": 9,
@@ -328,6 +322,12 @@
         {
           "fixture_id": 112,
           "gameweek": 12,
+          "minutes": 90,
+          "history_record_found": true
+        },
+        {
+          "fixture_id": 122,
+          "gameweek": 13,
           "minutes": 90,
           "history_record_found": true
         }
@@ -359,12 +359,6 @@
       ],
       "fixture_details": [
         {
-          "fixture_id": 73,
-          "gameweek": 8,
-          "minutes": 90,
-          "history_record_found": true
-        },
-        {
           "fixture_id": 84,
           "gameweek": 9,
           "minutes": 90,
@@ -385,6 +379,12 @@
         {
           "fixture_id": 119,
           "gameweek": 12,
+          "minutes": 90,
+          "history_record_found": true
+        },
+        {
+          "fixture_id": 124,
+          "gameweek": 13,
           "minutes": 90,
           "history_record_found": true
         }
@@ -408,19 +408,13 @@
       "position": 3,
       "matches_analyzed": 5,
       "last_five_minutes": [
-        86,
         90,
         90,
         90,
-        90
+        90,
+        28
       ],
       "fixture_details": [
-        {
-          "fixture_id": 79,
-          "gameweek": 8,
-          "minutes": 86,
-          "history_record_found": true
-        },
         {
           "fixture_id": 82,
           "gameweek": 9,
@@ -444,15 +438,21 @@
           "gameweek": 12,
           "minutes": 90,
           "history_record_found": true
+        },
+        {
+          "fixture_id": 122,
+          "gameweek": 13,
+          "minutes": 28,
+          "history_record_found": true
         }
       ],
       "missing_history_records": 0,
-      "average_minutes": 89.2,
-      "weighted_minutes": 89.7,
-      "expected_minutes": 89.7,
+      "average_minutes": 77.6,
+      "weighted_minutes": 69.3,
+      "expected_minutes": 69.3,
       "appearance_rate": 1.0,
-      "sixty_minute_rate": 1.0,
-      "minutes_trend": 2,
+      "sixty_minute_rate": 0.8,
+      "minutes_trend": -20.7,
       "missed_recently": false,
       "rotation_risk": "Low",
       "status": "a",
@@ -472,12 +472,6 @@
         90
       ],
       "fixture_details": [
-        {
-          "fixture_id": 72,
-          "gameweek": 8,
-          "minutes": 90,
-          "history_record_found": true
-        },
         {
           "fixture_id": 88,
           "gameweek": 9,
@@ -501,6 +495,12 @@
           "gameweek": 12,
           "minutes": 90,
           "history_record_found": true
+        },
+        {
+          "fixture_id": 128,
+          "gameweek": 13,
+          "minutes": 90,
+          "history_record_found": true
         }
       ],
       "missing_history_records": 0,
@@ -522,19 +522,13 @@
       "position": 4,
       "matches_analyzed": 5,
       "last_five_minutes": [
-        86,
         75,
         84,
         90,
-        84
+        84,
+        78
       ],
       "fixture_details": [
-        {
-          "fixture_id": 79,
-          "gameweek": 8,
-          "minutes": 86,
-          "history_record_found": true
-        },
         {
           "fixture_id": 82,
           "gameweek": 9,
@@ -558,15 +552,21 @@
           "gameweek": 12,
           "minutes": 84,
           "history_record_found": true
+        },
+        {
+          "fixture_id": 122,
+          "gameweek": 13,
+          "minutes": 78,
+          "history_record_found": true
         }
       ],
       "missing_history_records": 0,
-      "average_minutes": 83.8,
-      "weighted_minutes": 84.5,
-      "expected_minutes": 84.5,
+      "average_minutes": 82.2,
+      "weighted_minutes": 82.6,
+      "expected_minutes": 82.6,
       "appearance_rate": 1.0,
       "sixty_minute_rate": 1.0,
-      "minutes_trend": 5.5,
+      "minutes_trend": 4.5,
       "missed_recently": false,
       "rotation_risk": "Low",
       "status": "a",
@@ -579,19 +579,13 @@
       "position": 4,
       "matches_analyzed": 5,
       "last_five_minutes": [
-        81,
         90,
         85,
         72,
-        82
+        82,
+        73
       ],
       "fixture_details": [
-        {
-          "fixture_id": 72,
-          "gameweek": 8,
-          "minutes": 81,
-          "history_record_found": true
-        },
         {
           "fixture_id": 81,
           "gameweek": 9,
@@ -615,15 +609,21 @@
           "gameweek": 12,
           "minutes": 82,
           "history_record_found": true
+        },
+        {
+          "fixture_id": 121,
+          "gameweek": 13,
+          "minutes": 73,
+          "history_record_found": true
         }
       ],
       "missing_history_records": 0,
-      "average_minutes": 82,
-      "weighted_minutes": 80.9,
-      "expected_minutes": 80.9,
+      "average_minutes": 80.4,
+      "weighted_minutes": 77.9,
+      "expected_minutes": 77.9,
       "appearance_rate": 1.0,
       "sixty_minute_rate": 1.0,
-      "minutes_trend": -5.8,
+      "minutes_trend": -11.8,
       "missed_recently": false,
       "rotation_risk": "Low",
       "status": "a",
@@ -643,12 +643,6 @@
         90
       ],
       "fixture_details": [
-        {
-          "fixture_id": 79,
-          "gameweek": 8,
-          "minutes": 90,
-          "history_record_found": true
-        },
         {
           "fixture_id": 82,
           "gameweek": 9,
@@ -672,6 +666,12 @@
           "gameweek": 12,
           "minutes": 90,
           "history_record_found": true
+        },
+        {
+          "fixture_id": 122,
+          "gameweek": 13,
+          "minutes": 90,
+          "history_record_found": true
         }
       ],
       "missing_history_records": 0,
@@ -693,19 +693,13 @@
       "position": 3,
       "matches_analyzed": 5,
       "last_five_minutes": [
-        0,
         90,
         90,
         81,
+        90,
         90
       ],
       "fixture_details": [
-        {
-          "fixture_id": 76,
-          "gameweek": 8,
-          "minutes": 0,
-          "history_record_found": true
-        },
         {
           "fixture_id": 83,
           "gameweek": 9,
@@ -729,15 +723,21 @@
           "gameweek": 12,
           "minutes": 90,
           "history_record_found": true
+        },
+        {
+          "fixture_id": 123,
+          "gameweek": 13,
+          "minutes": 90,
+          "history_record_found": true
         }
       ],
       "missing_history_records": 0,
-      "average_minutes": 70.2,
-      "weighted_minutes": 81.6,
-      "expected_minutes": 81.6,
-      "appearance_rate": 0.8,
-      "sixty_minute_rate": 0.8,
-      "minutes_trend": 42,
+      "average_minutes": 88.2,
+      "weighted_minutes": 88.2,
+      "expected_minutes": 88.2,
+      "appearance_rate": 1.0,
+      "sixty_minute_rate": 1.0,
+      "minutes_trend": -3,
       "missed_recently": false,
       "rotation_risk": "Low",
       "status": "a",
@@ -754,15 +754,9 @@
         90,
         90,
         90,
-        90
+        0
       ],
       "fixture_details": [
-        {
-          "fixture_id": 71,
-          "gameweek": 8,
-          "minutes": 90,
-          "history_record_found": true
-        },
         {
           "fixture_id": 87,
           "gameweek": 9,
@@ -786,17 +780,23 @@
           "gameweek": 12,
           "minutes": 90,
           "history_record_found": true
+        },
+        {
+          "fixture_id": 123,
+          "gameweek": 13,
+          "minutes": 0,
+          "history_record_found": true
         }
       ],
       "missing_history_records": 0,
-      "average_minutes": 90,
-      "weighted_minutes": 90.0,
-      "expected_minutes": 90,
-      "appearance_rate": 1.0,
-      "sixty_minute_rate": 1.0,
-      "minutes_trend": 0,
-      "missed_recently": false,
-      "rotation_risk": "Low",
+      "average_minutes": 72,
+      "weighted_minutes": 60.0,
+      "expected_minutes": 60.0,
+      "appearance_rate": 0.8,
+      "sixty_minute_rate": 0.8,
+      "minutes_trend": -30,
+      "missed_recently": true,
+      "rotation_risk": "Medium",
       "status": "a",
       "news": ""
     },
@@ -807,19 +807,13 @@
       "position": 2,
       "matches_analyzed": 5,
       "last_five_minutes": [
-        90,
         71,
         81,
         90,
-        90
+        90,
+        69
       ],
       "fixture_details": [
-        {
-          "fixture_id": 78,
-          "gameweek": 8,
-          "minutes": 90,
-          "history_record_found": true
-        },
         {
           "fixture_id": 88,
           "gameweek": 9,
@@ -843,15 +837,21 @@
           "gameweek": 12,
           "minutes": 90,
           "history_record_found": true
+        },
+        {
+          "fixture_id": 122,
+          "gameweek": 13,
+          "minutes": 69,
+          "history_record_found": true
         }
       ],
       "missing_history_records": 0,
-      "average_minutes": 84.4,
-      "weighted_minutes": 85.7,
-      "expected_minutes": 85.7,
+      "average_minutes": 80.2,
+      "weighted_minutes": 80.5,
+      "expected_minutes": 80.5,
       "appearance_rate": 1.0,
       "sixty_minute_rate": 1.0,
-      "minutes_trend": 6.5,
+      "minutes_trend": 7,
       "missed_recently": false,
       "rotation_risk": "Low",
       "status": "a",
