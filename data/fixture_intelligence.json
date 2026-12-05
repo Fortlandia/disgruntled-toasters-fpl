@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-05T02:54:26.648612+00:00",
+  "generated_utc": "2026-12-05T11:56:01.441713+00:00",
   "source": "Official FPL API via fetch_fpl.py; optional manually maintained football_calendar.json",
   "current_gameweek": 14,
-  "squad_source_gameweek": 13,
+  "squad_source_gameweek": 14,
   "lookahead_gameweeks": 6,
   "gameweeks": [
     {
@@ -64,9 +64,9 @@
             }
           ],
           "owned_players": [
+            "Petrović",
             "Tavernier",
-            "Evanilson",
-            "Petrović"
+            "Evanilson"
           ]
         },
         {
@@ -83,9 +83,7 @@
               "finished": false
             }
           ],
-          "owned_players": [
-            "Janelt"
-          ]
+          "owned_players": []
         },
         {
           "club": "Brighton",
@@ -102,8 +100,8 @@
             }
           ],
           "owned_players": [
-            "Groß",
-            "De Cuyper"
+            "De Cuyper",
+            "Groß"
           ]
         },
         {
@@ -254,7 +252,8 @@
           ],
           "owned_players": [
             "Virgil",
-            "Szoboszlai"
+            "Szoboszlai",
+            "Wirtz"
           ]
         },
         {
@@ -418,9 +417,9 @@
             }
           ],
           "owned_players": [
+            "Petrović",
             "Tavernier",
-            "Evanilson",
-            "Petrović"
+            "Evanilson"
           ]
         },
         {
@@ -437,9 +436,7 @@
               "finished": false
             }
           ],
-          "owned_players": [
-            "Janelt"
-          ]
+          "owned_players": []
         },
         {
           "club": "Brighton",
@@ -456,8 +453,8 @@
             }
           ],
           "owned_players": [
-            "Groß",
-            "De Cuyper"
+            "De Cuyper",
+            "Groß"
           ]
         },
         {
@@ -608,7 +605,8 @@
           ],
           "owned_players": [
             "Virgil",
-            "Szoboszlai"
+            "Szoboszlai",
+            "Wirtz"
           ]
         },
         {
@@ -772,9 +770,9 @@
             }
           ],
           "owned_players": [
+            "Petrović",
             "Tavernier",
-            "Evanilson",
-            "Petrović"
+            "Evanilson"
           ]
         },
         {
@@ -791,9 +789,7 @@
               "finished": false
             }
           ],
-          "owned_players": [
-            "Janelt"
-          ]
+          "owned_players": []
         },
         {
           "club": "Brighton",
@@ -810,8 +806,8 @@
             }
           ],
           "owned_players": [
-            "Groß",
-            "De Cuyper"
+            "De Cuyper",
+            "Groß"
           ]
         },
         {
@@ -962,7 +958,8 @@
           ],
           "owned_players": [
             "Virgil",
-            "Szoboszlai"
+            "Szoboszlai",
+            "Wirtz"
           ]
         },
         {
@@ -1126,9 +1123,9 @@
             }
           ],
           "owned_players": [
+            "Petrović",
             "Tavernier",
-            "Evanilson",
-            "Petrović"
+            "Evanilson"
           ]
         },
         {
@@ -1145,9 +1142,7 @@
               "finished": false
             }
           ],
-          "owned_players": [
-            "Janelt"
-          ]
+          "owned_players": []
         },
         {
           "club": "Brighton",
@@ -1164,8 +1159,8 @@
             }
           ],
           "owned_players": [
-            "Groß",
-            "De Cuyper"
+            "De Cuyper",
+            "Groß"
           ]
         },
         {
@@ -1316,7 +1311,8 @@
           ],
           "owned_players": [
             "Virgil",
-            "Szoboszlai"
+            "Szoboszlai",
+            "Wirtz"
           ]
         },
         {
@@ -1480,9 +1476,9 @@
             }
           ],
           "owned_players": [
+            "Petrović",
             "Tavernier",
-            "Evanilson",
-            "Petrović"
+            "Evanilson"
           ]
         },
         {
@@ -1499,9 +1495,7 @@
               "finished": false
             }
           ],
-          "owned_players": [
-            "Janelt"
-          ]
+          "owned_players": []
         },
         {
           "club": "Brighton",
@@ -1518,8 +1512,8 @@
             }
           ],
           "owned_players": [
-            "Groß",
-            "De Cuyper"
+            "De Cuyper",
+            "Groß"
           ]
         },
         {
@@ -1670,7 +1664,8 @@
           ],
           "owned_players": [
             "Virgil",
-            "Szoboszlai"
+            "Szoboszlai",
+            "Wirtz"
           ]
         },
         {
@@ -1834,9 +1829,9 @@
             }
           ],
           "owned_players": [
+            "Petrović",
             "Tavernier",
-            "Evanilson",
-            "Petrović"
+            "Evanilson"
           ]
         },
         {
@@ -1853,9 +1848,7 @@
               "finished": false
             }
           ],
-          "owned_players": [
-            "Janelt"
-          ]
+          "owned_players": []
         },
         {
           "club": "Brighton",
@@ -1872,8 +1865,8 @@
             }
           ],
           "owned_players": [
-            "Groß",
-            "De Cuyper"
+            "De Cuyper",
+            "Groß"
           ]
         },
         {
@@ -2024,7 +2017,8 @@
           ],
           "owned_players": [
             "Virgil",
-            "Szoboszlai"
+            "Szoboszlai",
+            "Wirtz"
           ]
         },
         {
