@@ -1,6 +1,6 @@
 # 🍞 Disgruntled Toasters — Fixture Command Center
 
-Updated (UTC): 2026-12-05T11:56:01.441713+00:00
+Updated (UTC): 2026-12-05T20:28:42.768392+00:00
 **Next unfinished GW:** 14 · **Squad snapshot:** GW14
 
 ## Six-gameweek fixture watch
@@ -16,7 +16,7 @@ Updated (UTC): 2026-12-05T11:56:01.441713+00:00
 
 ## Fixture changes since previous run
 
-No changes detected (or this is the first run).
+- **Man Utd vs Coventry City**: GW 14 → GW 14; kickoff 2026-12-05T15:00:00Z → 2026-12-05T16:35:00Z.
 
 ## Fixtures awaiting gameweek assignment
 

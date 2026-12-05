@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-05T11:56:01.441713+00:00",
+  "generated_utc": "2026-12-05T20:28:42.768392+00:00",
   "source": "Official FPL API via fetch_fpl.py; optional manually maintained football_calendar.json",
   "current_gameweek": 14,
   "squad_source_gameweek": 14,
@@ -132,7 +132,7 @@
               "fixture_id": 137,
               "opponent": "Man Utd",
               "home": false,
-              "kickoff": "2026-12-05T15:00:00Z",
+              "kickoff": "2026-12-05T16:35:00Z",
               "finished": false
             }
           ],
@@ -284,7 +284,7 @@
               "fixture_id": 137,
               "opponent": "Coventry City",
               "home": true,
-              "kickoff": "2026-12-05T15:00:00Z",
+              "kickoff": "2026-12-05T16:35:00Z",
               "finished": false
             }
           ],
@@ -2125,7 +2125,18 @@
     }
   ],
   "unassigned_fixtures": [],
-  "fixture_changes_since_previous_run": [],
+  "fixture_changes_since_previous_run": [
+    {
+      "fixture_id": 137,
+      "home": "Man Utd",
+      "away": "Coventry City",
+      "previous_gameweek": 14,
+      "new_gameweek": 14,
+      "previous_kickoff": "2026-12-05T15:00:00Z",
+      "new_kickoff": "2026-12-05T16:35:00Z",
+      "note": "FPL fixture record changed; check official confirmation"
+    }
+  ],
   "calendar_events": [
     {
       "date": "2026-12-08",
