@@ -54,6 +54,28 @@
       "premier_league_clubs": [
         "Liverpool"
       ]
+    },
+    {
+      "date": "2027-01-19",
+      "competition": "UEFA Champions League",
+      "description": "FC Internazionale Milano vs Liverpool FC — 2027-01-19T20:00:00Z (UTC)",
+      "status": "TIMED",
+      "source": "football-data.org v4 (API)",
+      "fixture_id": 575285,
+      "premier_league_clubs": [
+        "Liverpool"
+      ]
+    },
+    {
+      "date": "2027-01-19",
+      "competition": "UEFA Champions League",
+      "description": "Aston Villa FC vs Borussia Dortmund — 2027-01-19T20:00:00Z (UTC)",
+      "status": "TIMED",
+      "source": "football-data.org v4 (API)",
+      "fixture_id": 575303,
+      "premier_league_clubs": [
+        "Aston Villa"
+      ]
     }
   ]
 }

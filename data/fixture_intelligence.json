@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-04T20:49:52.022542+00:00",
+  "generated_utc": "2026-12-05T02:54:26.648612+00:00",
   "source": "Official FPL API via fetch_fpl.py; optional manually maintained football_calendar.json",
   "current_gameweek": 14,
   "squad_source_gameweek": 13,
@@ -2186,6 +2186,28 @@
       "fixture_id": 575295,
       "premier_league_clubs": [
         "Liverpool"
+      ]
+    },
+    {
+      "date": "2027-01-19",
+      "competition": "UEFA Champions League",
+      "description": "FC Internazionale Milano vs Liverpool FC — 2027-01-19T20:00:00Z (UTC)",
+      "status": "TIMED",
+      "source": "football-data.org v4 (API)",
+      "fixture_id": 575285,
+      "premier_league_clubs": [
+        "Liverpool"
+      ]
+    },
+    {
+      "date": "2027-01-19",
+      "competition": "UEFA Champions League",
+      "description": "Aston Villa FC vs Borussia Dortmund — 2027-01-19T20:00:00Z (UTC)",
+      "status": "TIMED",
+      "source": "football-data.org v4 (API)",
+      "fixture_id": 575303,
+      "premier_league_clubs": [
+        "Aston Villa"
       ]
     }
   ],
