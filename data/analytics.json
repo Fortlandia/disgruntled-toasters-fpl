@@ -1474,7 +1474,7 @@
       "difficulty": 4,
       "status": "a",
       "news": "",
-      "score": 15.39
+      "score": 15.4
     },
     {
       "id": 155,
@@ -1654,7 +1654,7 @@
       "difficulty": 4,
       "status": "a",
       "news": "",
-      "score": 14.98
+      "score": 14.99
     },
     {
       "id": 34,
@@ -2497,6 +2497,21 @@
       "score": 12.84
     },
     {
+      "id": 105,
+      "name": "Anthony",
+      "club": "Brentford",
+      "position": 3,
+      "price": 5.9,
+      "form": 3.4,
+      "xgi_per90": 0.4,
+      "fixture": "Man City",
+      "home": true,
+      "difficulty": 4,
+      "status": "a",
+      "news": "",
+      "score": 12.82
+    },
+    {
       "id": 372,
       "name": "Mac Allister",
       "club": "Liverpool",
@@ -2555,21 +2570,6 @@
       "status": "a",
       "news": "",
       "score": 12.74
-    },
-    {
-      "id": 105,
-      "name": "Anthony",
-      "club": "Brentford",
-      "position": 3,
-      "price": 5.9,
-      "form": 3.4,
-      "xgi_per90": 0.39,
-      "fixture": "Man City",
-      "home": true,
-      "difficulty": 4,
-      "status": "a",
-      "news": "",
-      "score": 12.73
     },
     {
       "id": 613,
@@ -2779,7 +2779,7 @@
       "difficulty": 4,
       "status": "a",
       "news": "",
-      "score": 12.26
+      "score": 12.27
     },
     {
       "id": 91,
@@ -3994,7 +3994,7 @@
       "difficulty": 4,
       "status": "a",
       "news": "",
-      "score": 10.55
+      "score": 10.56
     },
     {
       "id": 46,
@@ -4402,21 +4402,6 @@
       "score": 10.06
     },
     {
-      "id": 398,
-      "name": "Foden",
-      "club": "Man City",
-      "position": 3,
-      "price": 6.8,
-      "form": 1.0,
-      "xgi_per90": 0.81,
-      "fixture": "Brentford",
-      "home": false,
-      "difficulty": 4,
-      "status": "a",
-      "news": "",
-      "score": 10.06
-    },
-    {
       "id": 648,
       "name": "Bahoya",
       "club": "Leeds",
@@ -4457,6 +4442,21 @@
       "fixture": "Aston Villa",
       "home": false,
       "difficulty": 3,
+      "status": "a",
+      "news": "",
+      "score": 10.0
+    },
+    {
+      "id": 398,
+      "name": "Foden",
+      "club": "Man City",
+      "position": 3,
+      "price": 6.8,
+      "form": 1.0,
+      "xgi_per90": 0.8,
+      "fixture": "Brentford",
+      "home": false,
+      "difficulty": 4,
       "status": "a",
       "news": "",
       "score": 10.0
@@ -5612,8 +5612,8 @@
       "fixture": "Crystal Palace",
       "home": true,
       "difficulty": 2,
-      "status": "a",
-      "news": "",
+      "status": "d",
+      "news": "Hamstring injury - 75% chance of playing",
       "score": 8.23
     },
     {
@@ -6847,6 +6847,21 @@
       "score": 7.34
     },
     {
+      "id": 397,
+      "name": "Semenyo",
+      "club": "Man City",
+      "position": 3,
+      "price": 8.1,
+      "form": 0.8,
+      "xgi_per90": 0.33,
+      "fixture": "Brentford",
+      "home": false,
+      "difficulty": 4,
+      "status": "a",
+      "news": "",
+      "score": 7.24
+    },
+    {
       "id": 543,
       "name": "Diarra",
       "club": "Sunderland",
@@ -6860,21 +6875,6 @@
       "status": "d",
       "news": "Muscular injury - 50% chance of playing",
       "score": 7.22
-    },
-    {
-      "id": 397,
-      "name": "Semenyo",
-      "club": "Man City",
-      "position": 3,
-      "price": 8.1,
-      "form": 0.8,
-      "xgi_per90": 0.32,
-      "fixture": "Brentford",
-      "home": false,
-      "difficulty": 4,
-      "status": "a",
-      "news": "",
-      "score": 7.19
     },
     {
       "id": 102,
@@ -7108,13 +7108,13 @@
       "position": 3,
       "price": 5.3,
       "form": 0.6,
-      "xgi_per90": 0.25,
+      "xgi_per90": 0.26,
       "fixture": "Brentford",
       "home": false,
       "difficulty": 4,
       "status": "d",
       "news": "Unspecified injury - 75% chance of playing",
-      "score": 6.47
+      "score": 6.5
     },
     {
       "id": 532,
