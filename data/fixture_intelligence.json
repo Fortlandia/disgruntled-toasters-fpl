@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-05T20:28:42.768392+00:00",
+  "generated_utc": "2026-12-06T02:20:45.339523+00:00",
   "source": "Official FPL API via fetch_fpl.py; optional manually maintained football_calendar.json",
   "current_gameweek": 14,
   "squad_source_gameweek": 14,
@@ -2125,18 +2125,7 @@
     }
   ],
   "unassigned_fixtures": [],
-  "fixture_changes_since_previous_run": [
-    {
-      "fixture_id": 137,
-      "home": "Man Utd",
-      "away": "Coventry City",
-      "previous_gameweek": 14,
-      "new_gameweek": 14,
-      "previous_kickoff": "2026-12-05T15:00:00Z",
-      "new_kickoff": "2026-12-05T16:35:00Z",
-      "note": "FPL fixture record changed; check official confirmation"
-    }
-  ],
+  "fixture_changes_since_previous_run": [],
   "calendar_events": [
     {
       "date": "2026-12-08",
@@ -2213,6 +2202,39 @@
       "fixture_id": 575303,
       "premier_league_clubs": [
         "Aston Villa"
+      ]
+    },
+    {
+      "date": "2027-01-20",
+      "competition": "UEFA Champions League",
+      "description": "Racing Club de Lens vs Manchester City FC — 2027-01-20T20:00:00Z (UTC)",
+      "status": "TIMED",
+      "source": "football-data.org v4 (API)",
+      "fixture_id": 575284,
+      "premier_league_clubs": [
+        "Man City"
+      ]
+    },
+    {
+      "date": "2027-01-20",
+      "competition": "UEFA Champions League",
+      "description": "Real Betis Balompié vs Arsenal FC — 2027-01-20T20:00:00Z (UTC)",
+      "status": "TIMED",
+      "source": "football-data.org v4 (API)",
+      "fixture_id": 575297,
+      "premier_league_clubs": [
+        "Arsenal"
+      ]
+    },
+    {
+      "date": "2027-01-20",
+      "competition": "UEFA Champions League",
+      "description": "Manchester United FC vs FC Bayern München — 2027-01-20T20:00:00Z (UTC)",
+      "status": "TIMED",
+      "source": "football-data.org v4 (API)",
+      "fixture_id": 575300,
+      "premier_league_clubs": [
+        "Man Utd"
       ]
     }
   ],

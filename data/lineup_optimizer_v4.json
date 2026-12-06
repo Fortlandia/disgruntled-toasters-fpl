@@ -44,22 +44,22 @@
         "name": "De Cuyper",
         "club": "Brighton",
         "position": 2,
-        "price": 5.6,
+        "price": 5.7,
         "opponent": "Nott'm Forest",
         "home": false,
         "difficulty": 2,
         "expected_minutes": 81.3,
-        "xg90": 0.252,
+        "xg90": 0.258,
         "xa90": 0.217,
-        "projected_points": 5.57,
+        "projected_points": 5.61,
         "status": "a",
         "news": "",
-        "strength_adjusted_points": 5.64,
+        "strength_adjusted_points": 5.68,
         "opponent_adjustment": 0.13,
         "opponent_league_position": 15,
         "opponent_attack_index": 0.813,
         "opponent_defensive_vulnerability_index": 1.004,
-        "v3_points": 5.7,
+        "v3_points": 5.74,
         "original_expected_minutes": 81.3,
         "recent_expected_minutes": 80.5,
         "minutes_adjustment_factor": 0.99,
@@ -71,7 +71,7 @@
           90,
           69
         ],
-        "minutes_adjusted_points": 5.64
+        "minutes_adjusted_points": 5.68
       },
       {
         "id": 356,
@@ -151,17 +151,17 @@
         "home": false,
         "difficulty": 2,
         "expected_minutes": 88.6,
-        "xg90": 0.268,
+        "xg90": 0.269,
         "xa90": 0.259,
-        "projected_points": 4.82,
+        "projected_points": 4.83,
         "status": "a",
         "news": "",
-        "strength_adjusted_points": 4.91,
+        "strength_adjusted_points": 4.92,
         "opponent_adjustment": 0.01,
         "opponent_league_position": 15,
         "opponent_attack_index": 0.813,
         "opponent_defensive_vulnerability_index": 1.004,
-        "v3_points": 4.83,
+        "v3_points": 4.84,
         "original_expected_minutes": 88.6,
         "recent_expected_minutes": 90,
         "minutes_adjustment_factor": 1.016,
@@ -173,7 +173,7 @@
           90,
           90
         ],
-        "minutes_adjusted_points": 4.91
+        "minutes_adjusted_points": 4.92
       },
       {
         "id": 366,
@@ -210,45 +210,11 @@
         "minutes_adjusted_points": 4.64
       },
       {
-        "id": 68,
-        "name": "Tavernier",
-        "club": "Bournemouth",
-        "position": 3,
-        "price": 7.0,
-        "opponent": "Hull City",
-        "home": true,
-        "difficulty": 2,
-        "expected_minutes": 86.4,
-        "xg90": 0.388,
-        "xa90": 0.225,
-        "projected_points": 5.3,
-        "status": "a",
-        "news": "",
-        "strength_adjusted_points": 4.03,
-        "opponent_adjustment": -0.28,
-        "opponent_league_position": 11,
-        "opponent_attack_index": 0.966,
-        "opponent_defensive_vulnerability_index": 0.851,
-        "v3_points": 5.02,
-        "original_expected_minutes": 86.4,
-        "recent_expected_minutes": 69.3,
-        "minutes_adjustment_factor": 0.802,
-        "rotation_risk": "Low",
-        "recent_minutes": [
-          90,
-          90,
-          90,
-          90,
-          28
-        ],
-        "minutes_adjusted_points": 4.03
-      },
-      {
         "id": 368,
         "name": "Szoboszlai",
         "club": "Liverpool",
         "position": 3,
-        "price": 6.8,
+        "price": 6.9,
         "opponent": "Chelsea",
         "home": false,
         "difficulty": 4,
@@ -278,6 +244,40 @@
         "minutes_adjusted_points": 4.03
       },
       {
+        "id": 68,
+        "name": "Tavernier",
+        "club": "Bournemouth",
+        "position": 3,
+        "price": 7.0,
+        "opponent": "Hull City",
+        "home": true,
+        "difficulty": 2,
+        "expected_minutes": 86.4,
+        "xg90": 0.386,
+        "xa90": 0.225,
+        "projected_points": 5.29,
+        "status": "a",
+        "news": "",
+        "strength_adjusted_points": 4.02,
+        "opponent_adjustment": -0.28,
+        "opponent_league_position": 11,
+        "opponent_attack_index": 0.966,
+        "opponent_defensive_vulnerability_index": 0.851,
+        "v3_points": 5.01,
+        "original_expected_minutes": 86.4,
+        "recent_expected_minutes": 69.3,
+        "minutes_adjustment_factor": 0.802,
+        "rotation_risk": "Low",
+        "recent_minutes": [
+          90,
+          90,
+          90,
+          90,
+          28
+        ],
+        "minutes_adjusted_points": 4.02
+      },
+      {
         "id": 411,
         "name": "Haaland",
         "club": "Man City",
@@ -286,21 +286,21 @@
         "opponent": "Brentford",
         "home": false,
         "difficulty": 4,
-        "expected_minutes": 84.4,
-        "xg90": 0.688,
-        "xa90": 0.074,
-        "projected_points": 4.29,
+        "expected_minutes": 89.2,
+        "xg90": 0.708,
+        "xa90": 0.072,
+        "projected_points": 4.72,
         "status": "a",
         "news": "",
-        "strength_adjusted_points": 4.21,
-        "opponent_adjustment": -0.34,
+        "strength_adjusted_points": 4.39,
+        "opponent_adjustment": -0.37,
         "opponent_league_position": 6,
         "opponent_attack_index": 1.271,
         "opponent_defensive_vulnerability_index": 0.774,
-        "v3_points": 3.95,
-        "original_expected_minutes": 84.4,
+        "v3_points": 4.35,
+        "original_expected_minutes": 89.2,
         "recent_expected_minutes": 90,
-        "minutes_adjustment_factor": 1.066,
+        "minutes_adjustment_factor": 1.009,
         "rotation_risk": "Low",
         "recent_minutes": [
           90,
@@ -309,7 +309,7 @@
           90,
           90
         ],
-        "minutes_adjusted_points": 4.21
+        "minutes_adjusted_points": 4.39
       },
       {
         "id": 79,
@@ -321,17 +321,17 @@
         "home": true,
         "difficulty": 2,
         "expected_minutes": 84.2,
-        "xg90": 0.448,
+        "xg90": 0.454,
         "xa90": 0.105,
-        "projected_points": 4.27,
+        "projected_points": 4.3,
         "status": "a",
         "news": "",
-        "strength_adjusted_points": 3.97,
+        "strength_adjusted_points": 4.0,
         "opponent_adjustment": -0.22,
         "opponent_league_position": 11,
         "opponent_attack_index": 0.966,
         "opponent_defensive_vulnerability_index": 0.851,
-        "v3_points": 4.05,
+        "v3_points": 4.08,
         "original_expected_minutes": 84.2,
         "recent_expected_minutes": 82.6,
         "minutes_adjustment_factor": 0.981,
@@ -343,7 +343,7 @@
           84,
           78
         ],
-        "minutes_adjusted_points": 3.97
+        "minutes_adjusted_points": 4.0
       },
       {
         "id": 166,
@@ -380,7 +380,7 @@
         "minutes_adjusted_points": 3.82
       }
     ],
-    "projected_points": 45.06
+    "projected_points": 45.31
   },
   "bench": [
     {
@@ -388,7 +388,7 @@
       "name": "Rogers",
       "club": "Chelsea",
       "position": 3,
-      "price": 8.1,
+      "price": 8.0,
       "opponent": "Liverpool",
       "home": true,
       "difficulty": 4,
@@ -428,16 +428,16 @@
       "difficulty": 4,
       "expected_minutes": 86.6,
       "xg90": 0.079,
-      "xa90": 0.089,
-      "projected_points": 3.19,
+      "xa90": 0.1,
+      "projected_points": 3.22,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 2.98,
+      "strength_adjusted_points": 3.01,
       "opponent_adjustment": -0.2,
       "opponent_league_position": 4,
       "opponent_attack_index": 1.31,
       "opponent_defensive_vulnerability_index": 0.698,
-      "v3_points": 2.99,
+      "v3_points": 3.02,
       "original_expected_minutes": 86.6,
       "recent_expected_minutes": 86.2,
       "minutes_adjustment_factor": 0.995,
@@ -449,7 +449,7 @@
         90,
         90
       ],
-      "minutes_adjusted_points": 2.98
+      "minutes_adjusted_points": 3.01
     },
     {
       "id": 31,
@@ -525,22 +525,22 @@
     "name": "De Cuyper",
     "club": "Brighton",
     "position": 2,
-    "price": 5.6,
+    "price": 5.7,
     "opponent": "Nott'm Forest",
     "home": false,
     "difficulty": 2,
     "expected_minutes": 81.3,
-    "xg90": 0.252,
+    "xg90": 0.258,
     "xa90": 0.217,
-    "projected_points": 5.57,
+    "projected_points": 5.61,
     "status": "a",
     "news": "",
-    "strength_adjusted_points": 5.64,
+    "strength_adjusted_points": 5.68,
     "opponent_adjustment": 0.13,
     "opponent_league_position": 15,
     "opponent_attack_index": 0.813,
     "opponent_defensive_vulnerability_index": 1.004,
-    "v3_points": 5.7,
+    "v3_points": 5.74,
     "original_expected_minutes": 81.3,
     "recent_expected_minutes": 80.5,
     "minutes_adjustment_factor": 0.99,
@@ -552,7 +552,7 @@
       90,
       69
     ],
-    "minutes_adjusted_points": 5.64
+    "minutes_adjusted_points": 5.68
   },
   "vice_captain": {
     "id": 124,
@@ -564,17 +564,17 @@
     "home": false,
     "difficulty": 2,
     "expected_minutes": 88.6,
-    "xg90": 0.268,
+    "xg90": 0.269,
     "xa90": 0.259,
-    "projected_points": 4.82,
+    "projected_points": 4.83,
     "status": "a",
     "news": "",
-    "strength_adjusted_points": 4.91,
+    "strength_adjusted_points": 4.92,
     "opponent_adjustment": 0.01,
     "opponent_league_position": 15,
     "opponent_attack_index": 0.813,
     "opponent_defensive_vulnerability_index": 1.004,
-    "v3_points": 4.83,
+    "v3_points": 4.84,
     "original_expected_minutes": 88.6,
     "recent_expected_minutes": 90,
     "minutes_adjustment_factor": 1.016,
@@ -586,14 +586,14 @@
       90,
       90
     ],
-    "minutes_adjusted_points": 4.91
+    "minutes_adjusted_points": 4.92
   },
-  "captain_adjusted_total": 50.7,
+  "captain_adjusted_total": 50.99,
   "comparison_to_v3": {
     "previous_formation": "3-4-3",
     "new_formation": "3-4-3",
-    "previous_projected_points": 46.34,
-    "new_projected_points": 45.06,
+    "previous_projected_points": 46.81,
+    "new_projected_points": 45.31,
     "players_added": [
       "Virgil"
     ],
@@ -606,8 +606,8 @@
   "player_adjustments": [
     {
       "name": "De Cuyper",
-      "v3_points": 5.7,
-      "v4_points": 5.64,
+      "v3_points": 5.74,
+      "v4_points": 5.68,
       "original_expected_minutes": 81.3,
       "recent_expected_minutes": 80.5,
       "adjustment_factor": 0.99,
@@ -615,8 +615,8 @@
     },
     {
       "name": "Tavernier",
-      "v3_points": 5.02,
-      "v4_points": 4.03,
+      "v3_points": 5.01,
+      "v4_points": 4.02,
       "original_expected_minutes": 86.4,
       "recent_expected_minutes": 69.3,
       "adjustment_factor": 0.802,
@@ -624,11 +624,20 @@
     },
     {
       "name": "Groß",
-      "v3_points": 4.83,
-      "v4_points": 4.91,
+      "v3_points": 4.84,
+      "v4_points": 4.92,
       "original_expected_minutes": 88.6,
       "recent_expected_minutes": 90,
       "adjustment_factor": 1.016,
+      "rotation_risk": "Low"
+    },
+    {
+      "name": "Haaland",
+      "v3_points": 4.35,
+      "v4_points": 4.39,
+      "original_expected_minutes": 89.2,
+      "recent_expected_minutes": 90,
+      "adjustment_factor": 1.009,
       "rotation_risk": "Low"
     },
     {
@@ -651,20 +660,11 @@
     },
     {
       "name": "Evanilson",
-      "v3_points": 4.05,
-      "v4_points": 3.97,
+      "v3_points": 4.08,
+      "v4_points": 4.0,
       "original_expected_minutes": 84.2,
       "recent_expected_minutes": 82.6,
       "adjustment_factor": 0.981,
-      "rotation_risk": "Low"
-    },
-    {
-      "name": "Haaland",
-      "v3_points": 3.95,
-      "v4_points": 4.21,
-      "original_expected_minutes": 84.4,
-      "recent_expected_minutes": 90,
-      "adjustment_factor": 1.066,
       "rotation_risk": "Low"
     },
     {
@@ -723,8 +723,8 @@
     },
     {
       "name": "N.Williams",
-      "v3_points": 2.99,
-      "v4_points": 2.98,
+      "v3_points": 3.02,
+      "v4_points": 3.01,
       "original_expected_minutes": 86.6,
       "recent_expected_minutes": 86.2,
       "adjustment_factor": 0.995,

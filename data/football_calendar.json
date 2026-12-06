@@ -76,6 +76,39 @@
       "premier_league_clubs": [
         "Aston Villa"
       ]
+    },
+    {
+      "date": "2027-01-20",
+      "competition": "UEFA Champions League",
+      "description": "Racing Club de Lens vs Manchester City FC — 2027-01-20T20:00:00Z (UTC)",
+      "status": "TIMED",
+      "source": "football-data.org v4 (API)",
+      "fixture_id": 575284,
+      "premier_league_clubs": [
+        "Man City"
+      ]
+    },
+    {
+      "date": "2027-01-20",
+      "competition": "UEFA Champions League",
+      "description": "Real Betis Balompié vs Arsenal FC — 2027-01-20T20:00:00Z (UTC)",
+      "status": "TIMED",
+      "source": "football-data.org v4 (API)",
+      "fixture_id": 575297,
+      "premier_league_clubs": [
+        "Arsenal"
+      ]
+    },
+    {
+      "date": "2027-01-20",
+      "competition": "UEFA Champions League",
+      "description": "Manchester United FC vs FC Bayern München — 2027-01-20T20:00:00Z (UTC)",
+      "status": "TIMED",
+      "source": "football-data.org v4 (API)",
+      "fixture_id": 575300,
+      "premier_league_clubs": [
+        "Man Utd"
+      ]
     }
   ]
 }
