@@ -54,18 +54,18 @@
         "club_full": true
       },
       {
-        "id": 469,
-        "name": "N.Williams",
-        "club": "Nott'm Forest",
-        "club_id": 18,
+        "id": 173,
+        "name": "Thomas",
+        "club": "Coventry City",
+        "club_id": 7,
         "position": 2,
-        "price": 4.8,
-        "minutes": 1212,
-        "form": 2.4,
-        "xgi_per90": 0.18,
-        "average_fixture_difficulty": 3.2,
+        "price": 4.0,
+        "minutes": 1036,
+        "form": 3.2,
+        "xgi_per90": 0.13,
+        "average_fixture_difficulty": 3.4,
         "fixtures_evaluated": 5,
-        "score": 11.29,
+        "score": 12.23,
         "already_owned": true,
         "club_full": false
       },
@@ -182,7 +182,7 @@
         "club_full": false
       }
     ],
-    "score": 195.03
+    "score": 195.97
   },
   "bench": [
     {
@@ -202,34 +202,34 @@
       "club_full": false
     },
     {
-      "id": 173,
-      "name": "Thomas",
-      "club": "Coventry City",
-      "club_id": 7,
-      "position": 2,
-      "price": 4.0,
-      "minutes": 1036,
-      "form": 2.6,
-      "xgi_per90": 0.13,
-      "average_fixture_difficulty": 3.4,
-      "fixtures_evaluated": 5,
-      "score": 11.03,
-      "already_owned": true,
-      "club_full": false
-    },
-    {
       "id": 31,
       "name": "Konsa",
       "club": "Arsenal",
       "club_id": 1,
       "position": 2,
       "price": 4.8,
-      "minutes": 911,
-      "form": 2.0,
-      "xgi_per90": 0.07,
+      "minutes": 1001,
+      "form": 2.6,
+      "xgi_per90": 0.06,
       "average_fixture_difficulty": 2.8,
       "fixtures_evaluated": 5,
-      "score": 10.75,
+      "score": 11.92,
+      "already_owned": true,
+      "club_full": false
+    },
+    {
+      "id": 469,
+      "name": "N.Williams",
+      "club": "Nott'm Forest",
+      "club_id": 18,
+      "position": 2,
+      "price": 4.8,
+      "minutes": 1212,
+      "form": 2.4,
+      "xgi_per90": 0.18,
+      "average_fixture_difficulty": 3.2,
+      "fixtures_evaluated": 5,
+      "score": 11.29,
       "already_owned": true,
       "club_full": false
     },
@@ -240,12 +240,12 @@
       "club_id": 1,
       "position": 1,
       "price": 6.2,
-      "minutes": 1149,
-      "form": 2.2,
+      "minutes": 1239,
+      "form": 2.8,
       "xgi_per90": 0.0,
       "average_fixture_difficulty": 2.8,
       "fixtures_evaluated": 5,
-      "score": 10.8,
+      "score": 12.0,
       "already_owned": true,
       "club_full": false
     }

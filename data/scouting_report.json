@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-06T11:52:30.409814+00:00",
+  "updated_utc": "2026-12-06T20:29:44.358981+00:00",
   "team": "Disgruntled Toasters",
   "next_gameweek": 14,
   "league_position": 7,
@@ -25,7 +25,7 @@
       "captain": false,
       "vice_captain": false,
       "total_points": 45,
-      "form": "2.6",
+      "form": "3.2",
       "status": "a",
       "news": ""
     },
@@ -134,8 +134,8 @@
       "position": 12,
       "captain": false,
       "vice_captain": false,
-      "total_points": 65,
-      "form": "2.2",
+      "total_points": 68,
+      "form": "2.8",
       "status": "a",
       "news": ""
     },
@@ -167,8 +167,8 @@
       "position": 15,
       "captain": false,
       "vice_captain": false,
-      "total_points": 59,
-      "form": "2.0",
+      "total_points": 62,
+      "form": "2.6",
       "status": "a",
       "news": ""
     }
@@ -206,8 +206,8 @@
         "position": 3,
         "captain": false,
         "vice_captain": false,
-        "total_points": 59,
-        "form": "2.0",
+        "total_points": 62,
+        "form": "2.6",
         "status": "a",
         "news": ""
       },
@@ -261,8 +261,8 @@
         "position": 8,
         "captain": false,
         "vice_captain": false,
-        "total_points": 59,
-        "form": "3.6",
+        "total_points": 69,
+        "form": "4.8",
         "status": "a",
         "news": ""
       },
@@ -329,8 +329,8 @@
         "vice_captain": false,
         "total_points": 42,
         "form": "1.6",
-        "status": "a",
-        "news": ""
+        "status": "s",
+        "news": "Suspended until 19 Dec"
       },
       {
         "name": "Belloumi",

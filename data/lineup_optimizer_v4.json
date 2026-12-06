@@ -119,15 +119,15 @@
         "expected_minutes": 86.3,
         "xg90": 0.055,
         "xa90": 0.07,
-        "projected_points": 3.5,
+        "projected_points": 3.57,
         "status": "a",
         "news": "",
-        "strength_adjusted_points": 3.05,
+        "strength_adjusted_points": 3.11,
         "opponent_adjustment": 0.16,
         "opponent_league_position": 19,
         "opponent_attack_index": 0.889,
         "opponent_defensive_vulnerability_index": 1.424,
-        "v3_points": 3.66,
+        "v3_points": 3.73,
         "original_expected_minutes": 86.3,
         "recent_expected_minutes": 72.0,
         "minutes_adjustment_factor": 0.834,
@@ -139,7 +139,7 @@
           90,
           90
         ],
-        "minutes_adjusted_points": 3.05
+        "minutes_adjusted_points": 3.11
       },
       {
         "id": 124,
@@ -380,7 +380,7 @@
         "minutes_adjusted_points": 3.82
       }
     ],
-    "projected_points": 45.31
+    "projected_points": 45.37
   },
   "bench": [
     {
@@ -461,17 +461,17 @@
       "home": false,
       "difficulty": 3,
       "expected_minutes": 90,
-      "xg90": 0.063,
+      "xg90": 0.058,
       "xa90": 0.006,
-      "projected_points": 3.44,
+      "projected_points": 3.48,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 2.71,
+      "strength_adjusted_points": 2.74,
       "opponent_adjustment": -0.05,
       "opponent_league_position": 8,
       "opponent_attack_index": 0.889,
       "opponent_defensive_vulnerability_index": 0.774,
-      "v3_points": 3.39,
+      "v3_points": 3.43,
       "original_expected_minutes": 90,
       "recent_expected_minutes": 60.0,
       "minutes_adjustment_factor": 0.8,
@@ -483,7 +483,7 @@
         90,
         0
       ],
-      "minutes_adjusted_points": 2.71
+      "minutes_adjusted_points": 2.74
     },
     {
       "id": 1,
@@ -494,21 +494,21 @@
       "opponent": "Spurs",
       "home": false,
       "difficulty": 3,
-      "expected_minutes": 88.4,
+      "expected_minutes": 88.5,
       "xg90": 0.0,
       "xa90": 0.001,
-      "projected_points": 3.01,
+      "projected_points": 3.09,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 2.88,
+      "strength_adjusted_points": 2.96,
       "opponent_adjustment": -0.04,
       "opponent_league_position": 8,
       "opponent_attack_index": 0.889,
       "opponent_defensive_vulnerability_index": 0.774,
-      "v3_points": 2.97,
-      "original_expected_minutes": 88.4,
+      "v3_points": 3.05,
+      "original_expected_minutes": 88.5,
       "recent_expected_minutes": 85.8,
-      "minutes_adjustment_factor": 0.971,
+      "minutes_adjustment_factor": 0.969,
       "rotation_risk": "Low",
       "recent_minutes": [
         90,
@@ -517,7 +517,7 @@
         90,
         90
       ],
-      "minutes_adjusted_points": 2.88
+      "minutes_adjusted_points": 2.96
     }
   ],
   "captain": {
@@ -588,12 +588,12 @@
     ],
     "minutes_adjusted_points": 4.92
   },
-  "captain_adjusted_total": 50.99,
+  "captain_adjusted_total": 51.05,
   "comparison_to_v3": {
     "previous_formation": "3-4-3",
     "new_formation": "3-4-3",
-    "previous_projected_points": 46.81,
-    "new_projected_points": 45.31,
+    "previous_projected_points": 46.92,
+    "new_projected_points": 45.37,
     "players_added": [
       "Virgil"
     ],
@@ -678,8 +678,8 @@
     },
     {
       "name": "Thomas",
-      "v3_points": 3.66,
-      "v4_points": 3.05,
+      "v3_points": 3.73,
+      "v4_points": 3.11,
       "original_expected_minutes": 86.3,
       "recent_expected_minutes": 72.0,
       "adjustment_factor": 0.834,
@@ -696,8 +696,8 @@
     },
     {
       "name": "Konsa",
-      "v3_points": 3.39,
-      "v4_points": 2.71,
+      "v3_points": 3.43,
+      "v4_points": 2.74,
       "original_expected_minutes": 90,
       "recent_expected_minutes": 60.0,
       "adjustment_factor": 0.8,
@@ -722,21 +722,21 @@
       "rotation_risk": "Low"
     },
     {
+      "name": "Raya",
+      "v3_points": 3.05,
+      "v4_points": 2.96,
+      "original_expected_minutes": 88.5,
+      "recent_expected_minutes": 85.8,
+      "adjustment_factor": 0.969,
+      "rotation_risk": "Low"
+    },
+    {
       "name": "N.Williams",
       "v3_points": 3.02,
       "v4_points": 3.01,
       "original_expected_minutes": 86.6,
       "recent_expected_minutes": 86.2,
       "adjustment_factor": 0.995,
-      "rotation_risk": "Low"
-    },
-    {
-      "name": "Raya",
-      "v3_points": 2.97,
-      "v4_points": 2.88,
-      "original_expected_minutes": 88.4,
-      "recent_expected_minutes": 85.8,
-      "adjustment_factor": 0.971,
       "rotation_risk": "Low"
     }
   ]

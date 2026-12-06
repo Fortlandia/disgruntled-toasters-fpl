@@ -58,10 +58,10 @@
         "expected_minutes": 86.3,
         "xg90": 0.055,
         "xa90": 0.07,
-        "projected_points": 3.5,
+        "projected_points": 3.57,
         "status": "a",
         "news": "",
-        "strength_adjusted_points": 3.66,
+        "strength_adjusted_points": 3.73,
         "opponent_adjustment": 0.16,
         "opponent_league_position": 19,
         "opponent_attack_index": 0.889,
@@ -77,12 +77,12 @@
         "home": false,
         "difficulty": 3,
         "expected_minutes": 90,
-        "xg90": 0.063,
+        "xg90": 0.058,
         "xa90": 0.006,
-        "projected_points": 3.44,
+        "projected_points": 3.48,
         "status": "a",
         "news": "",
-        "strength_adjusted_points": 3.39,
+        "strength_adjusted_points": 3.43,
         "opponent_adjustment": -0.05,
         "opponent_league_position": 8,
         "opponent_attack_index": 0.889,
@@ -236,7 +236,7 @@
         "opponent_defensive_vulnerability_index": 1.539
       }
     ],
-    "projected_points": 46.81
+    "projected_points": 46.92
   },
   "bench": [
     {
@@ -311,13 +311,13 @@
       "opponent": "Spurs",
       "home": false,
       "difficulty": 3,
-      "expected_minutes": 88.4,
+      "expected_minutes": 88.5,
       "xg90": 0.0,
       "xa90": 0.001,
-      "projected_points": 3.01,
+      "projected_points": 3.09,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 2.97,
+      "strength_adjusted_points": 3.05,
       "opponent_adjustment": -0.04,
       "opponent_league_position": 8,
       "opponent_attack_index": 0.889,
@@ -366,12 +366,12 @@
     "opponent_attack_index": 0.966,
     "opponent_defensive_vulnerability_index": 0.851
   },
-  "captain_adjusted_total": 52.55,
+  "captain_adjusted_total": 52.66,
   "comparison_to_v2": {
     "previous_formation": "3-5-2",
     "new_formation": "3-4-3",
-    "previous_projected_points": 46.64,
-    "new_projected_points": 46.81,
+    "previous_projected_points": 46.75,
+    "new_projected_points": 46.92,
     "players_added": [
       "N.Jackson"
     ],
