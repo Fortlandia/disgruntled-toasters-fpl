@@ -914,70 +914,70 @@
     "kickoff_time": "2026-12-05T12:30:00Z",
     "team_h": 6,
     "team_a": 14,
-    "finished": false
+    "finished": true
   },
   "131": {
     "event": 14,
     "kickoff_time": "2026-12-05T15:00:00Z",
     "team_h": 2,
     "team_a": 8,
-    "finished": false
+    "finished": true
   },
   "132": {
     "event": 14,
     "kickoff_time": "2026-12-05T15:00:00Z",
     "team_h": 3,
     "team_a": 11,
-    "finished": false
+    "finished": true
   },
   "136": {
     "event": 14,
     "kickoff_time": "2026-12-05T15:00:00Z",
     "team_h": 13,
     "team_a": 12,
-    "finished": false
+    "finished": true
   },
   "137": {
     "event": 14,
     "kickoff_time": "2026-12-05T16:35:00Z",
     "team_h": 16,
     "team_a": 7,
-    "finished": false
+    "finished": true
   },
   "139": {
     "event": 14,
     "kickoff_time": "2026-12-05T17:30:00Z",
     "team_h": 18,
     "team_a": 5,
-    "finished": false
+    "finished": true
   },
   "133": {
     "event": 14,
     "kickoff_time": "2026-12-05T20:00:00Z",
     "team_h": 4,
     "team_a": 15,
-    "finished": false
+    "finished": true
   },
   "135": {
     "event": 14,
     "kickoff_time": "2026-12-06T14:00:00Z",
     "team_h": 9,
     "team_a": 10,
-    "finished": false
+    "finished": true
   },
   "138": {
     "event": 14,
     "kickoff_time": "2026-12-06T14:00:00Z",
     "team_h": 17,
     "team_a": 20,
-    "finished": false
+    "finished": true
   },
   "140": {
     "event": 14,
     "kickoff_time": "2026-12-06T16:30:00Z",
     "team_h": 19,
     "team_a": 1,
-    "finished": false
+    "finished": true
   },
   "145": {
     "event": 15,

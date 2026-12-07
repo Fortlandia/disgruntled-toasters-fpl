@@ -1,8 +1,8 @@
 {
-  "updated_utc": "2026-12-07T02:32:47.153790+00:00",
+  "updated_utc": "2026-12-07T13:22:35.862518+00:00",
   "team": "Disgruntled Toasters",
-  "next_gameweek": 14,
-  "league_position": 7,
+  "next_gameweek": 15,
+  "league_position": 10,
   "total_points": 777,
   "bank_millions": 1.0,
   "my_squad_gameweek": 14,
@@ -174,146 +174,47 @@
     }
   ],
   "opponent": {
-    "name": "EL BICHO",
-    "team_id": 5043600,
+    "name": "Reeces Pieces",
+    "team_id": 8334960,
     "squad_gameweek": 14,
     "squad": [
       {
-        "name": "Tzolakis",
-        "club": "Hull City",
+        "name": "Sels",
+        "club": "Nott'm Forest",
         "position": 1,
         "captain": false,
         "vice_captain": false,
-        "total_points": 74,
-        "form": "6.2",
+        "total_points": 35,
+        "form": "2.8",
         "status": "a",
         "news": ""
       },
       {
-        "name": "Virgil",
-        "club": "Liverpool",
+        "name": "Calafiori",
+        "club": "Arsenal",
         "position": 2,
         "captain": false,
         "vice_captain": false,
-        "total_points": 56,
-        "form": "3.4",
+        "total_points": 60,
+        "form": "1.8",
         "status": "a",
         "news": ""
       },
       {
-        "name": "Konsa",
-        "club": "Arsenal",
+        "name": "Ajayi",
+        "club": "Hull City",
         "position": 3,
         "captain": false,
         "vice_captain": false,
-        "total_points": 62,
-        "form": "2.6",
-        "status": "a",
-        "news": ""
-      },
-      {
-        "name": "Bogle",
-        "club": "Leeds",
-        "position": 4,
-        "captain": false,
-        "vice_captain": false,
-        "total_points": 69,
-        "form": "3.6",
-        "status": "a",
-        "news": ""
-      },
-      {
-        "name": "Szoboszlai",
-        "club": "Liverpool",
-        "position": 5,
-        "captain": false,
-        "vice_captain": false,
-        "total_points": 52,
-        "form": "6.0",
-        "status": "a",
-        "news": ""
-      },
-      {
-        "name": "Gibbs-White",
-        "club": "Nott'm Forest",
-        "position": 6,
-        "captain": true,
-        "vice_captain": false,
-        "total_points": 65,
-        "form": "6.2",
-        "status": "a",
-        "news": ""
-      },
-      {
-        "name": "Tavernier",
-        "club": "Bournemouth",
-        "position": 7,
-        "captain": false,
-        "vice_captain": false,
-        "total_points": 79,
-        "form": "4.8",
-        "status": "a",
-        "news": ""
-      },
-      {
-        "name": "Dewsbury-Hall",
-        "club": "Everton",
-        "position": 8,
-        "captain": false,
-        "vice_captain": false,
-        "total_points": 69,
-        "form": "4.8",
-        "status": "a",
-        "news": ""
-      },
-      {
-        "name": "Isak",
-        "club": "Liverpool",
-        "position": 9,
-        "captain": false,
-        "vice_captain": false,
-        "total_points": 72,
-        "form": "3.8",
-        "status": "a",
-        "news": ""
-      },
-      {
-        "name": "N.Jackson",
-        "club": "Aston Villa",
-        "position": 10,
-        "captain": false,
-        "vice_captain": false,
-        "total_points": 61,
-        "form": "3.6",
-        "status": "a",
-        "news": ""
-      },
-      {
-        "name": "Haaland",
-        "club": "Man City",
-        "position": 11,
-        "captain": false,
-        "vice_captain": true,
-        "total_points": 95,
+        "total_points": 63,
         "form": "5.4",
-        "status": "a",
-        "news": ""
-      },
-      {
-        "name": "Verbruggen",
-        "club": "Brighton",
-        "position": 12,
-        "captain": false,
-        "vice_captain": false,
-        "total_points": 80,
-        "form": "5.8",
         "status": "a",
         "news": ""
       },
       {
         "name": "De Cuyper",
         "club": "Brighton",
-        "position": 13,
+        "position": 4,
         "captain": false,
         "vice_captain": false,
         "total_points": 89,
@@ -322,24 +223,123 @@
         "news": ""
       },
       {
-        "name": "Bassey",
-        "club": "Fulham",
+        "name": "Groß",
+        "club": "Brighton",
+        "position": 5,
+        "captain": false,
+        "vice_captain": false,
+        "total_points": 82,
+        "form": "4.4",
+        "status": "a",
+        "news": ""
+      },
+      {
+        "name": "Palmer",
+        "club": "Chelsea",
+        "position": 6,
+        "captain": false,
+        "vice_captain": true,
+        "total_points": 58,
+        "form": "2.6",
+        "status": "a",
+        "news": ""
+      },
+      {
+        "name": "Rogers",
+        "club": "Chelsea",
+        "position": 7,
+        "captain": false,
+        "vice_captain": false,
+        "total_points": 64,
+        "form": "2.8",
+        "status": "a",
+        "news": ""
+      },
+      {
+        "name": "Tavernier",
+        "club": "Bournemouth",
+        "position": 8,
+        "captain": false,
+        "vice_captain": false,
+        "total_points": 79,
+        "form": "4.8",
+        "status": "a",
+        "news": ""
+      },
+      {
+        "name": "Gomez",
+        "club": "Brighton",
+        "position": 9,
+        "captain": false,
+        "vice_captain": false,
+        "total_points": 62,
+        "form": "4.0",
+        "status": "a",
+        "news": ""
+      },
+      {
+        "name": "Haaland",
+        "club": "Man City",
+        "position": 10,
+        "captain": true,
+        "vice_captain": false,
+        "total_points": 95,
+        "form": "5.4",
+        "status": "a",
+        "news": ""
+      },
+      {
+        "name": "N.Jackson",
+        "club": "Aston Villa",
+        "position": 11,
+        "captain": false,
+        "vice_captain": false,
+        "total_points": 61,
+        "form": "3.6",
+        "status": "a",
+        "news": ""
+      },
+      {
+        "name": "Palmer",
+        "club": "Ipswich Town",
+        "position": 12,
+        "captain": false,
+        "vice_captain": false,
+        "total_points": 0,
+        "form": "0.0",
+        "status": "a",
+        "news": ""
+      },
+      {
+        "name": "O'Shea",
+        "club": "Ipswich Town",
+        "position": 13,
+        "captain": false,
+        "vice_captain": false,
+        "total_points": 40,
+        "form": "2.6",
+        "status": "a",
+        "news": ""
+      },
+      {
+        "name": "João Pedro",
+        "club": "Chelsea",
         "position": 14,
         "captain": false,
         "vice_captain": false,
-        "total_points": 42,
-        "form": "1.6",
-        "status": "s",
-        "news": "Suspended until 19 Dec"
+        "total_points": 47,
+        "form": "0.0",
+        "status": "i",
+        "news": "Thigh injury - Unknown return date"
       },
       {
-        "name": "Belloumi",
-        "club": "Hull City",
+        "name": "Tarkowski",
+        "club": "Everton",
         "position": 15,
         "captain": false,
         "vice_captain": false,
-        "total_points": 67,
-        "form": "3.8",
+        "total_points": 52,
+        "form": "-1.0",
         "status": "a",
         "news": ""
       }
@@ -347,83 +347,82 @@
   },
   "shared_players": [
     "De Cuyper",
+    "Groß",
     "Haaland",
-    "Konsa",
     "N.Jackson",
-    "Szoboszlai",
-    "Tavernier",
-    "Virgil"
+    "Rogers",
+    "Tavernier"
   ],
   "fixtures": [
     {
-      "home": "Chelsea",
-      "away": "Liverpool",
-      "kickoff": "2026-12-05T12:30:00Z",
-      "home_difficulty": 4,
-      "away_difficulty": 4
-    },
-    {
-      "home": "Aston Villa",
-      "away": "Crystal Palace",
-      "kickoff": "2026-12-05T15:00:00Z",
-      "home_difficulty": 2,
+      "home": "Fulham",
+      "away": "Brentford",
+      "kickoff": "2026-12-12T15:00:00Z",
+      "home_difficulty": 3,
       "away_difficulty": 3
     },
     {
-      "home": "Bournemouth",
-      "away": "Hull City",
-      "kickoff": "2026-12-05T15:00:00Z",
-      "home_difficulty": 2,
-      "away_difficulty": 4
-    },
-    {
-      "home": "Leeds",
-      "away": "Ipswich Town",
-      "kickoff": "2026-12-05T15:00:00Z",
-      "home_difficulty": 2,
-      "away_difficulty": 3
-    },
-    {
-      "home": "Man Utd",
-      "away": "Coventry City",
-      "kickoff": "2026-12-05T16:35:00Z",
-      "home_difficulty": 2,
-      "away_difficulty": 3
-    },
-    {
-      "home": "Nott'm Forest",
-      "away": "Brighton",
-      "kickoff": "2026-12-05T17:30:00Z",
-      "home_difficulty": 4,
+      "home": "Ipswich Town",
+      "away": "Newcastle",
+      "kickoff": "2026-12-12T15:00:00Z",
+      "home_difficulty": 3,
       "away_difficulty": 2
     },
     {
-      "home": "Brentford",
-      "away": "Man City",
-      "kickoff": "2026-12-05T20:00:00Z",
-      "home_difficulty": 4,
+      "home": "Liverpool",
+      "away": "Leeds",
+      "kickoff": "2026-12-12T15:00:00Z",
+      "home_difficulty": 3,
       "away_difficulty": 4
     },
     {
-      "home": "Everton",
-      "away": "Fulham",
-      "kickoff": "2026-12-06T14:00:00Z",
-      "home_difficulty": 2,
-      "away_difficulty": 3
-    },
-    {
-      "home": "Newcastle",
-      "away": "Sunderland",
-      "kickoff": "2026-12-06T14:00:00Z",
-      "home_difficulty": 2,
-      "away_difficulty": 3
-    },
-    {
-      "home": "Spurs",
-      "away": "Arsenal",
-      "kickoff": "2026-12-06T16:30:00Z",
+      "home": "Man City",
+      "away": "Chelsea",
+      "kickoff": "2026-12-12T17:30:00Z",
       "home_difficulty": 4,
+      "away_difficulty": 5
+    },
+    {
+      "home": "Arsenal",
+      "away": "Bournemouth",
+      "kickoff": "2026-12-13T14:00:00Z",
+      "home_difficulty": 3,
+      "away_difficulty": 5
+    },
+    {
+      "home": "Brighton",
+      "away": "Everton",
+      "kickoff": "2026-12-13T14:00:00Z",
+      "home_difficulty": 3,
+      "away_difficulty": 4
+    },
+    {
+      "home": "Sunderland",
+      "away": "Nott'm Forest",
+      "kickoff": "2026-12-13T14:00:00Z",
+      "home_difficulty": 3,
       "away_difficulty": 3
+    },
+    {
+      "home": "Coventry City",
+      "away": "Aston Villa",
+      "kickoff": "2026-12-13T16:30:00Z",
+      "home_difficulty": 3,
+      "away_difficulty": 2
+    },
+    {
+      "home": "Crystal Palace",
+      "away": "Man Utd",
+      "kickoff": "2026-12-13T19:00:00Z",
+      "home_difficulty": 3,
+      "away_difficulty": 2
+    },
+    {
+      "home": "Hull City",
+      "away": "Spurs",
+      "kickoff": "2026-12-14T20:00:00Z",
+      "home_difficulty": 3,
+      "away_difficulty": 2
     }
   ]
 }
