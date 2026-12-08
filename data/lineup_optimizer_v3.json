@@ -16,10 +16,10 @@
         "expected_minutes": 88.5,
         "xg90": 0.0,
         "xa90": 0.001,
-        "projected_points": 3.09,
+        "projected_points": 2.99,
         "status": "a",
         "news": "",
-        "strength_adjusted_points": 3.05,
+        "strength_adjusted_points": 2.95,
         "opponent_adjustment": -0.04,
         "opponent_league_position": 8,
         "opponent_attack_index": 1.027,
@@ -58,10 +58,10 @@
         "expected_minutes": 86.6,
         "xg90": 0.079,
         "xa90": 0.1,
-        "projected_points": 3.71,
+        "projected_points": 3.73,
         "status": "a",
         "news": "",
-        "strength_adjusted_points": 3.86,
+        "strength_adjusted_points": 3.88,
         "opponent_adjustment": 0.15,
         "opponent_league_position": 18,
         "opponent_attack_index": 0.664,
@@ -205,10 +205,10 @@
         "expected_minutes": 89.2,
         "xg90": 0.708,
         "xa90": 0.073,
-        "projected_points": 4.72,
+        "projected_points": 4.81,
         "status": "a",
         "news": "",
-        "strength_adjusted_points": 5.01,
+        "strength_adjusted_points": 5.1,
         "opponent_adjustment": 0.29,
         "opponent_league_position": 7,
         "opponent_attack_index": 1.282,
@@ -236,7 +236,7 @@
         "opponent_defensive_vulnerability_index": 1.282
       }
     ],
-    "projected_points": 43.65
+    "projected_points": 43.66
   },
   "bench": [
     {
@@ -251,10 +251,10 @@
       "expected_minutes": 90,
       "xg90": 0.058,
       "xa90": 0.006,
-      "projected_points": 3.48,
+      "projected_points": 3.31,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 3.43,
+      "strength_adjusted_points": 3.26,
       "opponent_adjustment": -0.05,
       "opponent_league_position": 8,
       "opponent_attack_index": 1.027,
@@ -325,6 +325,27 @@
     }
   ],
   "captain": {
+    "id": 411,
+    "name": "Haaland",
+    "club": "Man City",
+    "position": 4,
+    "price": 15.8,
+    "opponent": "Chelsea",
+    "home": true,
+    "difficulty": 4,
+    "expected_minutes": 89.2,
+    "xg90": 0.708,
+    "xa90": 0.073,
+    "projected_points": 4.81,
+    "status": "a",
+    "news": "",
+    "strength_adjusted_points": 5.1,
+    "opponent_adjustment": 0.29,
+    "opponent_league_position": 7,
+    "opponent_attack_index": 1.282,
+    "opponent_defensive_vulnerability_index": 1.173
+  },
+  "vice_captain": {
     "id": 115,
     "name": "De Cuyper",
     "club": "Brighton",
@@ -345,40 +366,19 @@
     "opponent_attack_index": 0.882,
     "opponent_defensive_vulnerability_index": 0.991
   },
-  "vice_captain": {
-    "id": 411,
-    "name": "Haaland",
-    "club": "Man City",
-    "position": 4,
-    "price": 15.8,
-    "opponent": "Chelsea",
-    "home": true,
-    "difficulty": 4,
-    "expected_minutes": 89.2,
-    "xg90": 0.708,
-    "xa90": 0.073,
-    "projected_points": 4.72,
-    "status": "a",
-    "news": "",
-    "strength_adjusted_points": 5.01,
-    "opponent_adjustment": 0.29,
-    "opponent_league_position": 7,
-    "opponent_attack_index": 1.282,
-    "opponent_defensive_vulnerability_index": 1.173
-  },
-  "captain_adjusted_total": 48.67,
+  "captain_adjusted_total": 48.76,
   "comparison_to_v2": {
     "previous_formation": "4-4-2",
     "new_formation": "4-4-2",
-    "previous_projected_points": 44.05,
-    "new_projected_points": 43.65,
+    "previous_projected_points": 44.06,
+    "new_projected_points": 43.66,
     "players_added": [
       "N.Jackson"
     ],
     "players_removed": [
       "Evanilson"
     ],
-    "captain_changed": false,
-    "vice_captain_changed": false
+    "captain_changed": true,
+    "vice_captain_changed": true
   }
 }

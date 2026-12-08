@@ -54,18 +54,18 @@
         "club_full": true
       },
       {
-        "id": 31,
-        "name": "Konsa",
-        "club": "Arsenal",
-        "club_id": 1,
+        "id": 469,
+        "name": "N.Williams",
+        "club": "Nott'm Forest",
+        "club_id": 18,
         "position": 2,
         "price": 4.8,
-        "minutes": 1001,
-        "form": 2.6,
-        "xgi_per90": 0.06,
-        "average_fixture_difficulty": 2.6,
+        "minutes": 1212,
+        "form": 2.5,
+        "xgi_per90": 0.18,
+        "average_fixture_difficulty": 2.8,
         "fixtures_evaluated": 5,
-        "score": 12.32,
+        "score": 12.29,
         "already_owned": true,
         "club_full": false
       },
@@ -141,11 +141,11 @@
         "position": 4,
         "price": 15.8,
         "minutes": 1249,
-        "form": 5.4,
+        "form": 6.2,
         "xgi_per90": 0.78,
         "average_fixture_difficulty": 3.0,
         "fixtures_evaluated": 5,
-        "score": 20.7,
+        "score": 22.3,
         "already_owned": true,
         "club_full": false
       },
@@ -182,7 +182,7 @@
         "club_full": false
       }
     ],
-    "score": 196.06
+    "score": 197.63
   },
   "bench": [
     {
@@ -198,22 +198,6 @@
       "average_fixture_difficulty": 3.0,
       "fixtures_evaluated": 5,
       "score": 13.76,
-      "already_owned": true,
-      "club_full": false
-    },
-    {
-      "id": 469,
-      "name": "N.Williams",
-      "club": "Nott'm Forest",
-      "club_id": 18,
-      "position": 2,
-      "price": 4.8,
-      "minutes": 1212,
-      "form": 2.4,
-      "xgi_per90": 0.18,
-      "average_fixture_difficulty": 2.8,
-      "fixtures_evaluated": 5,
-      "score": 12.09,
       "already_owned": true,
       "club_full": false
     },
@@ -234,6 +218,22 @@
       "club_full": false
     },
     {
+      "id": 31,
+      "name": "Konsa",
+      "club": "Arsenal",
+      "club_id": 1,
+      "position": 2,
+      "price": 4.8,
+      "minutes": 1001,
+      "form": 1.2,
+      "xgi_per90": 0.06,
+      "average_fixture_difficulty": 2.6,
+      "fixtures_evaluated": 5,
+      "score": 9.52,
+      "already_owned": true,
+      "club_full": false
+    },
+    {
       "id": 1,
       "name": "Raya",
       "club": "Arsenal",
@@ -241,11 +241,11 @@
       "position": 1,
       "price": 6.2,
       "minutes": 1239,
-      "form": 2.8,
+      "form": 2.0,
       "xgi_per90": 0.0,
       "average_fixture_difficulty": 2.6,
       "fixtures_evaluated": 5,
-      "score": 12.4,
+      "score": 10.8,
       "already_owned": true,
       "club_full": false
     }
@@ -267,19 +267,19 @@
     "club_full": true
   },
   "vice_captain": {
-    "id": 368,
-    "name": "Szoboszlai",
-    "club": "Liverpool",
-    "club_id": 14,
-    "position": 3,
-    "price": 6.9,
-    "minutes": 931,
-    "form": 6.0,
-    "xgi_per90": 0.46,
-    "average_fixture_difficulty": 2.6,
+    "id": 411,
+    "name": "Haaland",
+    "club": "Man City",
+    "club_id": 15,
+    "position": 4,
+    "price": 15.8,
+    "minutes": 1249,
+    "form": 6.2,
+    "xgi_per90": 0.78,
+    "average_fixture_difficulty": 3.0,
     "fixtures_evaluated": 5,
-    "score": 21.1,
+    "score": 22.3,
     "already_owned": true,
-    "club_full": true
+    "club_full": false
   }
 }
