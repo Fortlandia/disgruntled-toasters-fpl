@@ -33,7 +33,7 @@
         "expected_minutes": 81.3,
         "xg90": 0.258,
         "xa90": 0.217,
-        "projected_points": 4.95,
+        "projected_points": 4.89,
         "status": "a",
         "news": ""
       },
@@ -65,7 +65,7 @@
         "expected_minutes": 90,
         "xg90": 0.054,
         "xa90": 0.037,
-        "projected_points": 3.64,
+        "projected_points": 3.62,
         "status": "a",
         "news": ""
       },
@@ -97,7 +97,7 @@
         "expected_minutes": 88.6,
         "xg90": 0.269,
         "xa90": 0.259,
-        "projected_points": 4.42,
+        "projected_points": 4.25,
         "status": "a",
         "news": ""
       },
@@ -113,7 +113,7 @@
         "expected_minutes": 81.5,
         "xg90": 0.223,
         "xa90": 0.218,
-        "projected_points": 4.27,
+        "projected_points": 4.16,
         "status": "a",
         "news": ""
       },
@@ -129,7 +129,7 @@
         "expected_minutes": 84.6,
         "xg90": 0.236,
         "xa90": 0.223,
-        "projected_points": 4.15,
+        "projected_points": 4.12,
         "status": "a",
         "news": ""
       },
@@ -145,7 +145,7 @@
         "expected_minutes": 86.4,
         "xg90": 0.386,
         "xa90": 0.225,
-        "projected_points": 4.03,
+        "projected_points": 4.08,
         "status": "a",
         "news": ""
       },
@@ -177,30 +177,14 @@
         "expected_minutes": 84.2,
         "xg90": 0.454,
         "xa90": 0.105,
-        "projected_points": 3.5,
+        "projected_points": 3.39,
         "status": "a",
         "news": ""
       }
     ],
-    "projected_points": 44.06
+    "projected_points": 43.61
   },
   "bench": [
-    {
-      "id": 166,
-      "name": "N.Jackson",
-      "club": "Aston Villa",
-      "position": 4,
-      "price": 7.1,
-      "opponent": "Coventry City",
-      "home": false,
-      "difficulty": 2,
-      "expected_minutes": 77.5,
-      "xg90": 0.377,
-      "xa90": 0.106,
-      "projected_points": 3.49,
-      "status": "a",
-      "news": ""
-    },
     {
       "id": 40,
       "name": "Rogers",
@@ -213,7 +197,7 @@
       "expected_minutes": 88.6,
       "xg90": 0.275,
       "xa90": 0.156,
-      "projected_points": 3.33,
+      "projected_points": 3.36,
       "status": "a",
       "news": ""
     },
@@ -234,6 +218,22 @@
       "news": ""
     },
     {
+      "id": 166,
+      "name": "N.Jackson",
+      "club": "Aston Villa",
+      "position": 4,
+      "price": 7.1,
+      "opponent": "Coventry City",
+      "home": false,
+      "difficulty": 2,
+      "expected_minutes": 77.5,
+      "xg90": 0.377,
+      "xa90": 0.106,
+      "projected_points": 3.3,
+      "status": "a",
+      "news": ""
+    },
+    {
       "id": 57,
       "name": "Petrović",
       "club": "Bournemouth",
@@ -245,7 +245,7 @@
       "expected_minutes": 90,
       "xg90": 0.0,
       "xa90": 0.0,
-      "projected_points": 2.55,
+      "projected_points": 2.6,
       "status": "a",
       "news": ""
     }
@@ -262,7 +262,7 @@
     "expected_minutes": 81.3,
     "xg90": 0.258,
     "xa90": 0.217,
-    "projected_points": 4.95,
+    "projected_points": 4.89,
     "status": "a",
     "news": ""
   },

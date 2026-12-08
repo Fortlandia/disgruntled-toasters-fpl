@@ -1,6 +1,6 @@
 # 🍞 Disgruntled Toasters — Fixture Command Center
 
-Updated (UTC): 2026-12-08T04:22:51.255984+00:00
+Updated (UTC): 2026-12-08T18:23:31.057347+00:00
 **Next unfinished GW:** 15 · **Squad snapshot:** GW14
 
 ## Six-gameweek fixture watch
