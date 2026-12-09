@@ -1,6 +1,6 @@
 # 🍞 Disgruntled Toasters — Fixture Command Center
 
-Updated (UTC): 2026-12-09T05:44:22.753952+00:00
+Updated (UTC): 2026-12-09T20:56:15.875448+00:00
 **Next unfinished GW:** 15 · **Squad snapshot:** GW14
 
 ## Six-gameweek fixture watch
@@ -24,8 +24,8 @@ None currently listed in the FPL feed.
 
 ## International breaks and other competitions
 
-- **2026-12-09 · UEFA Champions League** — Arsenal FC vs Real Madrid CF — 2026-12-09T20:00:00Z (UTC) (**TIMED**; source: football-data.org v4 (API))
-- **2026-12-09 · UEFA Champions League** — Liverpool FC vs FC Porto — 2026-12-09T20:00:00Z (UTC) (**TIMED**; source: football-data.org v4 (API))
+- **2026-12-09 · UEFA Champions League** — Arsenal FC vs Real Madrid CF — 2026-12-09T20:00:00Z (UTC) (**IN_PLAY**; source: football-data.org v4 (API))
+- **2026-12-09 · UEFA Champions League** — Liverpool FC vs FC Porto — 2026-12-09T20:00:00Z (UTC) (**IN_PLAY**; source: football-data.org v4 (API))
 - **2027-01-19 · UEFA Champions League** — FC Internazionale Milano vs Liverpool FC — 2027-01-19T20:00:00Z (UTC) (**TIMED**; source: football-data.org v4 (API))
 - **2027-01-19 · UEFA Champions League** — Aston Villa FC vs Borussia Dortmund — 2027-01-19T20:00:00Z (UTC) (**TIMED**; source: football-data.org v4 (API))
 - **2027-01-20 · UEFA Champions League** — Racing Club de Lens vs Manchester City FC — 2027-01-20T20:00:00Z (UTC) (**TIMED**; source: football-data.org v4 (API))

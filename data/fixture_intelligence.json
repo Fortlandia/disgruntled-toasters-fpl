@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-09T05:44:22.753952+00:00",
+  "generated_utc": "2026-12-09T20:56:15.875448+00:00",
   "source": "Official FPL API via fetch_fpl.py; optional manually maintained football_calendar.json",
   "current_gameweek": 15,
   "squad_source_gameweek": 14,
@@ -2131,7 +2131,7 @@
       "date": "2026-12-09",
       "competition": "UEFA Champions League",
       "description": "Arsenal FC vs Real Madrid CF — 2026-12-09T20:00:00Z (UTC)",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "source": "football-data.org v4 (API)",
       "fixture_id": 575280,
       "premier_league_clubs": [
@@ -2142,7 +2142,7 @@
       "date": "2026-12-09",
       "competition": "UEFA Champions League",
       "description": "Liverpool FC vs FC Porto — 2026-12-09T20:00:00Z (UTC)",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "source": "football-data.org v4 (API)",
       "fixture_id": 575295,
       "premier_league_clubs": [

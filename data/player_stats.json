@@ -7083,9 +7083,9 @@
     "expected_goals": "0.06",
     "expected_assists": "0.53",
     "minutes": 289,
-    "status": "d",
-    "news": "Illness - 75% chance of playing",
-    "chance_next_round": 75
+    "status": "a",
+    "news": "",
+    "chance_next_round": 100
   },
   {
     "id": 358,
@@ -7243,9 +7243,9 @@
     "expected_goals": "1.24",
     "expected_assists": "1.91",
     "minutes": 601,
-    "status": "d",
-    "news": "Calf injury - 50% chance of playing",
-    "chance_next_round": 50
+    "status": "a",
+    "news": "",
+    "chance_next_round": 100
   },
   {
     "id": 368,

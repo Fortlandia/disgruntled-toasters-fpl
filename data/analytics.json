@@ -5372,8 +5372,8 @@
       "fixture": "Leeds",
       "home": true,
       "difficulty": 3,
-      "status": "d",
-      "news": "Calf injury - 50% chance of playing",
+      "status": "a",
+      "news": "",
       "score": 8.36
     },
     {
@@ -6107,8 +6107,8 @@
       "fixture": "Leeds",
       "home": true,
       "difficulty": 3,
-      "status": "d",
-      "news": "Illness - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "score": 7.92
     },
     {
