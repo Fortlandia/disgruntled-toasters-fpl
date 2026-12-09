@@ -1,39 +1,6 @@
 {
   "events": [
     {
-      "date": "2026-12-08",
-      "competition": "UEFA Champions League",
-      "description": "FC Barcelona vs Manchester City FC — 2026-12-08T20:00:00Z (UTC)",
-      "status": "TIMED",
-      "source": "football-data.org v4 (API)",
-      "fixture_id": 575415,
-      "premier_league_clubs": [
-        "Man City"
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "competition": "UEFA Champions League",
-      "description": "Aston Villa FC vs Paris Saint-Germain FC — 2026-12-08T20:00:00Z (UTC)",
-      "status": "TIMED",
-      "source": "football-data.org v4 (API)",
-      "fixture_id": 575416,
-      "premier_league_clubs": [
-        "Aston Villa"
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "competition": "UEFA Champions League",
-      "description": "Manchester United FC vs RB Leipzig — 2026-12-08T20:00:00Z (UTC)",
-      "status": "TIMED",
-      "source": "football-data.org v4 (API)",
-      "fixture_id": 575420,
-      "premier_league_clubs": [
-        "Man Utd"
-      ]
-    },
-    {
       "date": "2026-12-09",
       "competition": "UEFA Champions League",
       "description": "Arsenal FC vs Real Madrid CF — 2026-12-09T20:00:00Z (UTC)",

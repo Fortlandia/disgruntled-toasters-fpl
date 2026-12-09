@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-08T18:23:31.057347+00:00",
+  "generated_utc": "2026-12-09T05:44:22.753952+00:00",
   "source": "Official FPL API via fetch_fpl.py; optional manually maintained football_calendar.json",
   "current_gameweek": 15,
   "squad_source_gameweek": 14,
@@ -2127,39 +2127,6 @@
   "unassigned_fixtures": [],
   "fixture_changes_since_previous_run": [],
   "calendar_events": [
-    {
-      "date": "2026-12-08",
-      "competition": "UEFA Champions League",
-      "description": "FC Barcelona vs Manchester City FC — 2026-12-08T20:00:00Z (UTC)",
-      "status": "TIMED",
-      "source": "football-data.org v4 (API)",
-      "fixture_id": 575415,
-      "premier_league_clubs": [
-        "Man City"
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "competition": "UEFA Champions League",
-      "description": "Aston Villa FC vs Paris Saint-Germain FC — 2026-12-08T20:00:00Z (UTC)",
-      "status": "TIMED",
-      "source": "football-data.org v4 (API)",
-      "fixture_id": 575416,
-      "premier_league_clubs": [
-        "Aston Villa"
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "competition": "UEFA Champions League",
-      "description": "Manchester United FC vs RB Leipzig — 2026-12-08T20:00:00Z (UTC)",
-      "status": "TIMED",
-      "source": "football-data.org v4 (API)",
-      "fixture_id": 575420,
-      "premier_league_clubs": [
-        "Man Utd"
-      ]
-    },
     {
       "date": "2026-12-09",
       "competition": "UEFA Champions League",

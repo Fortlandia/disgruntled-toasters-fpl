@@ -384,7 +384,7 @@
       "name": "Lewis-Potter",
       "club": "Brentford",
       "position": 3,
-      "price": 5.5,
+      "price": 5.6,
       "form": 5.8,
       "xgi_per90": 0.36,
       "fixture": "Fulham",
@@ -896,7 +896,7 @@
       "name": "Lewis-Potter",
       "club": "Brentford",
       "position": 3,
-      "price": 5.5,
+      "price": 5.6,
       "form": 5.8,
       "xgi_per90": 0.36,
       "fixture": "Fulham",
@@ -2537,8 +2537,8 @@
       "fixture": "Crystal Palace",
       "home": false,
       "difficulty": 2,
-      "status": "d",
-      "news": "Unspecified injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "score": 13.03
     },
     {
@@ -3917,8 +3917,8 @@
       "fixture": "Crystal Palace",
       "home": false,
       "difficulty": 2,
-      "status": "d",
-      "news": "Unspecified injury - 50% chance of playing",
+      "status": "a",
+      "news": "",
       "score": 10.6
     },
     {
@@ -5411,14 +5411,14 @@
       "name": "Mings",
       "club": "Aston Villa",
       "position": 2,
-      "price": 4.5,
+      "price": 4.4,
       "form": 0.0,
       "xgi_per90": 0.05,
       "fixture": "Coventry City",
       "home": false,
       "difficulty": 2,
-      "status": "d",
-      "news": "Hamstring injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "score": 8.23
     },
     {

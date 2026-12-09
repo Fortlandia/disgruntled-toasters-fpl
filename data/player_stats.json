@@ -516,16 +516,16 @@
     "name": "Mings",
     "club": "Aston Villa",
     "position": 2,
-    "price": 4.5,
+    "price": 4.4,
     "total_points": 18,
     "form": "0.0",
     "points_per_game": "3.0",
     "expected_goals": "0.20",
     "expected_assists": "0.03",
     "minutes": 441,
-    "status": "d",
-    "news": "Hamstring injury - 75% chance of playing",
-    "chance_next_round": 75
+    "status": "a",
+    "news": "",
+    "chance_next_round": 100
   },
   {
     "id": 34,
@@ -1588,7 +1588,7 @@
     "name": "Lewis-Potter",
     "club": "Brentford",
     "position": 3,
-    "price": 5.5,
+    "price": 5.6,
     "total_points": 62,
     "form": "5.8",
     "points_per_game": "4.4",
@@ -8251,9 +8251,9 @@
     "expected_goals": "0.86",
     "expected_assists": "0.60",
     "minutes": 1089,
-    "status": "d",
-    "news": "Unspecified injury - 50% chance of playing",
-    "chance_next_round": 50
+    "status": "a",
+    "news": "",
+    "chance_next_round": 100
   },
   {
     "id": 419,
@@ -8331,9 +8331,9 @@
     "expected_goals": "0.63",
     "expected_assists": "0.75",
     "minutes": 605,
-    "status": "d",
-    "news": "Unspecified injury - 75% chance of playing",
-    "chance_next_round": 75
+    "status": "a",
+    "news": "",
+    "chance_next_round": 100
   },
   {
     "id": 424,

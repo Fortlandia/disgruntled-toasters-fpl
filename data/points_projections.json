@@ -806,6 +806,22 @@
       "news": ""
     },
     {
+      "id": 423,
+      "name": "Shaw",
+      "club": "Man Utd",
+      "position": 2,
+      "price": 4.2,
+      "opponent": "Crystal Palace",
+      "home": false,
+      "difficulty": 2,
+      "expected_minutes": 86.4,
+      "xg90": 0.094,
+      "xa90": 0.112,
+      "projected_points": 4.29,
+      "status": "a",
+      "news": ""
+    },
+    {
       "id": 183,
       "name": "Rudoni",
       "club": "Coventry City",
@@ -1026,22 +1042,6 @@
       "xg90": 0.285,
       "xa90": 0.142,
       "projected_points": 4.13,
-      "status": "a",
-      "news": ""
-    },
-    {
-      "id": 25,
-      "name": "Gyökeres",
-      "club": "Arsenal",
-      "position": 4,
-      "price": 6.9,
-      "opponent": "Bournemouth",
-      "home": true,
-      "difficulty": 3,
-      "expected_minutes": 90,
-      "xg90": 0.384,
-      "xa90": 0.315,
-      "projected_points": 4.12,
       "status": "a",
       "news": ""
     }
