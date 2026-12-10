@@ -133,22 +133,6 @@
       "club_full": false
     },
     {
-      "id": 356,
-      "name": "Virgil",
-      "club": "Liverpool",
-      "club_id": 14,
-      "position": 2,
-      "price": 6.5,
-      "minutes": 1260,
-      "form": 3.2,
-      "xgi_per90": 0.09,
-      "average_fixture_difficulty": 2.6,
-      "fixtures_evaluated": 5,
-      "score": 13.65,
-      "already_owned": true,
-      "club_full": true
-    },
-    {
       "id": 469,
       "name": "N.Williams",
       "club": "Nott'm Forest",

@@ -38,22 +38,6 @@
         "club_full": false
       },
       {
-        "id": 356,
-        "name": "Virgil",
-        "club": "Liverpool",
-        "club_id": 14,
-        "position": 2,
-        "price": 6.5,
-        "minutes": 1260,
-        "form": 3.2,
-        "xgi_per90": 0.09,
-        "average_fixture_difficulty": 2.6,
-        "fixtures_evaluated": 5,
-        "score": 13.65,
-        "already_owned": true,
-        "club_full": true
-      },
-      {
         "id": 469,
         "name": "N.Williams",
         "club": "Nott'm Forest",
@@ -66,6 +50,22 @@
         "average_fixture_difficulty": 2.8,
         "fixtures_evaluated": 5,
         "score": 12.29,
+        "already_owned": true,
+        "club_full": false
+      },
+      {
+        "id": 173,
+        "name": "Thomas",
+        "club": "Coventry City",
+        "club_id": 7,
+        "position": 2,
+        "price": 4.0,
+        "minutes": 1036,
+        "form": 3.2,
+        "xgi_per90": 0.13,
+        "average_fixture_difficulty": 3.6,
+        "fixtures_evaluated": 5,
+        "score": 11.83,
         "already_owned": true,
         "club_full": false
       },
@@ -182,25 +182,9 @@
         "club_full": true
       }
     ],
-    "score": 189.97
+    "score": 188.15
   },
   "bench": [
-    {
-      "id": 173,
-      "name": "Thomas",
-      "club": "Coventry City",
-      "club_id": 7,
-      "position": 2,
-      "price": 4.0,
-      "minutes": 1036,
-      "form": 3.2,
-      "xgi_per90": 0.13,
-      "average_fixture_difficulty": 3.6,
-      "fixtures_evaluated": 5,
-      "score": 11.83,
-      "already_owned": true,
-      "club_full": false
-    },
     {
       "id": 166,
       "name": "N.Jackson",

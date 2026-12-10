@@ -1,28 +1,6 @@
 {
   "events": [
     {
-      "date": "2026-12-09",
-      "competition": "UEFA Champions League",
-      "description": "Arsenal FC vs Real Madrid CF — 2026-12-09T20:00:00Z (UTC)",
-      "status": "IN_PLAY",
-      "source": "football-data.org v4 (API)",
-      "fixture_id": 575280,
-      "premier_league_clubs": [
-        "Arsenal"
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "competition": "UEFA Champions League",
-      "description": "Liverpool FC vs FC Porto — 2026-12-09T20:00:00Z (UTC)",
-      "status": "IN_PLAY",
-      "source": "football-data.org v4 (API)",
-      "fixture_id": 575295,
-      "premier_league_clubs": [
-        "Liverpool"
-      ]
-    },
-    {
       "date": "2027-01-19",
       "competition": "UEFA Champions League",
       "description": "FC Internazionale Milano vs Liverpool FC — 2027-01-19T20:00:00Z (UTC)",

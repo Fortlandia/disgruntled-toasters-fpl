@@ -2,7 +2,7 @@
   "gameweek": 15,
   "methodology": "Experimental formation optimization using opponent-adjusted projected points. Not backtested. Uses latest published squad.",
   "recommended_lineup": {
-    "formation": "4-4-2",
+    "formation": "3-5-2",
     "players": [
       {
         "id": 1,
@@ -89,27 +89,6 @@
         "opponent_defensive_vulnerability_index": 1.136
       },
       {
-        "id": 356,
-        "name": "Virgil",
-        "club": "Liverpool",
-        "position": 2,
-        "price": 6.5,
-        "opponent": "Leeds",
-        "home": true,
-        "difficulty": 3,
-        "expected_minutes": 90,
-        "xg90": 0.054,
-        "xa90": 0.037,
-        "projected_points": 3.62,
-        "status": "a",
-        "news": "",
-        "strength_adjusted_points": 3.51,
-        "opponent_adjustment": -0.11,
-        "opponent_league_position": 5,
-        "opponent_attack_index": 0.991,
-        "opponent_defensive_vulnerability_index": 0.736
-      },
-      {
         "id": 124,
         "name": "Groß",
         "club": "Brighton",
@@ -194,6 +173,27 @@
         "opponent_defensive_vulnerability_index": 0.7
       },
       {
+        "id": 40,
+        "name": "Rogers",
+        "club": "Chelsea",
+        "position": 3,
+        "price": 8.0,
+        "opponent": "Man City",
+        "home": false,
+        "difficulty": 5,
+        "expected_minutes": 88.6,
+        "xg90": 0.275,
+        "xa90": 0.156,
+        "projected_points": 3.36,
+        "status": "a",
+        "news": "",
+        "strength_adjusted_points": 3.26,
+        "opponent_adjustment": -0.1,
+        "opponent_league_position": 2,
+        "opponent_attack_index": 1.282,
+        "opponent_defensive_vulnerability_index": 0.918
+      },
+      {
         "id": 411,
         "name": "Haaland",
         "club": "Man City",
@@ -236,30 +236,9 @@
         "opponent_defensive_vulnerability_index": 1.282
       }
     ],
-    "projected_points": 43.11
+    "projected_points": 42.86
   },
   "bench": [
-    {
-      "id": 40,
-      "name": "Rogers",
-      "club": "Chelsea",
-      "position": 3,
-      "price": 8.0,
-      "opponent": "Man City",
-      "home": false,
-      "difficulty": 5,
-      "expected_minutes": 88.6,
-      "xg90": 0.275,
-      "xa90": 0.156,
-      "projected_points": 3.36,
-      "status": "a",
-      "news": "",
-      "strength_adjusted_points": 3.26,
-      "opponent_adjustment": -0.1,
-      "opponent_league_position": 2,
-      "opponent_attack_index": 1.282,
-      "opponent_defensive_vulnerability_index": 0.918
-    },
     {
       "id": 31,
       "name": "Konsa",
@@ -301,6 +280,27 @@
       "opponent_league_position": 1,
       "opponent_attack_index": 1.064,
       "opponent_defensive_vulnerability_index": 0.7
+    },
+    {
+      "id": 356,
+      "name": "Virgil",
+      "club": "Liverpool",
+      "position": 2,
+      "price": 6.5,
+      "opponent": "Leeds",
+      "home": true,
+      "difficulty": 3,
+      "expected_minutes": 67.5,
+      "xg90": 0.054,
+      "xa90": 0.037,
+      "projected_points": 2.71,
+      "status": "d",
+      "news": "Knee injury - 75% chance of playing",
+      "strength_adjusted_points": 2.63,
+      "opponent_adjustment": -0.08,
+      "opponent_league_position": 5,
+      "opponent_attack_index": 0.991,
+      "opponent_defensive_vulnerability_index": 0.736
     },
     {
       "id": 57,
@@ -366,12 +366,12 @@
     "opponent_attack_index": 0.882,
     "opponent_defensive_vulnerability_index": 0.991
   },
-  "captain_adjusted_total": 48.21,
+  "captain_adjusted_total": 47.96,
   "comparison_to_v2": {
-    "previous_formation": "4-4-2",
-    "new_formation": "4-4-2",
-    "previous_projected_points": 43.61,
-    "new_projected_points": 43.11,
+    "previous_formation": "3-5-2",
+    "new_formation": "3-5-2",
+    "previous_projected_points": 43.35,
+    "new_projected_points": 42.86,
     "players_added": [
       "N.Jackson"
     ],
