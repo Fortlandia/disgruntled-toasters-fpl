@@ -2708,7 +2708,7 @@
     "name": "Gusto",
     "club": "Chelsea",
     "position": 2,
-    "price": 4.8,
+    "price": 4.7,
     "total_points": 11,
     "form": "1.0",
     "points_per_game": "1.1",
@@ -3812,7 +3812,7 @@
     "name": "Richards",
     "club": "Crystal Palace",
     "position": 2,
-    "price": 4.9,
+    "price": 4.8,
     "total_points": 36,
     "form": "2.2",
     "points_per_game": "2.6",
@@ -3852,7 +3852,7 @@
     "expected_assists": "1.08",
     "minutes": 1098,
     "status": "d",
-    "news": "Unspecified injury - 75% chance of playing",
+    "news": "Knee injury - 75% chance of playing",
     "chance_next_round": 75
   },
   {
@@ -4219,9 +4219,9 @@
     "expected_goals": "0.00",
     "expected_assists": "0.03",
     "minutes": 189,
-    "status": "d",
-    "news": "Calf injury - 50% chance of playing",
-    "chance_next_round": 50
+    "status": "a",
+    "news": "",
+    "chance_next_round": 100
   },
   {
     "id": 588,
@@ -4283,9 +4283,9 @@
     "expected_goals": "0.27",
     "expected_assists": "0.04",
     "minutes": 145,
-    "status": "a",
-    "news": "",
-    "chance_next_round": 100
+    "status": "d",
+    "news": "Illness - 75% chance of playing",
+    "chance_next_round": 75
   },
   {
     "id": 644,
@@ -5659,9 +5659,9 @@
     "expected_goals": "1.24",
     "expected_assists": "0.08",
     "minutes": 128,
-    "status": "i",
-    "news": "Thigh injury - Expected back 14 Dec",
-    "chance_next_round": 0
+    "status": "d",
+    "news": "Thigh injury - 50% chance of playing",
+    "chance_next_round": 50
   },
   {
     "id": 556,
@@ -5739,9 +5739,9 @@
     "expected_goals": "0.18",
     "expected_assists": "0.32",
     "minutes": 700,
-    "status": "d",
-    "news": "Calf injury - 25% chance of playing",
-    "chance_next_round": 25
+    "status": "i",
+    "news": "Calf injury - Unknown return date",
+    "chance_next_round": 0
   },
   {
     "id": 585,
@@ -8779,9 +8779,9 @@
     "expected_goals": "0.02",
     "expected_assists": "0.01",
     "minutes": 183,
-    "status": "d",
-    "news": "Hamstring injury - 75% chance of playing",
-    "chance_next_round": 75
+    "status": "i",
+    "news": "Hamstring injury - Unknown return date",
+    "chance_next_round": 0
   },
   {
     "id": 451,
@@ -10043,9 +10043,9 @@
     "expected_goals": "0.66",
     "expected_assists": "0.53",
     "minutes": 477,
-    "status": "i",
-    "news": "Ankle injury - Unknown return date",
-    "chance_next_round": 0
+    "status": "a",
+    "news": "",
+    "chance_next_round": 100
   },
   {
     "id": 515,
@@ -10603,9 +10603,9 @@
     "expected_goals": "0.59",
     "expected_assists": "0.53",
     "minutes": 1195,
-    "status": "a",
-    "news": "",
-    "chance_next_round": null
+    "status": "d",
+    "news": "Unspecified injury - 75% chance of playing",
+    "chance_next_round": 75
   },
   {
     "id": 546,

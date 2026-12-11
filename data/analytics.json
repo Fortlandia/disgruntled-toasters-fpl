@@ -2492,8 +2492,8 @@
       "fixture": "Ipswich Town",
       "home": false,
       "difficulty": 2,
-      "status": "d",
-      "news": "Hamstring injury - 75% chance of playing",
+      "status": "i",
+      "news": "Hamstring injury - Unknown return date",
       "score": 13.07
     },
     {
@@ -2687,8 +2687,8 @@
       "fixture": "Nott'm Forest",
       "home": true,
       "difficulty": 3,
-      "status": "a",
-      "news": "",
+      "status": "d",
+      "news": "Unspecified injury - 75% chance of playing",
       "score": 12.82
     },
     {
@@ -3872,8 +3872,8 @@
       "fixture": "Spurs",
       "home": true,
       "difficulty": 3,
-      "status": "i",
-      "news": "Thigh injury - Expected back 14 Dec",
+      "status": "d",
+      "news": "Thigh injury - 50% chance of playing",
       "score": 10.64
     },
     {
@@ -3956,7 +3956,7 @@
       "name": "Richards",
       "club": "Crystal Palace",
       "position": 2,
-      "price": 4.9,
+      "price": 4.8,
       "form": 2.2,
       "xgi_per90": 0.03,
       "fixture": "Man Utd",
@@ -4127,8 +4127,8 @@
       "fixture": "Spurs",
       "home": true,
       "difficulty": 3,
-      "status": "d",
-      "news": "Calf injury - 25% chance of playing",
+      "status": "i",
+      "news": "Calf injury - Unknown return date",
       "score": 10.32
     },
     {
@@ -4787,8 +4787,8 @@
       "fixture": "Hull City",
       "home": false,
       "difficulty": 2,
-      "status": "i",
-      "news": "Ankle injury - Unknown return date",
+      "status": "a",
+      "news": "",
       "score": 9.12
     },
     {
@@ -4907,8 +4907,8 @@
       "fixture": "Man Utd",
       "home": true,
       "difficulty": 3,
-      "status": "a",
-      "news": "",
+      "status": "d",
+      "news": "Illness - 75% chance of playing",
       "score": 8.96
     },
     {
@@ -5298,7 +5298,7 @@
       "home": true,
       "difficulty": 3,
       "status": "d",
-      "news": "Unspecified injury - 75% chance of playing",
+      "news": "Knee injury - 75% chance of playing",
       "score": 8.37
     },
     {
@@ -7202,8 +7202,8 @@
       "fixture": "Man Utd",
       "home": true,
       "difficulty": 3,
-      "status": "d",
-      "news": "Calf injury - 50% chance of playing",
+      "status": "a",
+      "news": "",
       "score": 6.07
     },
     {
@@ -8546,7 +8546,7 @@
       "name": "Gusto",
       "club": "Chelsea",
       "position": 2,
-      "price": 4.8,
+      "price": 4.7,
       "form": 1.0,
       "xgi_per90": 0.15,
       "fixture": "Man City",
