@@ -226,12 +226,12 @@
       "opponent": "Leeds",
       "home": true,
       "difficulty": 3,
-      "expected_minutes": 67.5,
+      "expected_minutes": 45.0,
       "xg90": 0.054,
       "xa90": 0.037,
-      "projected_points": 2.71,
+      "projected_points": 1.81,
       "status": "d",
-      "news": "Knee injury - 75% chance of playing"
+      "news": "Knee injury - 50% chance of playing"
     },
     {
       "id": 57,

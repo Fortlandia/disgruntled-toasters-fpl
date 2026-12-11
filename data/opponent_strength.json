@@ -419,27 +419,6 @@
       "opponent_defensive_vulnerability_index": 0.918
     },
     {
-      "id": 356,
-      "name": "Virgil",
-      "club": "Liverpool",
-      "position": 2,
-      "price": 6.5,
-      "opponent": "Leeds",
-      "home": true,
-      "difficulty": 3,
-      "expected_minutes": 67.5,
-      "xg90": 0.054,
-      "xa90": 0.037,
-      "projected_points": 2.71,
-      "status": "d",
-      "news": "Knee injury - 75% chance of playing",
-      "strength_adjusted_points": 2.63,
-      "opponent_adjustment": -0.08,
-      "opponent_league_position": 5,
-      "opponent_attack_index": 0.991,
-      "opponent_defensive_vulnerability_index": 0.736
-    },
-    {
       "id": 57,
       "name": "Petrović",
       "club": "Bournemouth",
@@ -459,6 +438,27 @@
       "opponent_league_position": 1,
       "opponent_attack_index": 1.064,
       "opponent_defensive_vulnerability_index": 0.7
+    },
+    {
+      "id": 356,
+      "name": "Virgil",
+      "club": "Liverpool",
+      "position": 2,
+      "price": 6.5,
+      "opponent": "Leeds",
+      "home": true,
+      "difficulty": 3,
+      "expected_minutes": 45.0,
+      "xg90": 0.054,
+      "xa90": 0.037,
+      "projected_points": 1.81,
+      "status": "d",
+      "news": "Knee injury - 50% chance of playing",
+      "strength_adjusted_points": 1.76,
+      "opponent_adjustment": -0.05,
+      "opponent_league_position": 5,
+      "opponent_attack_index": 0.991,
+      "opponent_defensive_vulnerability_index": 0.736
     }
   ],
   "top_players": [

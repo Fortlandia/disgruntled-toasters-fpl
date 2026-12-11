@@ -932,8 +932,8 @@
       "fixture": "Everton",
       "home": true,
       "difficulty": 3,
-      "status": "i",
-      "news": "Ankle injury - Unknown return date",
+      "status": "d",
+      "news": "Ankle injury - 75% chance of playing",
       "score": 19.05
     },
     {
@@ -1517,8 +1517,8 @@
       "fixture": "Liverpool",
       "home": false,
       "difficulty": 4,
-      "status": "d",
-      "news": "Knock - 75% chance of playing",
+      "status": "i",
+      "news": "Thigh injury - Expected back 1 Jan",
       "score": 15.69
     },
     {
@@ -1548,7 +1548,7 @@
       "home": false,
       "difficulty": 3,
       "status": "i",
-      "news": "Ankle injury - Expected back 12 Dec",
+      "news": "Ankle injury - Expected back 19 Dec",
       "score": 15.49
     },
     {
@@ -1682,8 +1682,8 @@
       "fixture": "Nott'm Forest",
       "home": true,
       "difficulty": 3,
-      "status": "a",
-      "news": "",
+      "status": "d",
+      "news": "Unspecified injury - 75% chance of playing",
       "score": 15.16
     },
     {
@@ -2252,8 +2252,8 @@
       "fixture": "Sunderland",
       "home": false,
       "difficulty": 3,
-      "status": "a",
-      "news": "",
+      "status": "d",
+      "news": "Illness - 75% chance of playing",
       "score": 13.55
     },
     {
@@ -2417,8 +2417,8 @@
       "fixture": "Brentford",
       "home": true,
       "difficulty": 3,
-      "status": "d",
-      "news": "Ankle injury - 75% chance of playing",
+      "status": "i",
+      "news": "Ankle injury - Expected back 16 Jan",
       "score": 13.2
     },
     {
@@ -2673,7 +2673,7 @@
       "home": true,
       "difficulty": 3,
       "status": "d",
-      "news": "Knee injury - 75% chance of playing",
+      "news": "Knee injury - 50% chance of playing",
       "score": 12.85
     },
     {
@@ -2688,7 +2688,7 @@
       "home": true,
       "difficulty": 3,
       "status": "d",
-      "news": "Unspecified injury - 75% chance of playing",
+      "news": "Calf injury - 75% chance of playing",
       "score": 12.82
     },
     {
@@ -2702,8 +2702,8 @@
       "fixture": "Brentford",
       "home": true,
       "difficulty": 3,
-      "status": "d",
-      "news": "Unspecified injury - 75% chance of playing",
+      "status": "i",
+      "news": "Muscular injury - Expected back 26 Dec",
       "score": 12.73
     },
     {
@@ -3888,7 +3888,7 @@
       "home": true,
       "difficulty": 3,
       "status": "i",
-      "news": "Knee injury - Expected back 13 Dec",
+      "news": "Knee injury - Unknown return date",
       "score": 10.62
     },
     {
@@ -4473,7 +4473,7 @@
       "home": true,
       "difficulty": 3,
       "status": "i",
-      "news": "Thigh injury - Expected back 20 Dec",
+      "news": "Thigh injury - Expected back 27 Dec",
       "score": 9.65
     },
     {
@@ -4562,8 +4562,8 @@
       "fixture": "Brentford",
       "home": true,
       "difficulty": 3,
-      "status": "d",
-      "news": "Thigh injury - 75% chance of playing",
+      "status": "i",
+      "news": "Thigh injury - Unknown return date",
       "score": 9.5
     },
     {
@@ -4667,8 +4667,8 @@
       "fixture": "Liverpool",
       "home": false,
       "difficulty": 4,
-      "status": "a",
-      "news": "",
+      "status": "i",
+      "news": "Foot injury - Unknown return date",
       "score": 9.34
     },
     {
@@ -4758,7 +4758,7 @@
       "home": true,
       "difficulty": 3,
       "status": "d",
-      "news": "Muscular injury - 50% chance of playing",
+      "news": "Muscular injury - 75% chance of playing",
       "score": 9.16
     },
     {
@@ -4832,8 +4832,8 @@
       "fixture": "Liverpool",
       "home": false,
       "difficulty": 4,
-      "status": "a",
-      "news": "",
+      "status": "d",
+      "news": "Illness - 75% chance of playing",
       "score": 9.1
     },
     {
@@ -4848,7 +4848,7 @@
       "home": false,
       "difficulty": 2,
       "status": "d",
-      "news": "Unspecified injury - 75% chance of playing",
+      "news": "Unspecified injury - 25% chance of playing",
       "score": 9.07
     },
     {
@@ -4953,7 +4953,7 @@
       "home": true,
       "difficulty": 3,
       "status": "i",
-      "news": "Unspecified injury - Unknown return date",
+      "news": "Knee injury - Unknown return date",
       "score": 8.91
     },
     {
@@ -5462,8 +5462,8 @@
       "fixture": "Coventry City",
       "home": false,
       "difficulty": 2,
-      "status": "i",
-      "news": "Hamstring injury - Expected back 13 Dec",
+      "status": "a",
+      "news": "",
       "score": 8.14
     },
     {
@@ -6347,8 +6347,8 @@
       "fixture": "Liverpool",
       "home": false,
       "difficulty": 4,
-      "status": "a",
-      "news": "",
+      "status": "d",
+      "news": "Hip injury - 75% chance of playing",
       "score": 7.31
     },
     {
@@ -6378,7 +6378,7 @@
       "home": true,
       "difficulty": 3,
       "status": "d",
-      "news": "Muscular injury - 50% chance of playing",
+      "news": "Muscular injury - 75% chance of playing",
       "score": 7.22
     },
     {
@@ -6497,8 +6497,8 @@
       "fixture": "Bournemouth",
       "home": true,
       "difficulty": 3,
-      "status": "i",
-      "news": "Hamstring injury - Expected back 13 Dec",
+      "status": "d",
+      "news": "Hamstring injury - 75% chance of playing",
       "score": 7.17
     },
     {
@@ -6603,7 +6603,7 @@
       "home": false,
       "difficulty": 3,
       "status": "i",
-      "news": "Knee injury - Expected back 12 Dec",
+      "news": "Knee injury - Expected back 19 Dec",
       "score": 7.05
     },
     {
@@ -6692,8 +6692,8 @@
       "fixture": "Fulham",
       "home": false,
       "difficulty": 3,
-      "status": "a",
-      "news": "",
+      "status": "i",
+      "news": "Knock - Unknown return date",
       "score": 6.97
     },
     {
@@ -6753,7 +6753,7 @@
       "home": true,
       "difficulty": 3,
       "status": "i",
-      "news": "Hip injury - Expected back 12 Dec",
+      "news": "Hip injury - Unknown return date",
       "score": 6.88
     },
     {
@@ -6873,7 +6873,7 @@
       "home": true,
       "difficulty": 3,
       "status": "i",
-      "news": "Unspecified injury - Unknown return date",
+      "news": "Hip injury - Unknown return date",
       "score": 6.54
     },
     {
@@ -6902,8 +6902,8 @@
       "fixture": "Aston Villa",
       "home": true,
       "difficulty": 3,
-      "status": "i",
-      "news": "Calf injury - Unknown return date",
+      "status": "d",
+      "news": "Calf injury - 75% chance of playing",
       "score": 6.51
     },
     {
@@ -7022,8 +7022,8 @@
       "fixture": "Newcastle",
       "home": true,
       "difficulty": 3,
-      "status": "d",
-      "news": "Knee injury - 50% chance of playing",
+      "status": "i",
+      "news": "Knee injury - Unknown return date",
       "score": 6.4
     },
     {
@@ -7112,8 +7112,8 @@
       "fixture": "Brentford",
       "home": true,
       "difficulty": 3,
-      "status": "i",
-      "news": "Unspecified injury - Unknown return date",
+      "status": "a",
+      "news": "",
       "score": 6.24
     },
     {
@@ -7128,7 +7128,7 @@
       "home": false,
       "difficulty": 3,
       "status": "i",
-      "news": "Hamstring injury - Expected back 12 Dec",
+      "news": "Hamstring injury - Expected back 19 Dec",
       "score": 6.21
     },
     {
@@ -7383,7 +7383,7 @@
       "home": false,
       "difficulty": 3,
       "status": "i",
-      "news": "Lack of match fitness - Expected back 12 Dec",
+      "news": "Lack of match fitness - Expected back 19 Dec",
       "score": 6.0
     },
     {
@@ -7412,8 +7412,8 @@
       "fixture": "Fulham",
       "home": false,
       "difficulty": 3,
-      "status": "i",
-      "news": "Unspecified injury - Unknown return date",
+      "status": "d",
+      "news": "Foot injury - 25% chance of playing",
       "score": 6.0
     },
     {
@@ -7533,7 +7533,7 @@
       "home": true,
       "difficulty": 3,
       "status": "d",
-      "news": "Lack of match fitness - 25% chance of playing",
+      "news": "Lack of match fitness - 50% chance of playing",
       "score": 6.0
     },
     {
@@ -8133,7 +8133,7 @@
       "home": true,
       "difficulty": 3,
       "status": "i",
-      "news": "Knee injury - Expected back 12 Dec",
+      "news": "Knee injury - Unknown return date",
       "score": 6.0
     },
     {
@@ -8163,7 +8163,7 @@
       "home": true,
       "difficulty": 3,
       "status": "i",
-      "news": "Knee injury - Expected back 12 Dec",
+      "news": "Knee injury - Unknown return date",
       "score": 6.0
     },
     {
@@ -8417,8 +8417,8 @@
       "fixture": "Liverpool",
       "home": false,
       "difficulty": 4,
-      "status": "i",
-      "news": "Hamstring injury - Unknown return date",
+      "status": "d",
+      "news": "Hamstring injury - 50% chance of playing",
       "score": 5.69
     },
     {
@@ -8927,8 +8927,8 @@
       "fixture": "Man City",
       "home": false,
       "difficulty": 5,
-      "status": "i",
-      "news": "Hamstring injury - Unknown return date",
+      "status": "a",
+      "news": "",
       "score": 2.44
     },
     {
