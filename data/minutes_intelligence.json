@@ -3,102 +3,102 @@
   "methodology": "Recent playing-time estimates matched against each club's last five completed Premier League fixtures. Missing player history records count as zero minutes. Availability flags are applied. Rotation ratings are heuristic, not confirmed starting probabilities. Not backtested.",
   "players": [
     {
-      "id": 57,
-      "name": "Petrović",
-      "club_id": 3,
+      "id": 1,
+      "name": "Raya",
+      "club_id": 1,
       "position": 1,
       "matches_analyzed": 5,
       "last_five_minutes": [
         90,
-        90,
+        69,
         90,
         90,
         90
       ],
       "fixture_details": [
         {
-          "fixture_id": 96,
+          "fixture_id": 91,
           "gameweek": 10,
           "minutes": 90,
           "history_record_found": true
         },
         {
-          "fixture_id": 102,
+          "fixture_id": 109,
           "gameweek": 11,
-          "minutes": 90,
+          "minutes": 69,
           "history_record_found": true
         },
         {
-          "fixture_id": 115,
+          "fixture_id": 111,
           "gameweek": 12,
           "minutes": 90,
           "history_record_found": true
         },
         {
-          "fixture_id": 122,
+          "fixture_id": 123,
           "gameweek": 13,
           "minutes": 90,
           "history_record_found": true
         },
         {
-          "fixture_id": 132,
+          "fixture_id": 140,
           "gameweek": 14,
           "minutes": 90,
           "history_record_found": true
         }
       ],
       "missing_history_records": 0,
-      "average_minutes": 90,
-      "weighted_minutes": 90.0,
-      "expected_minutes": 90,
+      "average_minutes": 85.8,
+      "weighted_minutes": 87.2,
+      "expected_minutes": 87.2,
       "appearance_rate": 1.0,
       "sixty_minute_rate": 1.0,
-      "minutes_trend": 0,
+      "minutes_trend": 10.5,
       "missed_recently": false,
       "rotation_risk": "Low",
       "status": "a",
       "news": ""
     },
     {
-      "id": 173,
-      "name": "Thomas",
-      "club_id": 7,
+      "id": 31,
+      "name": "Konsa",
+      "club_id": 1,
       "position": 2,
       "matches_analyzed": 5,
       "last_five_minutes": [
+        90,
+        90,
+        90,
         0,
-        90,
-        90,
-        90,
         90
       ],
       "fixture_details": [
         {
-          "fixture_id": 94,
+          "fixture_id": 91,
           "gameweek": 10,
-          "minutes": 0,
+          "minutes": 90,
           "history_record_found": true
         },
         {
-          "fixture_id": 105,
+          "fixture_id": 109,
           "gameweek": 11,
           "minutes": 90,
           "history_record_found": true
         },
         {
-          "fixture_id": 117,
+          "fixture_id": 111,
           "gameweek": 12,
           "minutes": 90,
           "history_record_found": true
         },
         {
-          "fixture_id": 125,
+          "fixture_id": 123,
           "gameweek": 13,
-          "minutes": 90,
+          "minutes": 0,
           "history_record_found": true
         },
         {
-          "fixture_id": 137,
+          "fixture_id": 140,
           "gameweek": 14,
           "minutes": 90,
           "history_record_found": true
@@ -106,13 +106,13 @@
       ],
       "missing_history_records": 0,
       "average_minutes": 72,
-      "weighted_minutes": 84.0,
-      "expected_minutes": 84.0,
+      "weighted_minutes": 66.0,
+      "expected_minutes": 66.0,
       "appearance_rate": 0.8,
       "sixty_minute_rate": 0.8,
-      "minutes_trend": 45,
-      "missed_recently": false,
-      "rotation_risk": "Low",
+      "minutes_trend": -30,
+      "missed_recently": true,
+      "rotation_risk": "Medium",
       "status": "a",
       "news": ""
     },
@@ -225,6 +225,63 @@
       "appearance_rate": 1.0,
       "sixty_minute_rate": 1.0,
       "minutes_trend": -10.2,
+      "missed_recently": false,
+      "rotation_risk": "Low",
+      "status": "a",
+      "news": ""
+    },
+    {
+      "id": 469,
+      "name": "N.Williams",
+      "club_id": 18,
+      "position": 2,
+      "matches_analyzed": 5,
+      "last_five_minutes": [
+        90,
+        71,
+        90,
+        90,
+        68
+      ],
+      "fixture_details": [
+        {
+          "fixture_id": 99,
+          "gameweek": 10,
+          "minutes": 90,
+          "history_record_found": true
+        },
+        {
+          "fixture_id": 102,
+          "gameweek": 11,
+          "minutes": 71,
+          "history_record_found": true
+        },
+        {
+          "fixture_id": 119,
+          "gameweek": 12,
+          "minutes": 90,
+          "history_record_found": true
+        },
+        {
+          "fixture_id": 126,
+          "gameweek": 13,
+          "minutes": 90,
+          "history_record_found": true
+        },
+        {
+          "fixture_id": 139,
+          "gameweek": 14,
+          "minutes": 68,
+          "history_record_found": true
+        }
+      ],
+      "missing_history_records": 0,
+      "average_minutes": 81.8,
+      "weighted_minutes": 80.1,
+      "expected_minutes": 80.1,
+      "appearance_rate": 1.0,
+      "sixty_minute_rate": 1.0,
+      "minutes_trend": 2.2,
       "missed_recently": false,
       "rotation_risk": "Low",
       "status": "a",
@@ -516,63 +573,6 @@
       "news": ""
     },
     {
-      "id": 79,
-      "name": "Evanilson",
-      "club_id": 3,
-      "position": 4,
-      "matches_analyzed": 5,
-      "last_five_minutes": [
-        84,
-        90,
-        84,
-        78,
-        90
-      ],
-      "fixture_details": [
-        {
-          "fixture_id": 96,
-          "gameweek": 10,
-          "minutes": 84,
-          "history_record_found": true
-        },
-        {
-          "fixture_id": 102,
-          "gameweek": 11,
-          "minutes": 90,
-          "history_record_found": true
-        },
-        {
-          "fixture_id": 115,
-          "gameweek": 12,
-          "minutes": 84,
-          "history_record_found": true
-        },
-        {
-          "fixture_id": 122,
-          "gameweek": 13,
-          "minutes": 78,
-          "history_record_found": true
-        },
-        {
-          "fixture_id": 132,
-          "gameweek": 14,
-          "minutes": 90,
-          "history_record_found": true
-        }
-      ],
-      "missing_history_records": 0,
-      "average_minutes": 85.2,
-      "weighted_minutes": 85.2,
-      "expected_minutes": 85.2,
-      "appearance_rate": 1.0,
-      "sixty_minute_rate": 1.0,
-      "minutes_trend": -3,
-      "missed_recently": false,
-      "rotation_risk": "Low",
-      "status": "a",
-      "news": ""
-    },
-    {
       "id": 166,
       "name": "N.Jackson",
       "club_id": 2,
@@ -630,57 +630,114 @@
       "news": ""
     },
     {
-      "id": 1,
-      "name": "Raya",
-      "club_id": 1,
+      "id": 57,
+      "name": "Petrović",
+      "club_id": 3,
       "position": 1,
       "matches_analyzed": 5,
       "last_five_minutes": [
         90,
-        69,
+        90,
         90,
         90,
         90
       ],
       "fixture_details": [
         {
-          "fixture_id": 91,
+          "fixture_id": 96,
           "gameweek": 10,
           "minutes": 90,
           "history_record_found": true
         },
         {
-          "fixture_id": 109,
+          "fixture_id": 102,
           "gameweek": 11,
-          "minutes": 69,
+          "minutes": 90,
           "history_record_found": true
         },
         {
-          "fixture_id": 111,
+          "fixture_id": 115,
           "gameweek": 12,
           "minutes": 90,
           "history_record_found": true
         },
         {
-          "fixture_id": 123,
+          "fixture_id": 122,
           "gameweek": 13,
           "minutes": 90,
           "history_record_found": true
         },
         {
-          "fixture_id": 140,
+          "fixture_id": 132,
           "gameweek": 14,
           "minutes": 90,
           "history_record_found": true
         }
       ],
       "missing_history_records": 0,
-      "average_minutes": 85.8,
-      "weighted_minutes": 87.2,
-      "expected_minutes": 87.2,
+      "average_minutes": 90,
+      "weighted_minutes": 90.0,
+      "expected_minutes": 90,
       "appearance_rate": 1.0,
       "sixty_minute_rate": 1.0,
-      "minutes_trend": 10.5,
+      "minutes_trend": 0,
+      "missed_recently": false,
+      "rotation_risk": "Low",
+      "status": "a",
+      "news": ""
+    },
+    {
+      "id": 173,
+      "name": "Thomas",
+      "club_id": 7,
+      "position": 2,
+      "matches_analyzed": 5,
+      "last_five_minutes": [
+        0,
+        90,
+        90,
+        90,
+        90
+      ],
+      "fixture_details": [
+        {
+          "fixture_id": 94,
+          "gameweek": 10,
+          "minutes": 0,
+          "history_record_found": true
+        },
+        {
+          "fixture_id": 105,
+          "gameweek": 11,
+          "minutes": 90,
+          "history_record_found": true
+        },
+        {
+          "fixture_id": 117,
+          "gameweek": 12,
+          "minutes": 90,
+          "history_record_found": true
+        },
+        {
+          "fixture_id": 125,
+          "gameweek": 13,
+          "minutes": 90,
+          "history_record_found": true
+        },
+        {
+          "fixture_id": 137,
+          "gameweek": 14,
+          "minutes": 90,
+          "history_record_found": true
+        }
+      ],
+      "missing_history_records": 0,
+      "average_minutes": 72,
+      "weighted_minutes": 84.0,
+      "expected_minutes": 84.0,
+      "appearance_rate": 0.8,
+      "sixty_minute_rate": 0.8,
+      "minutes_trend": 45,
       "missed_recently": false,
       "rotation_risk": "Low",
       "status": "a",
@@ -744,116 +801,59 @@
       "news": ""
     },
     {
-      "id": 469,
-      "name": "N.Williams",
-      "club_id": 18,
-      "position": 2,
+      "id": 79,
+      "name": "Evanilson",
+      "club_id": 3,
+      "position": 4,
       "matches_analyzed": 5,
       "last_five_minutes": [
+        84,
         90,
-        71,
-        90,
-        90,
-        68
+        84,
+        78,
+        90
       ],
       "fixture_details": [
         {
-          "fixture_id": 99,
+          "fixture_id": 96,
           "gameweek": 10,
-          "minutes": 90,
+          "minutes": 84,
           "history_record_found": true
         },
         {
           "fixture_id": 102,
           "gameweek": 11,
-          "minutes": 71,
+          "minutes": 90,
           "history_record_found": true
         },
         {
-          "fixture_id": 119,
+          "fixture_id": 115,
           "gameweek": 12,
-          "minutes": 90,
+          "minutes": 84,
           "history_record_found": true
         },
         {
-          "fixture_id": 126,
+          "fixture_id": 122,
           "gameweek": 13,
-          "minutes": 90,
+          "minutes": 78,
           "history_record_found": true
         },
         {
-          "fixture_id": 139,
+          "fixture_id": 132,
           "gameweek": 14,
-          "minutes": 68,
+          "minutes": 90,
           "history_record_found": true
         }
       ],
       "missing_history_records": 0,
-      "average_minutes": 81.8,
-      "weighted_minutes": 80.1,
-      "expected_minutes": 80.1,
+      "average_minutes": 85.2,
+      "weighted_minutes": 85.2,
+      "expected_minutes": 85.2,
       "appearance_rate": 1.0,
       "sixty_minute_rate": 1.0,
-      "minutes_trend": 2.2,
+      "minutes_trend": -3,
       "missed_recently": false,
       "rotation_risk": "Low",
-      "status": "a",
-      "news": ""
-    },
-    {
-      "id": 31,
-      "name": "Konsa",
-      "club_id": 1,
-      "position": 2,
-      "matches_analyzed": 5,
-      "last_five_minutes": [
-        90,
-        90,
-        90,
-        0,
-        90
-      ],
-      "fixture_details": [
-        {
-          "fixture_id": 91,
-          "gameweek": 10,
-          "minutes": 90,
-          "history_record_found": true
-        },
-        {
-          "fixture_id": 109,
-          "gameweek": 11,
-          "minutes": 90,
-          "history_record_found": true
-        },
-        {
-          "fixture_id": 111,
-          "gameweek": 12,
-          "minutes": 90,
-          "history_record_found": true
-        },
-        {
-          "fixture_id": 123,
-          "gameweek": 13,
-          "minutes": 0,
-          "history_record_found": true
-        },
-        {
-          "fixture_id": 140,
-          "gameweek": 14,
-          "minutes": 90,
-          "history_record_found": true
-        }
-      ],
-      "missing_history_records": 0,
-      "average_minutes": 72,
-      "weighted_minutes": 66.0,
-      "expected_minutes": 66.0,
-      "appearance_rate": 0.8,
-      "sixty_minute_rate": 0.8,
-      "minutes_trend": -30,
-      "missed_recently": true,
-      "rotation_risk": "Medium",
       "status": "a",
       "news": ""
     }
