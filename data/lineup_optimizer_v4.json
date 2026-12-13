@@ -14,21 +14,21 @@
         "opponent": "Bournemouth",
         "home": true,
         "difficulty": 3,
-        "expected_minutes": 88.5,
+        "expected_minutes": 88.6,
         "xg90": 0.0,
         "xa90": 0.001,
-        "projected_points": 2.94,
+        "projected_points": 2.99,
         "status": "a",
         "news": "",
-        "strength_adjusted_points": 2.86,
+        "strength_adjusted_points": 2.9,
         "opponent_adjustment": -0.04,
         "opponent_league_position": 8,
         "opponent_attack_index": 1.027,
         "opponent_defensive_vulnerability_index": 0.918,
-        "v3_points": 2.9,
-        "original_expected_minutes": 88.5,
+        "v3_points": 2.95,
+        "original_expected_minutes": 88.6,
         "recent_expected_minutes": 87.2,
-        "minutes_adjustment_factor": 0.985,
+        "minutes_adjustment_factor": 0.984,
         "rotation_risk": "Low",
         "recent_minutes": [
           90,
@@ -37,7 +37,7 @@
           90,
           90
         ],
-        "minutes_adjusted_points": 2.86
+        "minutes_adjusted_points": 2.9
       },
       {
         "id": 115,
@@ -48,21 +48,21 @@
         "opponent": "Everton",
         "home": true,
         "difficulty": 3,
-        "expected_minutes": 81.3,
-        "xg90": 0.258,
-        "xa90": 0.217,
-        "projected_points": 4.82,
+        "expected_minutes": 81.9,
+        "xg90": 0.25,
+        "xa90": 0.208,
+        "projected_points": 4.83,
         "status": "a",
         "news": "",
-        "strength_adjusted_points": 4.58,
+        "strength_adjusted_points": 4.55,
         "opponent_adjustment": 0.07,
         "opponent_league_position": 13,
         "opponent_attack_index": 0.882,
         "opponent_defensive_vulnerability_index": 0.991,
-        "v3_points": 4.89,
-        "original_expected_minutes": 81.3,
+        "v3_points": 4.9,
+        "original_expected_minutes": 81.9,
         "recent_expected_minutes": 76.1,
-        "minutes_adjustment_factor": 0.936,
+        "minutes_adjustment_factor": 0.929,
         "rotation_risk": "Low",
         "recent_minutes": [
           81,
@@ -71,7 +71,7 @@
           69,
           67
         ],
-        "minutes_adjusted_points": 4.58
+        "minutes_adjusted_points": 4.55
       },
       {
         "id": 469,
@@ -82,21 +82,21 @@
         "opponent": "Sunderland",
         "home": false,
         "difficulty": 3,
-        "expected_minutes": 86.6,
-        "xg90": 0.079,
-        "xa90": 0.1,
-        "projected_points": 3.67,
+        "expected_minutes": 86.8,
+        "xg90": 0.073,
+        "xa90": 0.097,
+        "projected_points": 3.66,
         "status": "a",
         "news": "",
-        "strength_adjusted_points": 3.52,
+        "strength_adjusted_points": 3.51,
         "opponent_adjustment": 0.14,
         "opponent_league_position": 18,
         "opponent_attack_index": 0.664,
         "opponent_defensive_vulnerability_index": 1.064,
-        "v3_points": 3.81,
-        "original_expected_minutes": 86.6,
+        "v3_points": 3.8,
+        "original_expected_minutes": 86.8,
         "recent_expected_minutes": 80.1,
-        "minutes_adjustment_factor": 0.925,
+        "minutes_adjustment_factor": 0.923,
         "rotation_risk": "Low",
         "recent_minutes": [
           90,
@@ -105,7 +105,7 @@
           90,
           68
         ],
-        "minutes_adjusted_points": 3.52
+        "minutes_adjusted_points": 3.51
       },
       {
         "id": 173,
@@ -116,21 +116,21 @@
         "opponent": "Aston Villa",
         "home": true,
         "difficulty": 3,
-        "expected_minutes": 86.3,
-        "xg90": 0.055,
-        "xa90": 0.07,
+        "expected_minutes": 86.6,
+        "xg90": 0.05,
+        "xa90": 0.066,
         "projected_points": 3.5,
         "status": "a",
         "news": "",
-        "strength_adjusted_points": 3.44,
+        "strength_adjusted_points": 3.42,
         "opponent_adjustment": 0.03,
         "opponent_league_position": 11,
         "opponent_attack_index": 1.064,
         "opponent_defensive_vulnerability_index": 1.136,
         "v3_points": 3.53,
-        "original_expected_minutes": 86.3,
+        "original_expected_minutes": 86.6,
         "recent_expected_minutes": 84.0,
-        "minutes_adjustment_factor": 0.973,
+        "minutes_adjustment_factor": 0.97,
         "rotation_risk": "Low",
         "recent_minutes": [
           0,
@@ -139,7 +139,7 @@
           90,
           90
         ],
-        "minutes_adjusted_points": 3.44
+        "minutes_adjusted_points": 3.42
       },
       {
         "id": 124,
@@ -150,21 +150,21 @@
         "opponent": "Everton",
         "home": true,
         "difficulty": 3,
-        "expected_minutes": 88.6,
-        "xg90": 0.269,
-        "xa90": 0.259,
-        "projected_points": 4.18,
+        "expected_minutes": 88.7,
+        "xg90": 0.299,
+        "xa90": 0.248,
+        "projected_points": 4.54,
         "status": "a",
         "news": "",
-        "strength_adjusted_points": 4.24,
+        "strength_adjusted_points": 4.6,
         "opponent_adjustment": -0.01,
         "opponent_league_position": 13,
         "opponent_attack_index": 0.882,
         "opponent_defensive_vulnerability_index": 0.991,
-        "v3_points": 4.17,
-        "original_expected_minutes": 88.6,
+        "v3_points": 4.53,
+        "original_expected_minutes": 88.7,
         "recent_expected_minutes": 90,
-        "minutes_adjustment_factor": 1.016,
+        "minutes_adjustment_factor": 1.015,
         "rotation_risk": "Low",
         "recent_minutes": [
           90,
@@ -173,7 +173,7 @@
           90,
           90
         ],
-        "minutes_adjusted_points": 4.24
+        "minutes_adjusted_points": 4.6
       },
       {
         "id": 366,
@@ -320,21 +320,21 @@
         "opponent": "Coventry City",
         "home": false,
         "difficulty": 2,
-        "expected_minutes": 77.5,
-        "xg90": 0.377,
-        "xa90": 0.106,
-        "projected_points": 3.26,
+        "expected_minutes": 78.4,
+        "xg90": 0.531,
+        "xa90": 0.1,
+        "projected_points": 4.32,
         "status": "a",
         "news": "",
-        "strength_adjusted_points": 3.24,
-        "opponent_adjustment": 0.29,
+        "strength_adjusted_points": 4.24,
+        "opponent_adjustment": 0.38,
         "opponent_league_position": 14,
         "opponent_attack_index": 0.882,
         "opponent_defensive_vulnerability_index": 1.282,
-        "v3_points": 3.55,
-        "original_expected_minutes": 77.5,
+        "v3_points": 4.7,
+        "original_expected_minutes": 78.4,
         "recent_expected_minutes": 70.8,
-        "minutes_adjustment_factor": 0.914,
+        "minutes_adjustment_factor": 0.903,
         "rotation_risk": "Low",
         "recent_minutes": [
           85,
@@ -343,7 +343,7 @@
           73,
           59
         ],
-        "minutes_adjusted_points": 3.24
+        "minutes_adjusted_points": 4.24
       },
       {
         "id": 79,
@@ -354,21 +354,21 @@
         "opponent": "Arsenal",
         "home": false,
         "difficulty": 5,
-        "expected_minutes": 84.2,
-        "xg90": 0.454,
-        "xa90": 0.105,
-        "projected_points": 3.3,
+        "expected_minutes": 83.3,
+        "xg90": 0.438,
+        "xa90": 0.099,
+        "projected_points": 3.25,
         "status": "a",
         "news": "",
-        "strength_adjusted_points": 3.05,
-        "opponent_adjustment": -0.29,
+        "strength_adjusted_points": 3.04,
+        "opponent_adjustment": -0.28,
         "opponent_league_position": 1,
         "opponent_attack_index": 1.064,
         "opponent_defensive_vulnerability_index": 0.7,
-        "v3_points": 3.01,
-        "original_expected_minutes": 84.2,
+        "v3_points": 2.97,
+        "original_expected_minutes": 83.3,
         "recent_expected_minutes": 85.2,
-        "minutes_adjustment_factor": 1.012,
+        "minutes_adjustment_factor": 1.023,
         "rotation_risk": "Low",
         "recent_minutes": [
           84,
@@ -377,10 +377,10 @@
           78,
           90
         ],
-        "minutes_adjusted_points": 3.05
+        "minutes_adjusted_points": 3.04
       }
     ],
-    "projected_points": 41.83
+    "projected_points": 43.16
   },
   "bench": [
     {
@@ -392,21 +392,21 @@
       "opponent": "Arsenal",
       "home": false,
       "difficulty": 5,
-      "expected_minutes": 86.4,
-      "xg90": 0.386,
-      "xa90": 0.225,
-      "projected_points": 3.96,
+      "expected_minutes": 85.3,
+      "xg90": 0.363,
+      "xa90": 0.221,
+      "projected_points": 3.87,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 2.89,
-      "opponent_adjustment": -0.35,
+      "strength_adjusted_points": 2.83,
+      "opponent_adjustment": -0.34,
       "opponent_league_position": 1,
       "opponent_attack_index": 1.064,
       "opponent_defensive_vulnerability_index": 0.7,
-      "v3_points": 3.61,
-      "original_expected_minutes": 86.4,
+      "v3_points": 3.53,
+      "original_expected_minutes": 85.3,
       "recent_expected_minutes": 68.5,
-      "minutes_adjustment_factor": 0.8,
+      "minutes_adjustment_factor": 0.803,
       "rotation_risk": "Low",
       "recent_minutes": [
         90,
@@ -415,7 +415,7 @@
         28,
         75
       ],
-      "minutes_adjusted_points": 2.89
+      "minutes_adjusted_points": 2.83
     },
     {
       "id": 31,
@@ -497,15 +497,15 @@
       "expected_minutes": 90,
       "xg90": 0.0,
       "xa90": 0.0,
-      "projected_points": 2.5,
+      "projected_points": 2.53,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 2.4,
+      "strength_adjusted_points": 2.43,
       "opponent_adjustment": -0.1,
       "opponent_league_position": 1,
       "opponent_attack_index": 1.064,
       "opponent_defensive_vulnerability_index": 0.7,
-      "v3_points": 2.4,
+      "v3_points": 2.43,
       "original_expected_minutes": 90,
       "recent_expected_minutes": 90,
       "minutes_adjustment_factor": 1.0,
@@ -517,7 +517,7 @@
         90,
         90
       ],
-      "minutes_adjusted_points": 2.4
+      "minutes_adjusted_points": 2.43
     }
   ],
   "captain": {
@@ -555,45 +555,45 @@
     "minutes_adjusted_points": 5.37
   },
   "vice_captain": {
-    "id": 115,
-    "name": "De Cuyper",
+    "id": 124,
+    "name": "Groß",
     "club": "Brighton",
-    "position": 2,
-    "price": 5.7,
+    "position": 3,
+    "price": 6.3,
     "opponent": "Everton",
     "home": true,
     "difficulty": 3,
-    "expected_minutes": 81.3,
-    "xg90": 0.258,
-    "xa90": 0.217,
-    "projected_points": 4.82,
+    "expected_minutes": 88.7,
+    "xg90": 0.299,
+    "xa90": 0.248,
+    "projected_points": 4.54,
     "status": "a",
     "news": "",
-    "strength_adjusted_points": 4.58,
-    "opponent_adjustment": 0.07,
+    "strength_adjusted_points": 4.6,
+    "opponent_adjustment": -0.01,
     "opponent_league_position": 13,
     "opponent_attack_index": 0.882,
     "opponent_defensive_vulnerability_index": 0.991,
-    "v3_points": 4.89,
-    "original_expected_minutes": 81.3,
-    "recent_expected_minutes": 76.1,
-    "minutes_adjustment_factor": 0.936,
+    "v3_points": 4.53,
+    "original_expected_minutes": 88.7,
+    "recent_expected_minutes": 90,
+    "minutes_adjustment_factor": 1.015,
     "rotation_risk": "Low",
     "recent_minutes": [
-      81,
       90,
       90,
-      69,
-      67
+      90,
+      90,
+      90
     ],
-    "minutes_adjusted_points": 4.58
+    "minutes_adjusted_points": 4.6
   },
-  "captain_adjusted_total": 47.2,
+  "captain_adjusted_total": 48.53,
   "comparison_to_v3": {
     "previous_formation": "3-5-2",
     "new_formation": "3-4-3",
-    "previous_projected_points": 42.89,
-    "new_projected_points": 41.83,
+    "previous_projected_points": 44.37,
+    "new_projected_points": 43.16,
     "players_added": [
       "Evanilson"
     ],
@@ -601,7 +601,7 @@
       "Tavernier"
     ],
     "captain_changed": false,
-    "vice_captain_changed": false
+    "vice_captain_changed": true
   },
   "player_adjustments": [
     {
@@ -615,20 +615,29 @@
     },
     {
       "name": "De Cuyper",
-      "v3_points": 4.89,
-      "v4_points": 4.58,
-      "original_expected_minutes": 81.3,
+      "v3_points": 4.9,
+      "v4_points": 4.55,
+      "original_expected_minutes": 81.9,
       "recent_expected_minutes": 76.1,
-      "adjustment_factor": 0.936,
+      "adjustment_factor": 0.929,
+      "rotation_risk": "Low"
+    },
+    {
+      "name": "N.Jackson",
+      "v3_points": 4.7,
+      "v4_points": 4.24,
+      "original_expected_minutes": 78.4,
+      "recent_expected_minutes": 70.8,
+      "adjustment_factor": 0.903,
       "rotation_risk": "Low"
     },
     {
       "name": "Groß",
-      "v3_points": 4.17,
-      "v4_points": 4.24,
-      "original_expected_minutes": 88.6,
+      "v3_points": 4.53,
+      "v4_points": 4.6,
+      "original_expected_minutes": 88.7,
       "recent_expected_minutes": 90,
-      "adjustment_factor": 1.016,
+      "adjustment_factor": 1.015,
       "rotation_risk": "Low"
     },
     {
@@ -651,38 +660,29 @@
     },
     {
       "name": "N.Williams",
-      "v3_points": 3.81,
-      "v4_points": 3.52,
-      "original_expected_minutes": 86.6,
+      "v3_points": 3.8,
+      "v4_points": 3.51,
+      "original_expected_minutes": 86.8,
       "recent_expected_minutes": 80.1,
-      "adjustment_factor": 0.925,
+      "adjustment_factor": 0.923,
       "rotation_risk": "Low"
     },
     {
       "name": "Tavernier",
-      "v3_points": 3.61,
-      "v4_points": 2.89,
-      "original_expected_minutes": 86.4,
+      "v3_points": 3.53,
+      "v4_points": 2.83,
+      "original_expected_minutes": 85.3,
       "recent_expected_minutes": 68.5,
-      "adjustment_factor": 0.8,
-      "rotation_risk": "Low"
-    },
-    {
-      "name": "N.Jackson",
-      "v3_points": 3.55,
-      "v4_points": 3.24,
-      "original_expected_minutes": 77.5,
-      "recent_expected_minutes": 70.8,
-      "adjustment_factor": 0.914,
+      "adjustment_factor": 0.803,
       "rotation_risk": "Low"
     },
     {
       "name": "Thomas",
       "v3_points": 3.53,
-      "v4_points": 3.44,
-      "original_expected_minutes": 86.3,
+      "v4_points": 3.42,
+      "original_expected_minutes": 86.6,
       "recent_expected_minutes": 84.0,
-      "adjustment_factor": 0.973,
+      "adjustment_factor": 0.97,
       "rotation_risk": "Low"
     },
     {
@@ -705,26 +705,26 @@
     },
     {
       "name": "Evanilson",
-      "v3_points": 3.01,
-      "v4_points": 3.05,
-      "original_expected_minutes": 84.2,
+      "v3_points": 2.97,
+      "v4_points": 3.04,
+      "original_expected_minutes": 83.3,
       "recent_expected_minutes": 85.2,
-      "adjustment_factor": 1.012,
+      "adjustment_factor": 1.023,
       "rotation_risk": "Low"
     },
     {
       "name": "Raya",
-      "v3_points": 2.9,
-      "v4_points": 2.86,
-      "original_expected_minutes": 88.5,
+      "v3_points": 2.95,
+      "v4_points": 2.9,
+      "original_expected_minutes": 88.6,
       "recent_expected_minutes": 87.2,
-      "adjustment_factor": 0.985,
+      "adjustment_factor": 0.984,
       "rotation_risk": "Low"
     },
     {
       "name": "Petrović",
-      "v3_points": 2.4,
-      "v4_points": 2.4,
+      "v3_points": 2.43,
+      "v4_points": 2.43,
       "original_expected_minutes": 90,
       "recent_expected_minutes": 90,
       "adjustment_factor": 1.0,

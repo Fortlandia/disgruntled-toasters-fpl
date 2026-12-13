@@ -1,9 +1,9 @@
 {
-  "updated_utc": "2026-12-13T05:57:55.599103+00:00",
+  "updated_utc": "2026-12-13T21:33:18.916746+00:00",
   "team": "Disgruntled Toasters",
   "next_gameweek": 15,
   "league_position": 10,
-  "total_points": 795,
+  "total_points": 832,
   "bank_millions": 1.0,
   "my_squad_gameweek": 15,
   "my_squad": [
@@ -13,8 +13,8 @@
       "position": 1,
       "captain": false,
       "vice_captain": false,
-      "total_points": 68,
-      "form": "1.6",
+      "total_points": 70,
+      "form": "2.0",
       "status": "a",
       "news": ""
     },
@@ -46,8 +46,8 @@
       "position": 4,
       "captain": false,
       "vice_captain": true,
-      "total_points": 89,
-      "form": "2.8",
+      "total_points": 91,
+      "form": "3.2",
       "status": "a",
       "news": ""
     },
@@ -57,8 +57,8 @@
       "position": 5,
       "captain": false,
       "vice_captain": false,
-      "total_points": 44,
-      "form": "2.0",
+      "total_points": 45,
+      "form": "2.2",
       "status": "a",
       "news": ""
     },
@@ -79,8 +79,8 @@
       "position": 7,
       "captain": false,
       "vice_captain": false,
-      "total_points": 82,
-      "form": "2.4",
+      "total_points": 92,
+      "form": "4.4",
       "status": "a",
       "news": ""
     },
@@ -90,8 +90,8 @@
       "position": 8,
       "captain": false,
       "vice_captain": false,
-      "total_points": 79,
-      "form": "4.2",
+      "total_points": 81,
+      "form": "4.6",
       "status": "a",
       "news": ""
     },
@@ -123,8 +123,8 @@
       "position": 11,
       "captain": false,
       "vice_captain": false,
-      "total_points": 61,
-      "form": "1.4",
+      "total_points": 81,
+      "form": "5.4",
       "status": "a",
       "news": ""
     },
@@ -134,8 +134,8 @@
       "position": 12,
       "captain": false,
       "vice_captain": false,
-      "total_points": 46,
-      "form": "3.2",
+      "total_points": 47,
+      "form": "3.4",
       "status": "a",
       "news": ""
     },
@@ -145,8 +145,8 @@
       "position": 13,
       "captain": false,
       "vice_captain": false,
-      "total_points": 45,
-      "form": "2.6",
+      "total_points": 46,
+      "form": "2.8",
       "status": "a",
       "news": ""
     },
@@ -167,8 +167,8 @@
       "position": 15,
       "captain": false,
       "vice_captain": false,
-      "total_points": 78,
-      "form": "3.4",
+      "total_points": 80,
+      "form": "3.8",
       "status": "a",
       "news": ""
     }
@@ -184,8 +184,8 @@
         "position": 1,
         "captain": false,
         "vice_captain": false,
-        "total_points": 35,
-        "form": "2.4",
+        "total_points": 36,
+        "form": "2.6",
         "status": "a",
         "news": ""
       },
@@ -195,8 +195,8 @@
         "position": 2,
         "captain": false,
         "vice_captain": false,
-        "total_points": 60,
-        "form": "0.6",
+        "total_points": 65,
+        "form": "1.6",
         "status": "a",
         "news": ""
       },
@@ -217,8 +217,8 @@
         "position": 4,
         "captain": false,
         "vice_captain": false,
-        "total_points": 89,
-        "form": "2.8",
+        "total_points": 91,
+        "form": "3.2",
         "status": "a",
         "news": ""
       },
@@ -228,8 +228,8 @@
         "position": 5,
         "captain": false,
         "vice_captain": false,
-        "total_points": 82,
-        "form": "2.4",
+        "total_points": 92,
+        "form": "4.4",
         "status": "a",
         "news": ""
       },
@@ -261,8 +261,8 @@
         "position": 8,
         "captain": false,
         "vice_captain": false,
-        "total_points": 79,
-        "form": "4.2",
+        "total_points": 81,
+        "form": "4.6",
         "status": "a",
         "news": ""
       },
@@ -272,8 +272,8 @@
         "position": 9,
         "captain": false,
         "vice_captain": false,
-        "total_points": 62,
-        "form": "2.2",
+        "total_points": 74,
+        "form": "4.6",
         "status": "a",
         "news": ""
       },
@@ -294,8 +294,8 @@
         "position": 11,
         "captain": false,
         "vice_captain": false,
-        "total_points": 61,
-        "form": "1.4",
+        "total_points": 81,
+        "form": "5.4",
         "status": "a",
         "news": ""
       },
@@ -338,8 +338,8 @@
         "position": 15,
         "captain": false,
         "vice_captain": false,
-        "total_points": 52,
-        "form": "-0.8",
+        "total_points": 55,
+        "form": "-0.2",
         "status": "a",
         "news": ""
       }
