@@ -3,18 +3,18 @@
   "automatic_subs": [],
   "entry_history": {
     "event": 15,
-    "points": 0,
-    "total_points": 647,
-    "rank": null,
-    "rank_sort": null,
-    "overall_rank": 8312528,
-    "percentile_rank": null,
-    "overall_rank_percentage": null,
+    "points": 29,
+    "total_points": 676,
+    "rank": 2896422,
+    "rank_sort": 3075755,
+    "overall_rank": 8101453,
+    "percentile_rank": 30,
+    "overall_rank_percentage": "71",
     "bank": 5,
     "value": 1011,
     "event_transfers": 0,
     "event_transfers_cost": 0,
-    "points_on_bench": 0
+    "points_on_bench": -1
   },
   "picks": [
     {

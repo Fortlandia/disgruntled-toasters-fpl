@@ -1,6 +1,6 @@
 # 🍞 Disgruntled Toasters — Fixture Command Center
 
-Updated (UTC): 2026-12-12T14:46:50.526615+00:00
+Updated (UTC): 2026-12-13T05:58:02.314589+00:00
 **Next unfinished GW:** 15 · **Squad snapshot:** GW15
 
 ## Six-gameweek fixture watch
@@ -29,6 +29,11 @@ None currently listed in the FPL feed.
 - **2027-01-20 · UEFA Champions League** — Racing Club de Lens vs Manchester City FC — 2027-01-20T20:00:00Z (UTC) (**TIMED**; source: football-data.org v4 (API))
 - **2027-01-20 · UEFA Champions League** — Real Betis Balompié vs Arsenal FC — 2027-01-20T20:00:00Z (UTC) (**TIMED**; source: football-data.org v4 (API))
 - **2027-01-20 · UEFA Champions League** — Manchester United FC vs FC Bayern München — 2027-01-20T20:00:00Z (UTC) (**TIMED**; source: football-data.org v4 (API))
+- **2027-01-27 · UEFA Champions League** — Manchester City FC vs Sporting Clube de Portugal — 2027-01-27T20:00:00Z (UTC) (**TIMED**; source: football-data.org v4 (API))
+- **2027-01-27 · UEFA Champions League** — Liverpool FC vs Racing Club de Lens — 2027-01-27T20:00:00Z (UTC) (**TIMED**; source: football-data.org v4 (API))
+- **2027-01-27 · UEFA Champions League** — Arsenal FC vs Sabah FK — 2027-01-27T20:00:00Z (UTC) (**TIMED**; source: football-data.org v4 (API))
+- **2027-01-27 · UEFA Champions League** — SK Slavia Praha vs Aston Villa FC — 2027-01-27T20:00:00Z (UTC) (**TIMED**; source: football-data.org v4 (API))
+- **2027-01-27 · UEFA Champions League** — Villarreal CF vs Manchester United FC — 2027-01-27T20:00:00Z (UTC) (**TIMED**; source: football-data.org v4 (API))
 
 ## Chip planning
 

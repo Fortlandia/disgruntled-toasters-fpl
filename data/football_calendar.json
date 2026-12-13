@@ -54,6 +54,61 @@
       "premier_league_clubs": [
         "Man Utd"
       ]
+    },
+    {
+      "date": "2027-01-27",
+      "competition": "UEFA Champions League",
+      "description": "Manchester City FC vs Sporting Clube de Portugal — 2027-01-27T20:00:00Z (UTC)",
+      "status": "TIMED",
+      "source": "football-data.org v4 (API)",
+      "fixture_id": 575283,
+      "premier_league_clubs": [
+        "Man City"
+      ]
+    },
+    {
+      "date": "2027-01-27",
+      "competition": "UEFA Champions League",
+      "description": "Liverpool FC vs Racing Club de Lens — 2027-01-27T20:00:00Z (UTC)",
+      "status": "TIMED",
+      "source": "football-data.org v4 (API)",
+      "fixture_id": 575296,
+      "premier_league_clubs": [
+        "Liverpool"
+      ]
+    },
+    {
+      "date": "2027-01-27",
+      "competition": "UEFA Champions League",
+      "description": "Arsenal FC vs Sabah FK — 2027-01-27T20:00:00Z (UTC)",
+      "status": "TIMED",
+      "source": "football-data.org v4 (API)",
+      "fixture_id": 575298,
+      "premier_league_clubs": [
+        "Arsenal"
+      ]
+    },
+    {
+      "date": "2027-01-27",
+      "competition": "UEFA Champions League",
+      "description": "SK Slavia Praha vs Aston Villa FC — 2027-01-27T20:00:00Z (UTC)",
+      "status": "TIMED",
+      "source": "football-data.org v4 (API)",
+      "fixture_id": 575305,
+      "premier_league_clubs": [
+        "Aston Villa"
+      ]
+    },
+    {
+      "date": "2027-01-27",
+      "competition": "UEFA Champions League",
+      "description": "Villarreal CF vs Manchester United FC — 2027-01-27T20:00:00Z (UTC)",
+      "status": "TIMED",
+      "source": "football-data.org v4 (API)",
+      "fixture_id": 575310,
+      "premier_league_clubs": [
+        "Man Utd"
+      ]
     }
   ]
 }
