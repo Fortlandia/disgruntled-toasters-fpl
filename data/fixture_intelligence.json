@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-14T14:02:28.256859+00:00",
+  "generated_utc": "2026-12-15T12:00:08.579206+00:00",
   "source": "Official FPL API via fetch_fpl.py; optional manually maintained football_calendar.json",
   "current_gameweek": 15,
   "squad_source_gameweek": 15,
@@ -23,7 +23,7 @@
               "opponent": "Bournemouth",
               "home": true,
               "kickoff": "2026-12-13T14:00:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": [
@@ -42,7 +42,7 @@
               "opponent": "Coventry City",
               "home": false,
               "kickoff": "2026-12-13T16:30:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": [
@@ -60,7 +60,7 @@
               "opponent": "Arsenal",
               "home": false,
               "kickoff": "2026-12-13T14:00:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": [
@@ -80,7 +80,7 @@
               "opponent": "Fulham",
               "home": false,
               "kickoff": "2026-12-12T15:00:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": []
@@ -96,7 +96,7 @@
               "opponent": "Everton",
               "home": true,
               "kickoff": "2026-12-13T14:00:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": [
@@ -115,7 +115,7 @@
               "opponent": "Man City",
               "home": false,
               "kickoff": "2026-12-12T17:30:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": [
@@ -133,7 +133,7 @@
               "opponent": "Aston Villa",
               "home": true,
               "kickoff": "2026-12-13T16:30:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": [
@@ -151,7 +151,7 @@
               "opponent": "Man Utd",
               "home": true,
               "kickoff": "2026-12-13T19:00:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": []
@@ -167,7 +167,7 @@
               "opponent": "Brighton",
               "home": false,
               "kickoff": "2026-12-13T14:00:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": []
@@ -183,7 +183,7 @@
               "opponent": "Brentford",
               "home": true,
               "kickoff": "2026-12-12T15:00:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": []
@@ -199,7 +199,7 @@
               "opponent": "Spurs",
               "home": true,
               "kickoff": "2026-12-14T20:00:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": []
@@ -215,7 +215,7 @@
               "opponent": "Newcastle",
               "home": true,
               "kickoff": "2026-12-12T15:00:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": []
@@ -231,7 +231,7 @@
               "opponent": "Liverpool",
               "home": false,
               "kickoff": "2026-12-12T15:00:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": []
@@ -247,13 +247,13 @@
               "opponent": "Leeds",
               "home": true,
               "kickoff": "2026-12-12T15:00:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": [
-            "Virgil",
+            "Wirtz",
             "Szoboszlai",
-            "Wirtz"
+            "Virgil"
           ]
         },
         {
@@ -267,7 +267,7 @@
               "opponent": "Chelsea",
               "home": true,
               "kickoff": "2026-12-12T17:30:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": [
@@ -285,7 +285,7 @@
               "opponent": "Crystal Palace",
               "home": false,
               "kickoff": "2026-12-13T19:00:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": []
@@ -301,7 +301,7 @@
               "opponent": "Ipswich Town",
               "home": false,
               "kickoff": "2026-12-12T15:00:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": []
@@ -317,7 +317,7 @@
               "opponent": "Sunderland",
               "home": false,
               "kickoff": "2026-12-13T14:00:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": [
@@ -335,7 +335,7 @@
               "opponent": "Hull City",
               "home": false,
               "kickoff": "2026-12-14T20:00:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": []
@@ -351,7 +351,7 @@
               "opponent": "Nott'm Forest",
               "home": true,
               "kickoff": "2026-12-13T14:00:00Z",
-              "finished": false
+              "finished": true
             }
           ],
           "owned_players": []
@@ -604,9 +604,9 @@
             }
           ],
           "owned_players": [
-            "Virgil",
+            "Wirtz",
             "Szoboszlai",
-            "Wirtz"
+            "Virgil"
           ]
         },
         {
@@ -957,9 +957,9 @@
             }
           ],
           "owned_players": [
-            "Virgil",
+            "Wirtz",
             "Szoboszlai",
-            "Wirtz"
+            "Virgil"
           ]
         },
         {
@@ -1310,9 +1310,9 @@
             }
           ],
           "owned_players": [
-            "Virgil",
+            "Wirtz",
             "Szoboszlai",
-            "Wirtz"
+            "Virgil"
           ]
         },
         {
@@ -1663,9 +1663,9 @@
             }
           ],
           "owned_players": [
-            "Virgil",
+            "Wirtz",
             "Szoboszlai",
-            "Wirtz"
+            "Virgil"
           ]
         },
         {
@@ -2016,9 +2016,9 @@
             }
           ],
           "owned_players": [
-            "Virgil",
+            "Wirtz",
             "Szoboszlai",
-            "Wirtz"
+            "Virgil"
           ]
         },
         {

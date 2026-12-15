@@ -90,7 +90,7 @@
         "name": "Wirtz",
         "club": "Liverpool",
         "position": 3,
-        "price": 8.0,
+        "price": 8.1,
         "opponent": "Leeds",
         "home": true,
         "difficulty": 3,
@@ -157,11 +157,11 @@
         "price": 15.8,
         "opponent": "Chelsea",
         "home": true,
-        "difficulty": 4,
+        "difficulty": 3,
         "expected_minutes": 89.3,
         "xg90": 0.774,
         "xa90": 0.069,
-        "projected_points": 5.03,
+        "projected_points": 5.52,
         "status": "a",
         "news": ""
       },
@@ -182,7 +182,7 @@
         "news": ""
       }
     ],
-    "projected_points": 44.72
+    "projected_points": 45.21
   },
   "bench": [
     {
@@ -190,7 +190,7 @@
       "name": "Konsa",
       "club": "Arsenal",
       "position": 2,
-      "price": 4.7,
+      "price": 4.6,
       "opponent": "Bournemouth",
       "home": true,
       "difficulty": 3,
@@ -258,11 +258,11 @@
     "price": 15.8,
     "opponent": "Chelsea",
     "home": true,
-    "difficulty": 4,
+    "difficulty": 3,
     "expected_minutes": 89.3,
     "xg90": 0.774,
     "xa90": 0.069,
-    "projected_points": 5.03,
+    "projected_points": 5.52,
     "status": "a",
     "news": ""
   },
