@@ -6916,7 +6916,7 @@
     "name": "Cairns",
     "club": "Leeds",
     "position": 1,
-    "price": 4.0,
+    "price": 3.9,
     "total_points": 0,
     "form": "0.0",
     "points_per_game": "0.0",
@@ -7060,7 +7060,7 @@
     "name": "Davies",
     "club": "Liverpool",
     "position": 1,
-    "price": 4.0,
+    "price": 3.9,
     "total_points": 0,
     "form": "0.0",
     "points_per_game": "0.0",
@@ -7196,7 +7196,7 @@
     "expected_assists": "0.00",
     "minutes": 0,
     "status": "i",
-    "news": "Knee injury - Unknown return date",
+    "news": "Knee injury - Expected back 30 Dec",
     "chance_next_round": 0
   },
   {
@@ -7371,9 +7371,9 @@
     "expected_goals": "0.00",
     "expected_assists": "0.00",
     "minutes": 0,
-    "status": "a",
-    "news": "",
-    "chance_next_round": 100
+    "status": "i",
+    "news": "Muscular injury - Expected back 30 Jan",
+    "chance_next_round": 0
   },
   {
     "id": 375,
@@ -9756,7 +9756,7 @@
     "expected_assists": "0.04",
     "minutes": 120,
     "status": "d",
-    "news": "Unspecified injury - 75% chance of playing",
+    "news": "Calf injury - 75% chance of playing",
     "chance_next_round": 75
   },
   {
@@ -10460,7 +10460,7 @@
     "expected_assists": "0.16",
     "minutes": 450,
     "status": "i",
-    "news": "Hamstring injury - Unknown return date",
+    "news": "Hamstring injury - Expected back 2 Jan",
     "chance_next_round": 0
   },
   {
@@ -10700,7 +10700,7 @@
     "expected_assists": "0.00",
     "minutes": 1,
     "status": "i",
-    "news": "Knee injury - Unknown return date",
+    "news": "Knee injury - Expected back 2 Jan",
     "chance_next_round": 0
   },
   {
@@ -10891,9 +10891,9 @@
     "expected_goals": "0.00",
     "expected_assists": "0.00",
     "minutes": 0,
-    "status": "a",
-    "news": "",
-    "chance_next_round": null
+    "status": "i",
+    "news": "Ankle injury - Unknown return date",
+    "chance_next_round": 0
   },
   {
     "id": 675,
