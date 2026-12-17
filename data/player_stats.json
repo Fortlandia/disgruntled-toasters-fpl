@@ -2907,9 +2907,9 @@
     "expected_goals": "0.19",
     "expected_assists": "0.66",
     "minutes": 806,
-    "status": "d",
-    "news": "Back injury - 75% chance of playing",
-    "chance_next_round": 75
+    "status": "a",
+    "news": "",
+    "chance_next_round": 100
   },
   {
     "id": 161,
@@ -2971,9 +2971,9 @@
     "expected_goals": "3.05",
     "expected_assists": "0.31",
     "minutes": 521,
-    "status": "i",
-    "news": "Thigh injury - Unknown return date",
-    "chance_next_round": 0
+    "status": "d",
+    "news": "Thigh injury - 75% chance of playing",
+    "chance_next_round": 75
   },
   {
     "id": 168,
@@ -3019,9 +3019,9 @@
     "expected_goals": "3.14",
     "expected_assists": "0.00",
     "minutes": 255,
-    "status": "d",
-    "news": "Hamstring injury - 50% chance of playing",
-    "chance_next_round": 50
+    "status": "i",
+    "news": "Hamstring injury - Unknown return date",
+    "chance_next_round": 0
   },
   {
     "id": 200,
@@ -4907,9 +4907,9 @@
     "expected_goals": "0.06",
     "expected_assists": "0.02",
     "minutes": 41,
-    "status": "i",
-    "news": "Hip injury - Expected back 26 Dec",
-    "chance_next_round": 0
+    "status": "d",
+    "news": "Hip injury - 75% chance of playing",
+    "chance_next_round": 75
   },
   {
     "id": 263,
@@ -5147,9 +5147,9 @@
     "expected_goals": "0.73",
     "expected_assists": "0.32",
     "minutes": 203,
-    "status": "i",
-    "news": "Muscular injury - Expected back 26 Dec",
-    "chance_next_round": 0
+    "status": "d",
+    "news": "Muscular injury - 75% chance of playing",
+    "chance_next_round": 75
   },
   {
     "id": 636,
@@ -5595,9 +5595,9 @@
     "expected_goals": "5.22",
     "expected_assists": "0.41",
     "minutes": 1204,
-    "status": "d",
-    "news": "Thigh injury - 75% chance of playing",
-    "chance_next_round": 75
+    "status": "i",
+    "news": "Thigh injury - Unknown return date",
+    "chance_next_round": 0
   },
   {
     "id": 296,
@@ -6571,9 +6571,9 @@
     "expected_goals": "0.30",
     "expected_assists": "0.66",
     "minutes": 983,
-    "status": "a",
-    "news": "",
-    "chance_next_round": 100
+    "status": "d",
+    "news": "Knock - 75% chance of playing",
+    "chance_next_round": 75
   },
   {
     "id": 332,
@@ -6587,9 +6587,9 @@
     "expected_goals": "0.83",
     "expected_assists": "1.40",
     "minutes": 1271,
-    "status": "a",
-    "news": "",
-    "chance_next_round": null
+    "status": "d",
+    "news": "Knock - 75% chance of playing",
+    "chance_next_round": 75
   },
   {
     "id": 333,
@@ -6795,9 +6795,9 @@
     "expected_goals": "7.57",
     "expected_assists": "0.74",
     "minutes": 1299,
-    "status": "a",
-    "news": "",
-    "chance_next_round": 100
+    "status": "d",
+    "news": "Knock - 75% chance of playing",
+    "chance_next_round": 75
   },
   {
     "id": 347,
@@ -10796,8 +10796,8 @@
     "expected_assists": "0.23",
     "minutes": 629,
     "status": "d",
-    "news": "Hamstring injury - 50% chance of playing",
-    "chance_next_round": 50
+    "news": "Hamstring injury - 75% chance of playing",
+    "chance_next_round": 75
   },
   {
     "id": 612,

@@ -231,22 +231,6 @@
       "club_full": false
     },
     {
-      "id": 346,
-      "name": "Calvert-Lewin",
-      "club": "Leeds",
-      "club_id": 13,
-      "position": 4,
-      "price": 6.4,
-      "minutes": 1299,
-      "form": 6.6,
-      "xgi_per90": 0.58,
-      "average_fixture_difficulty": 3.0,
-      "fixtures_evaluated": 5,
-      "score": 22.08,
-      "already_owned": false,
-      "club_full": false
-    },
-    {
       "id": 453,
       "name": "Barnes",
       "club": "Newcastle",
@@ -563,6 +547,22 @@
       "average_fixture_difficulty": 2.4,
       "fixtures_evaluated": 5,
       "score": 17.78,
+      "already_owned": false,
+      "club_full": false
+    },
+    {
+      "id": 159,
+      "name": "Caicedo",
+      "club": "Chelsea",
+      "club_id": 6,
+      "position": 3,
+      "price": 5.3,
+      "minutes": 806,
+      "form": 5.0,
+      "xgi_per90": 0.09,
+      "average_fixture_difficulty": 2.4,
+      "fixtures_evaluated": 5,
+      "score": 17.67,
       "already_owned": false,
       "club_full": false
     },

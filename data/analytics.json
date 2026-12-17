@@ -155,21 +155,6 @@
       "score": 24.81
     },
     {
-      "id": 346,
-      "name": "Calvert-Lewin",
-      "club": "Leeds",
-      "position": 4,
-      "price": 6.4,
-      "form": 6.6,
-      "xgi_per90": 0.58,
-      "fixture": "Fulham",
-      "home": true,
-      "difficulty": 2,
-      "status": "a",
-      "news": "",
-      "score": 24.08
-    },
-    {
       "id": 60,
       "name": "Hill",
       "club": "Bournemouth",
@@ -573,6 +558,21 @@
       "status": "a",
       "news": "",
       "score": 17.7
+    },
+    {
+      "id": 529,
+      "name": "Roefs",
+      "club": "Sunderland",
+      "position": 1,
+      "price": 4.8,
+      "form": 4.8,
+      "xgi_per90": 0.0,
+      "fixture": "Crystal Palace",
+      "home": true,
+      "difficulty": 2,
+      "status": "a",
+      "news": "",
+      "score": 17.62
     }
   ],
   "all_players": [
@@ -632,8 +632,8 @@
       "fixture": "Fulham",
       "home": true,
       "difficulty": 2,
-      "status": "a",
-      "news": "",
+      "status": "d",
+      "news": "Knock - 75% chance of playing",
       "score": 24.08
     },
     {
@@ -692,8 +692,8 @@
       "fixture": "Aston Villa",
       "home": true,
       "difficulty": 3,
-      "status": "d",
-      "news": "Hamstring injury - 50% chance of playing",
+      "status": "i",
+      "news": "Hamstring injury - Unknown return date",
       "score": 22.34
     },
     {
@@ -843,7 +843,7 @@
       "home": true,
       "difficulty": 2,
       "status": "d",
-      "news": "Hamstring injury - 50% chance of playing",
+      "news": "Hamstring injury - 75% chance of playing",
       "score": 20.03
     },
     {
@@ -1127,8 +1127,8 @@
       "fixture": "Man City",
       "home": false,
       "difficulty": 5,
-      "status": "d",
-      "news": "Thigh injury - 75% chance of playing",
+      "status": "i",
+      "news": "Thigh injury - Unknown return date",
       "score": 18.1
     },
     {
@@ -1247,8 +1247,8 @@
       "fixture": "Fulham",
       "home": true,
       "difficulty": 2,
-      "status": "a",
-      "news": "",
+      "status": "d",
+      "news": "Knock - 75% chance of playing",
       "score": 17.24
     },
     {
@@ -1442,8 +1442,8 @@
       "fixture": "Aston Villa",
       "home": true,
       "difficulty": 3,
-      "status": "d",
-      "news": "Back injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "score": 16.47
     },
     {
@@ -1682,8 +1682,8 @@
       "fixture": "Fulham",
       "home": true,
       "difficulty": 2,
-      "status": "a",
-      "news": "",
+      "status": "d",
+      "news": "Knock - 75% chance of playing",
       "score": 15.59
     },
     {
@@ -4172,8 +4172,8 @@
       "fixture": "Leeds",
       "home": false,
       "difficulty": 4,
-      "status": "i",
-      "news": "Muscular injury - Expected back 26 Dec",
+      "status": "d",
+      "news": "Muscular injury - 75% chance of playing",
       "score": 9.93
     },
     {
@@ -4907,8 +4907,8 @@
       "fixture": "Aston Villa",
       "home": true,
       "difficulty": 3,
-      "status": "i",
-      "news": "Thigh injury - Unknown return date",
+      "status": "d",
+      "news": "Thigh injury - 75% chance of playing",
       "score": 8.9
     },
     {
@@ -7982,8 +7982,8 @@
       "fixture": "Leeds",
       "home": false,
       "difficulty": 4,
-      "status": "i",
-      "news": "Hip injury - Expected back 26 Dec",
+      "status": "d",
+      "news": "Hip injury - 75% chance of playing",
       "score": 4.88
     },
     {
