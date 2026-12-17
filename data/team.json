@@ -128,9 +128,9 @@
             "last_rank": 8365421,
             "league_id": 276,
             "phase": 6,
-            "rank": 6637949,
+            "rank": 6637933,
             "rank_count": 8882976,
-            "rank_sort": 6639627,
+            "rank_sort": 6639611,
             "total": 135
           }
         ],
@@ -176,9 +176,9 @@
             "last_rank": 10568825,
             "league_id": 314,
             "phase": 6,
-            "rank": 8179012,
+            "rank": 8178987,
             "rank_count": 11352449,
-            "rank_sort": 8180690,
+            "rank_sort": 8180665,
             "total": 135
           },
           {
@@ -331,9 +331,9 @@
             "last_rank": 2786243,
             "league_id": 431170,
             "phase": 6,
-            "rank": 2246669,
+            "rank": 2246664,
             "rank_count": 3008342,
-            "rank_sort": 2247260,
+            "rank_sort": 2247255,
             "total": 135
           }
         ],
@@ -368,9 +368,9 @@
             "last_rank": 1405264,
             "league_id": 2430021,
             "phase": 1,
-            "rank": 1290129,
+            "rank": 1290127,
             "rank_count": 11352449,
-            "rank_sort": 1290839,
+            "rank_sort": 1290837,
             "total": 559
           },
           {
@@ -379,9 +379,9 @@
             "last_rank": 10568825,
             "league_id": 2430021,
             "phase": 6,
-            "rank": 8179012,
+            "rank": 8178987,
             "rank_count": 11352449,
-            "rank_sort": 8180690,
+            "rank_sort": 8180665,
             "total": 135
           }
         ],
@@ -395,7 +395,7 @@
         "entry_can_leave": false,
         "entry_last_rank": 1405264,
         "entry_percentile_rank": 15,
-        "entry_rank": 1290129,
+        "entry_rank": 1290127,
         "featured_entry_ids": [],
         "has_cup": false,
         "id": 2430021,
@@ -503,6 +503,6 @@
   "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/2859977/0e815eb9-2afa-4e66-b2e0-0df613deaf5f.png",
   "summary_overall_points": 843,
   "summary_event_points": 66,
-  "summary_event_rank": 2965520,
+  "summary_event_rank": 2965482,
   "summary_overall_rank": 2733960
 }

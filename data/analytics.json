@@ -843,7 +843,7 @@
       "home": true,
       "difficulty": 2,
       "status": "d",
-      "news": "Hamstring injury - 75% chance of playing",
+      "news": "Hamstring injury - 50% chance of playing",
       "score": 20.03
     },
     {
@@ -2402,8 +2402,8 @@
       "fixture": "Crystal Palace",
       "home": true,
       "difficulty": 2,
-      "status": "d",
-      "news": "Hamstring injury - 75% chance of playing",
+      "status": "i",
+      "news": "Hamstring injury - Expected back 16 Jan",
       "score": 13.33
     },
     {
@@ -2777,8 +2777,8 @@
       "fixture": "Crystal Palace",
       "home": true,
       "difficulty": 2,
-      "status": "a",
-      "news": "",
+      "status": "d",
+      "news": "Unspecified injury - 75% chance of playing",
       "score": 12.58
     },
     {
@@ -7983,7 +7983,7 @@
       "home": false,
       "difficulty": 4,
       "status": "i",
-      "news": "Hip injury - Unknown return date",
+      "news": "Hip injury - Expected back 26 Dec",
       "score": 4.88
     },
     {
