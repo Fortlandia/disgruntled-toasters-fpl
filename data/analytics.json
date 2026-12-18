@@ -4001,7 +4001,7 @@
       "name": "Davis",
       "club": "Ipswich Town",
       "position": 2,
-      "price": 4.0,
+      "price": 3.9,
       "form": 2.6,
       "xgi_per90": 0.19,
       "fixture": "Brighton",
@@ -4367,8 +4367,8 @@
       "fixture": "Man City",
       "home": false,
       "difficulty": 5,
-      "status": "a",
-      "news": "",
+      "status": "i",
+      "news": "Calf injury - Expected back 26 Dec",
       "score": 9.61
     },
     {
@@ -6686,7 +6686,7 @@
       "name": "Sarr",
       "club": "Crystal Palace",
       "position": 3,
-      "price": 6.2,
+      "price": 6.1,
       "form": 0.0,
       "xgi_per90": 0.06,
       "fixture": "Sunderland",

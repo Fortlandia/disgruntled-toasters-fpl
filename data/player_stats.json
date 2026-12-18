@@ -3908,7 +3908,7 @@
     "name": "Sarr",
     "club": "Crystal Palace",
     "position": 3,
-    "price": 6.2,
+    "price": 6.1,
     "total_points": 2,
     "form": "0.0",
     "points_per_game": "1.0",
@@ -5387,9 +5387,9 @@
     "expected_goals": "0.02",
     "expected_assists": "0.83",
     "minutes": 934,
-    "status": "a",
-    "news": "",
-    "chance_next_round": 100
+    "status": "i",
+    "news": "Calf injury - Expected back 26 Dec",
+    "chance_next_round": 0
   },
   {
     "id": 283,
@@ -6020,7 +6020,7 @@
     "name": "Davis",
     "club": "Ipswich Town",
     "position": 2,
-    "price": 4.0,
+    "price": 3.9,
     "total_points": 41,
     "form": "2.6",
     "points_per_game": "2.7",
