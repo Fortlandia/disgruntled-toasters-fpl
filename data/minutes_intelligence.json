@@ -791,14 +791,14 @@
       "missing_history_records": 0,
       "average_minutes": 72,
       "weighted_minutes": 60.0,
-      "expected_minutes": 30.0,
+      "expected_minutes": 15.0,
       "appearance_rate": 0.8,
       "sixty_minute_rate": 0.8,
       "minutes_trend": -30,
       "missed_recently": true,
       "rotation_risk": "High",
       "status": "d",
-      "news": "Knee injury - 50% chance of playing"
+      "news": "Knee injury - 25% chance of playing"
     },
     {
       "id": 79,

@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-18T09:34:27.609007+00:00",
+  "updated_utc": "2026-12-18T17:42:52.089451+00:00",
   "team": "Disgruntled Toasters",
   "next_gameweek": 16,
   "league_position": 13,
@@ -159,7 +159,7 @@
       "total_points": 56,
       "form": "2.6",
       "status": "d",
-      "news": "Knee injury - 50% chance of playing"
+      "news": "Knee injury - 25% chance of playing"
     },
     {
       "name": "Evanilson",
@@ -318,8 +318,8 @@
         "vice_captain": false,
         "total_points": 66,
         "form": "4.8",
-        "status": "d",
-        "news": "Illness - 75% chance of playing"
+        "status": "a",
+        "news": ""
       },
       {
         "name": "Bogle",

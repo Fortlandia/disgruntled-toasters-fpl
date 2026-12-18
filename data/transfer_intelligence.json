@@ -743,6 +743,22 @@
       "club_full": false
     },
     {
+      "id": 87,
+      "name": "Ajer",
+      "club": "Brentford",
+      "club_id": 4,
+      "position": 2,
+      "price": 4.7,
+      "minutes": 1260,
+      "form": 4.8,
+      "xgi_per90": 0.12,
+      "average_fixture_difficulty": 2.8,
+      "fixtures_evaluated": 5,
+      "score": 16.59,
+      "already_owned": false,
+      "club_full": false
+    },
+    {
       "id": 16,
       "name": "Madueke",
       "club": "Arsenal",
@@ -819,22 +835,6 @@
       "average_fixture_difficulty": 3.6,
       "fixtures_evaluated": 5,
       "score": 16.21,
-      "already_owned": false,
-      "club_full": false
-    },
-    {
-      "id": 338,
-      "name": "Ampadu",
-      "club": "Leeds",
-      "club_id": 13,
-      "position": 3,
-      "price": 5.3,
-      "minutes": 1350,
-      "form": 4.8,
-      "xgi_per90": 0.11,
-      "average_fixture_difficulty": 3.0,
-      "fixtures_evaluated": 5,
-      "score": 16.13,
       "already_owned": false,
       "club_full": false
     }
