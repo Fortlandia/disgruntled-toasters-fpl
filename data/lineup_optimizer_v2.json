@@ -17,7 +17,7 @@
         "expected_minutes": 90,
         "xg90": 0.0,
         "xa90": 0.0,
-        "projected_points": 3.54,
+        "projected_points": 3.58,
         "status": "a",
         "news": ""
       },
@@ -47,9 +47,9 @@
         "home": true,
         "difficulty": 2,
         "expected_minutes": 90,
-        "xg90": 0.077,
-        "xa90": 0.022,
-        "projected_points": 4.27,
+        "xg90": 0.073,
+        "xa90": 0.026,
+        "projected_points": 4.37,
         "status": "a",
         "news": ""
       },
@@ -70,22 +70,6 @@
         "news": ""
       },
       {
-        "id": 68,
-        "name": "Tavernier",
-        "club": "Bournemouth",
-        "position": 3,
-        "price": 6.9,
-        "opponent": "Coventry City",
-        "home": true,
-        "difficulty": 2,
-        "expected_minutes": 85.3,
-        "xg90": 0.363,
-        "xa90": 0.215,
-        "projected_points": 4.95,
-        "status": "a",
-        "news": ""
-      },
-      {
         "id": 124,
         "name": "Groß",
         "club": "Brighton",
@@ -97,6 +81,22 @@
         "expected_minutes": 88.7,
         "xg90": 0.305,
         "xa90": 0.246,
+        "projected_points": 4.91,
+        "status": "a",
+        "news": ""
+      },
+      {
+        "id": 68,
+        "name": "Tavernier",
+        "club": "Bournemouth",
+        "position": 3,
+        "price": 6.9,
+        "opponent": "Coventry City",
+        "home": true,
+        "difficulty": 2,
+        "expected_minutes": 84.9,
+        "xg90": 0.35,
+        "xa90": 0.213,
         "projected_points": 4.91,
         "status": "a",
         "news": ""
@@ -159,9 +159,9 @@
         "home": true,
         "difficulty": 3,
         "expected_minutes": 89.3,
-        "xg90": 0.774,
+        "xg90": 0.792,
         "xa90": 0.069,
-        "projected_points": 5.4,
+        "projected_points": 5.73,
         "status": "a",
         "news": ""
       },
@@ -174,15 +174,15 @@
         "opponent": "Coventry City",
         "home": true,
         "difficulty": 2,
-        "expected_minutes": 83.3,
-        "xg90": 0.437,
-        "xa90": 0.099,
-        "projected_points": 3.94,
+        "expected_minutes": 82.1,
+        "xg90": 0.418,
+        "xa90": 0.097,
+        "projected_points": 3.83,
         "status": "a",
         "news": ""
       }
     ],
-    "projected_points": 48.42
+    "projected_points": 48.74
   },
   "bench": [
     {
@@ -226,10 +226,10 @@
       "opponent": "Bournemouth",
       "home": false,
       "difficulty": 3,
-      "expected_minutes": 86.6,
-      "xg90": 0.05,
-      "xa90": 0.066,
-      "projected_points": 3.44,
+      "expected_minutes": 86.9,
+      "xg90": 0.047,
+      "xa90": 0.061,
+      "projected_points": 3.5,
       "status": "a",
       "news": ""
     },
@@ -251,6 +251,22 @@
     }
   ],
   "captain": {
+    "id": 411,
+    "name": "Haaland",
+    "club": "Man City",
+    "position": 4,
+    "price": 15.8,
+    "opponent": "Hull City",
+    "home": true,
+    "difficulty": 3,
+    "expected_minutes": 89.3,
+    "xg90": 0.792,
+    "xa90": 0.069,
+    "projected_points": 5.73,
+    "status": "a",
+    "news": ""
+  },
+  "vice_captain": {
     "id": 115,
     "name": "De Cuyper",
     "club": "Brighton",
@@ -263,22 +279,6 @@
     "xg90": 0.256,
     "xa90": 0.21,
     "projected_points": 5.47,
-    "status": "a",
-    "news": ""
-  },
-  "vice_captain": {
-    "id": 411,
-    "name": "Haaland",
-    "club": "Man City",
-    "position": 4,
-    "price": 15.8,
-    "opponent": "Hull City",
-    "home": true,
-    "difficulty": 3,
-    "expected_minutes": 89.3,
-    "xg90": 0.774,
-    "xa90": 0.069,
-    "projected_points": 5.4,
     "status": "a",
     "news": ""
   }
