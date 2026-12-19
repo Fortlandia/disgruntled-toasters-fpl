@@ -185,17 +185,17 @@
         "home": true,
         "difficulty": 2,
         "expected_minutes": 84.9,
-        "xg90": 0.35,
-        "xa90": 0.213,
-        "projected_points": 4.91,
+        "xg90": 0.348,
+        "xa90": 0.211,
+        "projected_points": 4.9,
         "status": "a",
         "news": "",
-        "strength_adjusted_points": 4.27,
+        "strength_adjusted_points": 4.26,
         "opponent_adjustment": 0.43,
         "opponent_league_position": 15,
         "opponent_attack_index": 0.831,
         "opponent_defensive_vulnerability_index": 1.411,
-        "v3_points": 5.34,
+        "v3_points": 5.33,
         "original_expected_minutes": 84.9,
         "recent_expected_minutes": 67.3,
         "minutes_adjustment_factor": 0.8,
@@ -207,7 +207,7 @@
           75,
           71
         ],
-        "minutes_adjusted_points": 4.27
+        "minutes_adjusted_points": 4.26
       },
       {
         "id": 366,
@@ -380,7 +380,7 @@
         "minutes_adjusted_points": 4.09
       }
     ],
-    "projected_points": 48.79
+    "projected_points": 48.78
   },
   "bench": [
     {
@@ -588,12 +588,12 @@
     ],
     "minutes_adjusted_points": 5.42
   },
-  "captain_adjusted_total": 54.35,
+  "captain_adjusted_total": 54.34,
   "comparison_to_v3": {
     "previous_formation": "3-4-3",
     "new_formation": "3-5-2",
-    "previous_projected_points": 49.82,
-    "new_projected_points": 48.79,
+    "previous_projected_points": 49.81,
+    "new_projected_points": 48.78,
     "players_added": [
       "Thomas",
       "Szoboszlai"
@@ -603,7 +603,7 @@
       "N.Jackson"
     ],
     "captain_changed": false,
-    "vice_captain_changed": true
+    "vice_captain_changed": false
   },
   "player_adjustments": [
     {
@@ -616,21 +616,21 @@
       "rotation_risk": "Low"
     },
     {
-      "name": "Tavernier",
-      "v3_points": 5.34,
-      "v4_points": 4.27,
-      "original_expected_minutes": 84.9,
-      "recent_expected_minutes": 67.3,
-      "adjustment_factor": 0.8,
-      "rotation_risk": "Low"
-    },
-    {
       "name": "Groß",
       "v3_points": 5.34,
       "v4_points": 5.42,
       "original_expected_minutes": 88.7,
       "recent_expected_minutes": 90,
       "adjustment_factor": 1.015,
+      "rotation_risk": "Low"
+    },
+    {
+      "name": "Tavernier",
+      "v3_points": 5.33,
+      "v4_points": 4.26,
+      "original_expected_minutes": 84.9,
+      "recent_expected_minutes": 67.3,
+      "adjustment_factor": 0.8,
       "rotation_risk": "Low"
     },
     {

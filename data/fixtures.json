@@ -55879,6 +55879,10 @@
         "h": [
           {
             "value": 2,
+            "element": 73
+          },
+          {
+            "value": 2,
             "element": 566
           }
         ]
@@ -55915,7 +55919,7 @@
             "element": 91
           },
           {
-            "value": 8,
+            "value": 10,
             "element": 173
           },
           {
@@ -55923,16 +55927,12 @@
             "element": 175
           },
           {
-            "value": 4,
-            "element": 104
-          },
-          {
-            "value": 4,
+            "value": 5,
             "element": 194
           },
           {
             "value": 4,
-            "element": 599
+            "element": 104
           },
           {
             "value": 3,
@@ -55940,10 +55940,18 @@
           },
           {
             "value": 3,
+            "element": 599
+          },
+          {
+            "value": 3,
             "element": 655
           }
         ],
         "h": [
+          {
+            "value": 24,
+            "element": 73
+          },
           {
             "value": 24,
             "element": 566
@@ -55954,15 +55962,11 @@
           },
           {
             "value": 23,
-            "element": 73
+            "element": 70
           },
           {
             "value": 21,
             "element": 60
-          },
-          {
-            "value": 21,
-            "element": 70
           },
           {
             "value": 16,
@@ -55970,11 +55974,11 @@
           },
           {
             "value": 14,
-            "element": 61
+            "element": 77
           },
           {
-            "value": 14,
-            "element": 77
+            "value": 13,
+            "element": 61
           },
           {
             "value": 13,
@@ -56014,7 +56018,7 @@
         "identifier": "defensive_contribution",
         "a": [
           {
-            "value": 18,
+            "value": 19,
             "element": 173
           },
           {
@@ -56072,7 +56076,7 @@
             "element": 69
           },
           {
-            "value": 5,
+            "value": 6,
             "element": 61
           },
           {

@@ -45,7 +45,7 @@
       "difficulty": 2,
       "status": "a",
       "news": "",
-      "score": 19.42
+      "score": 19.4
     },
     {
       "id": 124,
@@ -236,13 +236,13 @@
       "position": 2,
       "price": 5.2,
       "form": 5.7,
-      "xgi_per90": 0.23,
+      "xgi_per90": 0.22,
       "fixture": "Coventry City",
       "home": true,
       "difficulty": 2,
       "status": "a",
       "news": "",
-      "score": 20.53
+      "score": 20.52
     },
     {
       "id": 183,
@@ -257,7 +257,7 @@
       "difficulty": 3,
       "status": "a",
       "news": "",
-      "score": 19.75
+      "score": 19.73
     },
     {
       "id": 598,
@@ -748,13 +748,13 @@
       "position": 2,
       "price": 5.2,
       "form": 5.7,
-      "xgi_per90": 0.23,
+      "xgi_per90": 0.22,
       "fixture": "Coventry City",
       "home": true,
       "difficulty": 2,
       "status": "a",
       "news": "",
-      "score": 20.53
+      "score": 20.52
     },
     {
       "id": 183,
@@ -769,7 +769,7 @@
       "difficulty": 3,
       "status": "a",
       "news": "",
-      "score": 19.75
+      "score": 19.73
     },
     {
       "id": 68,
@@ -784,7 +784,7 @@
       "difficulty": 2,
       "status": "a",
       "news": "",
-      "score": 19.42
+      "score": 19.4
     },
     {
       "id": 598,
@@ -1477,6 +1477,21 @@
       "score": 15.42
     },
     {
+      "id": 73,
+      "name": "Adams",
+      "club": "Bournemouth",
+      "position": 3,
+      "price": 5.0,
+      "form": 3.5,
+      "xgi_per90": 0.06,
+      "fixture": "Coventry City",
+      "home": true,
+      "difficulty": 2,
+      "status": "a",
+      "news": "",
+      "score": 15.32
+    },
+    {
       "id": 449,
       "name": "Hall",
       "club": "Newcastle",
@@ -1702,21 +1717,6 @@
       "score": 14.74
     },
     {
-      "id": 73,
-      "name": "Adams",
-      "club": "Bournemouth",
-      "position": 3,
-      "price": 5.0,
-      "form": 3.2,
-      "xgi_per90": 0.06,
-      "fixture": "Coventry City",
-      "home": true,
-      "difficulty": 2,
-      "status": "a",
-      "news": "",
-      "score": 14.72
-    },
-    {
       "id": 260,
       "name": "Wilson",
       "club": "Leeds",
@@ -1939,7 +1939,7 @@
       "difficulty": 2,
       "status": "a",
       "news": "",
-      "score": 14.1
+      "score": 14.09
     },
     {
       "id": 188,
@@ -3277,6 +3277,21 @@
       "score": 11.2
     },
     {
+      "id": 584,
+      "name": "Hamer",
+      "club": "Coventry City",
+      "position": 3,
+      "price": 5.2,
+      "form": 2.0,
+      "xgi_per90": 0.24,
+      "fixture": "Bournemouth",
+      "home": false,
+      "difficulty": 3,
+      "status": "a",
+      "news": "",
+      "score": 11.19
+    },
+    {
       "id": 151,
       "name": "Acheampong",
       "club": "Chelsea",
@@ -3286,21 +3301,6 @@
       "xgi_per90": 0.03,
       "fixture": "Aston Villa",
       "home": true,
-      "difficulty": 3,
-      "status": "a",
-      "news": "",
-      "score": 11.16
-    },
-    {
-      "id": 584,
-      "name": "Hamer",
-      "club": "Coventry City",
-      "position": 3,
-      "price": 5.2,
-      "form": 2.0,
-      "xgi_per90": 0.23,
-      "fixture": "Bournemouth",
-      "home": false,
       "difficulty": 3,
       "status": "a",
       "news": "",
@@ -5749,7 +5749,7 @@
       "difficulty": 3,
       "status": "a",
       "news": "",
-      "score": 7.93
+      "score": 7.94
     },
     {
       "id": 304,
@@ -8057,8 +8057,8 @@
       "fixture": "Brentford",
       "home": false,
       "difficulty": 4,
-      "status": "a",
-      "news": "",
+      "status": "d",
+      "news": "Hamstring injury - 75% chance of playing",
       "score": 4.73
     },
     {

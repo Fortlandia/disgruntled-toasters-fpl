@@ -95,9 +95,9 @@
         "home": true,
         "difficulty": 2,
         "expected_minutes": 84.9,
-        "xg90": 0.35,
-        "xa90": 0.213,
-        "projected_points": 4.91,
+        "xg90": 0.348,
+        "xa90": 0.211,
+        "projected_points": 4.9,
         "status": "a",
         "news": ""
       },
@@ -182,7 +182,7 @@
         "news": ""
       }
     ],
-    "projected_points": 48.76
+    "projected_points": 48.75
   },
   "bench": [
     {
