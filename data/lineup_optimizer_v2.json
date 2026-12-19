@@ -1,6 +1,6 @@
 {
   "gameweek": 16,
-  "squad_source_gameweek": 15,
+  "squad_source_gameweek": 16,
   "methodology": "GW-specific experimental points projections. Not backtested. Uses latest published squad.",
   "recommended_lineup": {
     "formation": "3-5-2",
@@ -17,7 +17,7 @@
         "expected_minutes": 90,
         "xg90": 0.0,
         "xa90": 0.0,
-        "projected_points": 3.61,
+        "projected_points": 3.54,
         "status": "a",
         "news": ""
       },
@@ -33,7 +33,23 @@
         "expected_minutes": 81.9,
         "xg90": 0.256,
         "xa90": 0.21,
-        "projected_points": 5.53,
+        "projected_points": 5.47,
+        "status": "a",
+        "news": ""
+      },
+      {
+        "id": 334,
+        "name": "Muharemović",
+        "club": "Leeds",
+        "position": 2,
+        "price": 5.4,
+        "opponent": "Fulham",
+        "home": true,
+        "difficulty": 2,
+        "expected_minutes": 90,
+        "xg90": 0.077,
+        "xa90": 0.022,
+        "projected_points": 4.27,
         "status": "a",
         "news": ""
       },
@@ -49,23 +65,7 @@
         "expected_minutes": 90,
         "xg90": 0.058,
         "xa90": 0.006,
-        "projected_points": 3.74,
-        "status": "a",
-        "news": ""
-      },
-      {
-        "id": 469,
-        "name": "N.Williams",
-        "club": "Nott'm Forest",
-        "position": 2,
-        "price": 4.8,
-        "opponent": "Everton",
-        "home": true,
-        "difficulty": 3,
-        "expected_minutes": 86.8,
-        "xg90": 0.073,
-        "xa90": 0.097,
-        "projected_points": 3.66,
+        "projected_points": 3.71,
         "status": "a",
         "news": ""
       },
@@ -81,7 +81,7 @@
         "expected_minutes": 85.3,
         "xg90": 0.363,
         "xa90": 0.215,
-        "projected_points": 5.04,
+        "projected_points": 4.95,
         "status": "a",
         "news": ""
       },
@@ -97,7 +97,7 @@
         "expected_minutes": 88.7,
         "xg90": 0.305,
         "xa90": 0.246,
-        "projected_points": 5.0,
+        "projected_points": 4.91,
         "status": "a",
         "news": ""
       },
@@ -113,7 +113,7 @@
         "expected_minutes": 82.1,
         "xg90": 0.24,
         "xa90": 0.273,
-        "projected_points": 4.3,
+        "projected_points": 4.17,
         "status": "a",
         "news": ""
       },
@@ -129,7 +129,7 @@
         "expected_minutes": 85.1,
         "xg90": 0.262,
         "xa90": 0.215,
-        "projected_points": 4.18,
+        "projected_points": 4.07,
         "status": "a",
         "news": ""
       },
@@ -145,7 +145,7 @@
         "expected_minutes": 88.7,
         "xg90": 0.265,
         "xa90": 0.146,
-        "projected_points": 4.07,
+        "projected_points": 3.99,
         "status": "a",
         "news": ""
       },
@@ -161,7 +161,7 @@
         "expected_minutes": 89.3,
         "xg90": 0.774,
         "xa90": 0.069,
-        "projected_points": 5.52,
+        "projected_points": 5.4,
         "status": "a",
         "news": ""
       },
@@ -177,14 +177,30 @@
         "expected_minutes": 83.3,
         "xg90": 0.437,
         "xa90": 0.099,
-        "projected_points": 4.01,
+        "projected_points": 3.94,
         "status": "a",
         "news": ""
       }
     ],
-    "projected_points": 48.66
+    "projected_points": 48.42
   },
   "bench": [
+    {
+      "id": 469,
+      "name": "N.Williams",
+      "club": "Nott'm Forest",
+      "position": 2,
+      "price": 4.8,
+      "opponent": "Everton",
+      "home": true,
+      "difficulty": 3,
+      "expected_minutes": 86.8,
+      "xg90": 0.073,
+      "xa90": 0.097,
+      "projected_points": 3.61,
+      "status": "a",
+      "news": ""
+    },
     {
       "id": 166,
       "name": "N.Jackson",
@@ -197,7 +213,7 @@
       "expected_minutes": 78.4,
       "xg90": 0.53,
       "xa90": 0.1,
-      "projected_points": 3.68,
+      "projected_points": 3.59,
       "status": "a",
       "news": ""
     },
@@ -213,25 +229,9 @@
       "expected_minutes": 86.6,
       "xg90": 0.05,
       "xa90": 0.066,
-      "projected_points": 3.5,
+      "projected_points": 3.44,
       "status": "a",
       "news": ""
-    },
-    {
-      "id": 356,
-      "name": "Virgil",
-      "club": "Liverpool",
-      "position": 2,
-      "price": 6.4,
-      "opponent": "Spurs",
-      "home": true,
-      "difficulty": 3,
-      "expected_minutes": 22.5,
-      "xg90": 0.054,
-      "xa90": 0.037,
-      "projected_points": 0.89,
-      "status": "d",
-      "news": "Knee injury - 25% chance of playing"
     },
     {
       "id": 1,
@@ -245,7 +245,7 @@
       "expected_minutes": 88.6,
       "xg90": 0.0,
       "xa90": 0.001,
-      "projected_points": 3.39,
+      "projected_points": 3.35,
       "status": "a",
       "news": ""
     }
@@ -262,7 +262,7 @@
     "expected_minutes": 81.9,
     "xg90": 0.256,
     "xa90": 0.21,
-    "projected_points": 5.53,
+    "projected_points": 5.47,
     "status": "a",
     "news": ""
   },
@@ -278,7 +278,7 @@
     "expected_minutes": 89.3,
     "xg90": 0.774,
     "xa90": 0.069,
-    "projected_points": 5.52,
+    "projected_points": 5.4,
     "status": "a",
     "news": ""
   }
