@@ -33,7 +33,7 @@
         "xgi_per90": 0.1,
         "average_fixture_difficulty": 3.0,
         "fixtures_evaluated": 5,
-        "score": 16.09,
+        "score": 16.1,
         "already_owned": true,
         "club_full": false
       },
@@ -76,12 +76,28 @@
         "club_id": 14,
         "position": 3,
         "price": 8.1,
-        "minutes": 1231,
-        "form": 6.0,
-        "xgi_per90": 0.51,
+        "minutes": 1321,
+        "form": 7.0,
+        "xgi_per90": 0.5,
         "average_fixture_difficulty": 2.8,
         "fixtures_evaluated": 5,
-        "score": 20.96,
+        "score": 22.91,
+        "already_owned": true,
+        "club_full": false
+      },
+      {
+        "id": 368,
+        "name": "Szoboszlai",
+        "club": "Liverpool",
+        "club_id": 14,
+        "position": 3,
+        "price": 6.9,
+        "minutes": 1098,
+        "form": 4.7,
+        "xgi_per90": 0.45,
+        "average_fixture_difficulty": 2.8,
+        "fixtures_evaluated": 5,
+        "score": 18.05,
         "already_owned": true,
         "club_full": false
       },
@@ -100,22 +116,6 @@
         "score": 17.82,
         "already_owned": true,
         "club_full": true
-      },
-      {
-        "id": 368,
-        "name": "Szoboszlai",
-        "club": "Liverpool",
-        "club_id": 14,
-        "position": 3,
-        "price": 6.9,
-        "minutes": 1021,
-        "form": 4.3,
-        "xgi_per90": 0.48,
-        "average_fixture_difficulty": 2.8,
-        "fixtures_evaluated": 5,
-        "score": 17.38,
-        "already_owned": true,
-        "club_full": false
       },
       {
         "id": 124,
@@ -182,7 +182,7 @@
         "club_full": false
       }
     ],
-    "score": 188.39
+    "score": 191.02
   },
   "bench": [
     {
@@ -273,12 +273,12 @@
     "club_id": 14,
     "position": 3,
     "price": 8.1,
-    "minutes": 1231,
-    "form": 6.0,
-    "xgi_per90": 0.51,
+    "minutes": 1321,
+    "form": 7.0,
+    "xgi_per90": 0.5,
     "average_fixture_difficulty": 2.8,
     "fixtures_evaluated": 5,
-    "score": 20.96,
+    "score": 22.91,
     "already_owned": true,
     "club_full": false
   }

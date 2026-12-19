@@ -56,7 +56,7 @@
         "home": true,
         "difficulty": 2,
         "expected_minutes": 90,
-        "xg90": 0.073,
+        "xg90": 0.074,
         "xa90": 0.026,
         "projected_points": 4.37,
         "status": "a",
@@ -160,13 +160,13 @@
         "opponent": "Spurs",
         "home": true,
         "difficulty": 3,
-        "expected_minutes": 82.1,
-        "xg90": 0.24,
-        "xa90": 0.273,
-        "projected_points": 4.17,
+        "expected_minutes": 82.6,
+        "xg90": 0.239,
+        "xa90": 0.262,
+        "projected_points": 4.28,
         "status": "a",
         "news": "",
-        "strength_adjusted_points": 3.87,
+        "strength_adjusted_points": 3.98,
         "opponent_adjustment": -0.3,
         "opponent_league_position": 12,
         "opponent_attack_index": 0.831,
@@ -236,7 +236,7 @@
         "opponent_defensive_vulnerability_index": 1.206
       }
     ],
-    "projected_points": 49.71
+    "projected_points": 49.82
   },
   "bench": [
     {
@@ -248,14 +248,14 @@
       "opponent": "Spurs",
       "home": true,
       "difficulty": 3,
-      "expected_minutes": 85.1,
-      "xg90": 0.262,
-      "xa90": 0.215,
-      "projected_points": 4.07,
+      "expected_minutes": 84.5,
+      "xg90": 0.244,
+      "xa90": 0.206,
+      "projected_points": 3.98,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 3.78,
-      "opponent_adjustment": -0.29,
+      "strength_adjusted_points": 3.7,
+      "opponent_adjustment": -0.28,
       "opponent_league_position": 12,
       "opponent_attack_index": 0.831,
       "opponent_defensive_vulnerability_index": 0.797
@@ -366,12 +366,12 @@
     "opponent_attack_index": 0.831,
     "opponent_defensive_vulnerability_index": 1.411
   },
-  "captain_adjusted_total": 55.42,
+  "captain_adjusted_total": 55.53,
   "comparison_to_v2": {
     "previous_formation": "3-5-2",
     "new_formation": "3-4-3",
-    "previous_projected_points": 48.74,
-    "new_projected_points": 49.71,
+    "previous_projected_points": 48.76,
+    "new_projected_points": 49.82,
     "players_added": [
       "N.Jackson"
     ],
