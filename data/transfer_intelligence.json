@@ -407,22 +407,6 @@
       "club_full": false
     },
     {
-      "id": 515,
-      "name": "Maddison",
-      "club": "Spurs",
-      "club_id": 19,
-      "position": 3,
-      "price": 6.2,
-      "minutes": 565,
-      "form": 5.2,
-      "xgi_per90": 0.51,
-      "average_fixture_difficulty": 3.6,
-      "fixtures_evaluated": 5,
-      "score": 17.73,
-      "already_owned": false,
-      "club_full": false
-    },
-    {
       "id": 271,
       "name": "Muniz",
       "club": "Fulham",
@@ -435,6 +419,22 @@
       "average_fixture_difficulty": 3.6,
       "fixtures_evaluated": 5,
       "score": 17.67,
+      "already_owned": false,
+      "club_full": false
+    },
+    {
+      "id": 515,
+      "name": "Maddison",
+      "club": "Spurs",
+      "club_id": 19,
+      "position": 3,
+      "price": 6.2,
+      "minutes": 565,
+      "form": 5.2,
+      "xgi_per90": 0.49,
+      "average_fixture_difficulty": 3.6,
+      "fixtures_evaluated": 5,
+      "score": 17.63,
       "already_owned": false,
       "club_full": false
     },
