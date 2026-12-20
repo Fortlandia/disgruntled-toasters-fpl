@@ -22,6 +22,22 @@
         "club_full": true
       },
       {
+        "id": 115,
+        "name": "De Cuyper",
+        "club": "Brighton",
+        "club_id": 5,
+        "position": 2,
+        "price": 5.8,
+        "minutes": 1314,
+        "form": 5.0,
+        "xgi_per90": 0.49,
+        "average_fixture_difficulty": 2.4,
+        "fixtures_evaluated": 5,
+        "score": 19.64,
+        "already_owned": true,
+        "club_full": false
+      },
+      {
         "id": 334,
         "name": "Muharemović",
         "club": "Leeds",
@@ -34,22 +50,6 @@
         "average_fixture_difficulty": 3.0,
         "fixtures_evaluated": 5,
         "score": 16.1,
-        "already_owned": true,
-        "club_full": false
-      },
-      {
-        "id": 115,
-        "name": "De Cuyper",
-        "club": "Brighton",
-        "club_id": 5,
-        "position": 2,
-        "price": 5.8,
-        "minutes": 1228,
-        "form": 2.7,
-        "xgi_per90": 0.47,
-        "average_fixture_difficulty": 2.4,
-        "fixtures_evaluated": 5,
-        "score": 14.93,
         "already_owned": true,
         "club_full": false
       },
@@ -86,6 +86,22 @@
         "club_full": false
       },
       {
+        "id": 124,
+        "name": "Groß",
+        "club": "Brighton",
+        "club_id": 5,
+        "position": 3,
+        "price": 6.4,
+        "minutes": 1420,
+        "form": 5.0,
+        "xgi_per90": 0.56,
+        "average_fixture_difficulty": 2.4,
+        "fixtures_evaluated": 5,
+        "score": 20.0,
+        "already_owned": true,
+        "club_full": false
+      },
+      {
         "id": 368,
         "name": "Szoboszlai",
         "club": "Liverpool",
@@ -116,22 +132,6 @@
         "score": 17.8,
         "already_owned": true,
         "club_full": true
-      },
-      {
-        "id": 124,
-        "name": "Groß",
-        "club": "Brighton",
-        "club_id": 5,
-        "position": 3,
-        "price": 6.4,
-        "minutes": 1330,
-        "form": 3.7,
-        "xgi_per90": 0.55,
-        "average_fixture_difficulty": 2.4,
-        "fixtures_evaluated": 5,
-        "score": 17.36,
-        "already_owned": true,
-        "club_full": false
       },
       {
         "id": 40,
@@ -182,7 +182,7 @@
         "club_full": false
       }
     ],
-    "score": 191.05
+    "score": 198.4
   },
   "bench": [
     {
@@ -208,12 +208,12 @@
       "club_id": 18,
       "position": 2,
       "price": 4.8,
-      "minutes": 1302,
-      "form": 1.8,
+      "minutes": 1308,
+      "form": 2.0,
       "xgi_per90": 0.17,
       "average_fixture_difficulty": 2.8,
       "fixtures_evaluated": 5,
-      "score": 10.85,
+      "score": 11.25,
       "already_owned": true,
       "club_full": false
     },
@@ -224,12 +224,12 @@
       "club_id": 1,
       "position": 2,
       "price": 4.6,
-      "minutes": 1001,
-      "form": 0.8,
+      "minutes": 1046,
+      "form": 1.0,
       "xgi_per90": 0.06,
       "average_fixture_difficulty": 2.2,
       "fixtures_evaluated": 5,
-      "score": 9.52,
+      "score": 9.91,
       "already_owned": true,
       "club_full": false
     },
@@ -240,12 +240,12 @@
       "club_id": 1,
       "position": 1,
       "price": 6.2,
-      "minutes": 1329,
-      "form": 1.7,
+      "minutes": 1374,
+      "form": 1.8,
       "xgi_per90": 0.0,
       "average_fixture_difficulty": 2.2,
       "fixtures_evaluated": 5,
-      "score": 11.0,
+      "score": 11.2,
       "already_owned": true,
       "club_full": false
     }
