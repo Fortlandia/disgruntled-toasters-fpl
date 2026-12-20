@@ -49,17 +49,17 @@
         "home": true,
         "difficulty": 2,
         "expected_minutes": 82.1,
-        "xg90": 0.272,
+        "xg90": 0.275,
         "xa90": 0.216,
-        "projected_points": 5.86,
+        "projected_points": 5.88,
         "status": "a",
         "news": "",
-        "strength_adjusted_points": 5.94,
+        "strength_adjusted_points": 5.96,
         "opponent_adjustment": 0.26,
         "opponent_league_position": 18,
         "opponent_attack_index": 0.899,
         "opponent_defensive_vulnerability_index": 1.343,
-        "v3_points": 6.12,
+        "v3_points": 6.14,
         "original_expected_minutes": 82.1,
         "recent_expected_minutes": 79.7,
         "minutes_adjustment_factor": 0.971,
@@ -71,7 +71,7 @@
           67,
           90
         ],
-        "minutes_adjusted_points": 5.94
+        "minutes_adjusted_points": 5.96
       },
       {
         "id": 334,
@@ -152,7 +152,7 @@
         "difficulty": 2,
         "expected_minutes": 88.8,
         "xg90": 0.289,
-        "xa90": 0.271,
+        "xa90": 0.273,
         "projected_points": 5.07,
         "status": "a",
         "news": "",
@@ -380,7 +380,7 @@
         "minutes_adjusted_points": 4.09
       }
     ],
-    "projected_points": 49.35
+    "projected_points": 49.37
   },
   "bench": [
     {
@@ -460,19 +460,19 @@
       "opponent": "Man Utd",
       "home": true,
       "difficulty": 2,
-      "expected_minutes": 87.2,
-      "xg90": 0.056,
+      "expected_minutes": 90,
+      "xg90": 0.054,
       "xa90": 0.006,
-      "projected_points": 3.61,
+      "projected_points": 3.71,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 3.0,
-      "opponent_adjustment": 0.14,
+      "strength_adjusted_points": 3.09,
+      "opponent_adjustment": 0.15,
       "opponent_league_position": 19,
       "opponent_attack_index": 0.934,
       "opponent_defensive_vulnerability_index": 1.377,
-      "v3_points": 3.75,
-      "original_expected_minutes": 87.2,
+      "v3_points": 3.86,
+      "original_expected_minutes": 90,
       "recent_expected_minutes": 42.0,
       "minutes_adjustment_factor": 0.8,
       "rotation_risk": "Medium",
@@ -483,7 +483,7 @@
         90,
         0
       ],
-      "minutes_adjusted_points": 3.0
+      "minutes_adjusted_points": 3.09
     },
     {
       "id": 1,
@@ -494,21 +494,21 @@
       "opponent": "Man Utd",
       "home": true,
       "difficulty": 2,
-      "expected_minutes": 85.9,
+      "expected_minutes": 88.7,
       "xg90": 0.0,
       "xa90": 0.001,
-      "projected_points": 3.26,
+      "projected_points": 3.39,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 3.5,
+      "strength_adjusted_points": 3.52,
       "opponent_adjustment": 0.13,
       "opponent_league_position": 19,
       "opponent_attack_index": 0.934,
       "opponent_defensive_vulnerability_index": 1.377,
-      "v3_points": 3.39,
-      "original_expected_minutes": 85.9,
+      "v3_points": 3.52,
+      "original_expected_minutes": 88.7,
       "recent_expected_minutes": 88.6,
-      "minutes_adjustment_factor": 1.031,
+      "minutes_adjustment_factor": 0.999,
       "rotation_risk": "Low",
       "recent_minutes": [
         69,
@@ -517,7 +517,7 @@
         90,
         90
       ],
-      "minutes_adjusted_points": 3.5
+      "minutes_adjusted_points": 3.52
     }
   ],
   "captain": {
@@ -530,17 +530,17 @@
     "home": true,
     "difficulty": 2,
     "expected_minutes": 82.1,
-    "xg90": 0.272,
+    "xg90": 0.275,
     "xa90": 0.216,
-    "projected_points": 5.86,
+    "projected_points": 5.88,
     "status": "a",
     "news": "",
-    "strength_adjusted_points": 5.94,
+    "strength_adjusted_points": 5.96,
     "opponent_adjustment": 0.26,
     "opponent_league_position": 18,
     "opponent_attack_index": 0.899,
     "opponent_defensive_vulnerability_index": 1.343,
-    "v3_points": 6.12,
+    "v3_points": 6.14,
     "original_expected_minutes": 82.1,
     "recent_expected_minutes": 79.7,
     "minutes_adjustment_factor": 0.971,
@@ -552,7 +552,7 @@
       67,
       90
     ],
-    "minutes_adjusted_points": 5.94
+    "minutes_adjusted_points": 5.96
   },
   "vice_captain": {
     "id": 124,
@@ -565,7 +565,7 @@
     "difficulty": 2,
     "expected_minutes": 88.8,
     "xg90": 0.289,
-    "xa90": 0.271,
+    "xa90": 0.273,
     "projected_points": 5.07,
     "status": "a",
     "news": "",
@@ -588,12 +588,12 @@
     ],
     "minutes_adjusted_points": 5.58
   },
-  "captain_adjusted_total": 55.29,
+  "captain_adjusted_total": 55.33,
   "comparison_to_v3": {
     "previous_formation": "3-4-3",
     "new_formation": "3-5-2",
-    "previous_projected_points": 50.3,
-    "new_projected_points": 49.35,
+    "previous_projected_points": 50.43,
+    "new_projected_points": 49.37,
     "players_added": [
       "Thomas",
       "Szoboszlai"
@@ -608,8 +608,8 @@
   "player_adjustments": [
     {
       "name": "De Cuyper",
-      "v3_points": 6.12,
-      "v4_points": 5.94,
+      "v3_points": 6.14,
+      "v4_points": 5.96,
       "original_expected_minutes": 82.1,
       "recent_expected_minutes": 79.7,
       "adjustment_factor": 0.971,
@@ -679,6 +679,15 @@
       "rotation_risk": "Low"
     },
     {
+      "name": "Konsa",
+      "v3_points": 3.86,
+      "v4_points": 3.09,
+      "original_expected_minutes": 90,
+      "recent_expected_minutes": 42.0,
+      "adjustment_factor": 0.8,
+      "rotation_risk": "Medium"
+    },
+    {
       "name": "N.Jackson",
       "v3_points": 3.85,
       "v4_points": 3.74,
@@ -695,15 +704,6 @@
       "recent_expected_minutes": 90,
       "adjustment_factor": 1.0,
       "rotation_risk": "Low"
-    },
-    {
-      "name": "Konsa",
-      "v3_points": 3.75,
-      "v4_points": 3.0,
-      "original_expected_minutes": 87.2,
-      "recent_expected_minutes": 42.0,
-      "adjustment_factor": 0.8,
-      "rotation_risk": "Medium"
     },
     {
       "name": "Szoboszlai",
@@ -724,21 +724,21 @@
       "rotation_risk": "Low"
     },
     {
+      "name": "Raya",
+      "v3_points": 3.52,
+      "v4_points": 3.52,
+      "original_expected_minutes": 88.7,
+      "recent_expected_minutes": 88.6,
+      "adjustment_factor": 0.999,
+      "rotation_risk": "Low"
+    },
+    {
       "name": "Thomas",
       "v3_points": 3.5,
       "v4_points": 3.62,
       "original_expected_minutes": 86.9,
       "recent_expected_minutes": 90,
       "adjustment_factor": 1.036,
-      "rotation_risk": "Low"
-    },
-    {
-      "name": "Raya",
-      "v3_points": 3.39,
-      "v4_points": 3.5,
-      "original_expected_minutes": 85.9,
-      "recent_expected_minutes": 88.6,
-      "adjustment_factor": 1.031,
       "rotation_risk": "Low"
     }
   ]
