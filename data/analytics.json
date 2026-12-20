@@ -7,15 +7,15 @@
       "name": "Haaland",
       "club": "Man City",
       "position": 4,
-      "price": 15.8,
+      "price": 15.9,
       "form": 7.3,
-      "xgi_per90": 0.86,
+      "xgi_per90": 0.87,
       "fixture": "Hull City",
       "home": true,
       "difficulty": 3,
       "status": "a",
       "news": "",
-      "score": 24.9
+      "score": 24.93
     },
     {
       "id": 366,
@@ -30,7 +30,7 @@
       "difficulty": 3,
       "status": "a",
       "news": "",
-      "score": 22.51
+      "score": 22.52
     },
     {
       "id": 68,
@@ -75,7 +75,7 @@
       "difficulty": 3,
       "status": "a",
       "news": "",
-      "score": 17.65
+      "score": 17.66
     },
     {
       "id": 79,
@@ -234,7 +234,7 @@
       "name": "Silva",
       "club": "Bournemouth",
       "position": 2,
-      "price": 5.2,
+      "price": 5.3,
       "form": 5.7,
       "xgi_per90": 0.22,
       "fixture": "Coventry City",
@@ -279,7 +279,7 @@
       "name": "Lewis-Potter",
       "club": "Brentford",
       "position": 3,
-      "price": 5.6,
+      "price": 5.7,
       "form": 5.7,
       "xgi_per90": 0.36,
       "fixture": "Newcastle",
@@ -332,7 +332,7 @@
       "difficulty": 3,
       "status": "a",
       "news": "",
-      "score": 18.58
+      "score": 18.59
     },
     {
       "id": 480,
@@ -626,15 +626,15 @@
       "name": "Haaland",
       "club": "Man City",
       "position": 4,
-      "price": 15.8,
+      "price": 15.9,
       "form": 7.3,
-      "xgi_per90": 0.86,
+      "xgi_per90": 0.87,
       "fixture": "Hull City",
       "home": true,
       "difficulty": 3,
       "status": "a",
       "news": "",
-      "score": 24.9
+      "score": 24.93
     },
     {
       "id": 453,
@@ -679,7 +679,7 @@
       "difficulty": 3,
       "status": "a",
       "news": "",
-      "score": 22.51
+      "score": 22.52
     },
     {
       "id": 60,
@@ -746,7 +746,7 @@
       "name": "Silva",
       "club": "Bournemouth",
       "position": 2,
-      "price": 5.2,
+      "price": 5.3,
       "form": 5.7,
       "xgi_per90": 0.22,
       "fixture": "Coventry City",
@@ -806,7 +806,7 @@
       "name": "Lewis-Potter",
       "club": "Brentford",
       "position": 3,
-      "price": 5.6,
+      "price": 5.7,
       "form": 5.7,
       "xgi_per90": 0.36,
       "fixture": "Newcastle",
@@ -859,7 +859,7 @@
       "difficulty": 3,
       "status": "a",
       "news": "",
-      "score": 18.58
+      "score": 18.59
     },
     {
       "id": 553,
@@ -1039,7 +1039,7 @@
       "difficulty": 3,
       "status": "a",
       "news": "",
-      "score": 17.65
+      "score": 17.66
     },
     {
       "id": 385,
@@ -1198,13 +1198,13 @@
       "position": 3,
       "price": 6.2,
       "form": 4.8,
-      "xgi_per90": 0.22,
+      "xgi_per90": 0.23,
       "fixture": "Hull City",
       "home": true,
       "difficulty": 3,
       "status": "a",
       "news": "",
-      "score": 16.72
+      "score": 16.73
     },
     {
       "id": 109,
@@ -1361,7 +1361,7 @@
       "name": "De Cuyper",
       "club": "Brighton",
       "position": 2,
-      "price": 5.7,
+      "price": 5.8,
       "form": 2.7,
       "xgi_per90": 0.47,
       "fixture": "Ipswich Town",
@@ -1616,7 +1616,7 @@
       "name": "Jacquet",
       "club": "Liverpool",
       "position": 2,
-      "price": 5.2,
+      "price": 5.3,
       "form": 4.3,
       "xgi_per90": 0.09,
       "fixture": "Spurs",
@@ -1717,6 +1717,21 @@
       "score": 14.74
     },
     {
+      "id": 391,
+      "name": "Gvardiol",
+      "club": "Man City",
+      "position": 2,
+      "price": 5.5,
+      "form": 3.7,
+      "xgi_per90": 0.26,
+      "fixture": "Hull City",
+      "home": true,
+      "difficulty": 3,
+      "status": "a",
+      "news": "",
+      "score": 14.69
+    },
+    {
       "id": 260,
       "name": "Wilson",
       "club": "Leeds",
@@ -1745,21 +1760,6 @@
       "status": "a",
       "news": "",
       "score": 14.67
-    },
-    {
-      "id": 391,
-      "name": "Gvardiol",
-      "club": "Man City",
-      "position": 2,
-      "price": 5.5,
-      "form": 3.7,
-      "xgi_per90": 0.25,
-      "fixture": "Hull City",
-      "home": true,
-      "difficulty": 3,
-      "status": "a",
-      "news": "",
-      "score": 14.66
     },
     {
       "id": 53,
@@ -1792,19 +1792,19 @@
       "score": 14.63
     },
     {
-      "id": 237,
-      "name": "Ndiaye",
-      "club": "Man City",
+      "id": 367,
+      "name": "Gakpo",
+      "club": "Liverpool",
       "position": 3,
-      "price": 5.6,
-      "form": 3.2,
-      "xgi_per90": 0.43,
-      "fixture": "Hull City",
+      "price": 7.0,
+      "form": 3.0,
+      "xgi_per90": 0.52,
+      "fixture": "Spurs",
       "home": true,
       "difficulty": 3,
       "status": "a",
       "news": "",
-      "score": 14.56
+      "score": 14.6
     },
     {
       "id": 536,
@@ -1822,19 +1822,19 @@
       "score": 14.56
     },
     {
-      "id": 367,
-      "name": "Gakpo",
-      "club": "Liverpool",
+      "id": 237,
+      "name": "Ndiaye",
+      "club": "Man City",
       "position": 3,
-      "price": 7.0,
-      "form": 3.0,
-      "xgi_per90": 0.5,
-      "fixture": "Spurs",
+      "price": 5.6,
+      "form": 3.2,
+      "xgi_per90": 0.43,
+      "fixture": "Hull City",
       "home": true,
       "difficulty": 3,
       "status": "a",
       "news": "",
-      "score": 14.51
+      "score": 14.55
     },
     {
       "id": 400,
@@ -1849,7 +1849,7 @@
       "difficulty": 3,
       "status": "a",
       "news": "",
-      "score": 14.48
+      "score": 14.51
     },
     {
       "id": 57,
@@ -1871,7 +1871,7 @@
       "name": "Isak",
       "club": "Liverpool",
       "position": 4,
-      "price": 9.3,
+      "price": 9.2,
       "form": 2.5,
       "xgi_per90": 0.65,
       "fixture": "Spurs",
@@ -1879,7 +1879,7 @@
       "difficulty": 3,
       "status": "a",
       "news": "",
-      "score": 14.23
+      "score": 14.24
     },
     {
       "id": 4,
@@ -2261,7 +2261,7 @@
       "name": "O'Reilly",
       "club": "Man City",
       "position": 2,
-      "price": 6.2,
+      "price": 6.1,
       "form": 2.7,
       "xgi_per90": 0.37,
       "fixture": "Hull City",
@@ -2381,7 +2381,7 @@
       "name": "Kudus",
       "club": "Spurs",
       "position": 3,
-      "price": 6.5,
+      "price": 6.4,
       "form": 3.7,
       "xgi_per90": 0.28,
       "fixture": "Liverpool",
@@ -2396,7 +2396,7 @@
       "name": "Sadiki",
       "club": "Sunderland",
       "position": 3,
-      "price": 4.8,
+      "price": 4.7,
       "form": 2.2,
       "xgi_per90": 0.08,
       "fixture": "Crystal Palace",
@@ -2632,6 +2632,21 @@
       "score": 12.37
     },
     {
+      "id": 586,
+      "name": "Mendy",
+      "club": "Hull City",
+      "position": 2,
+      "price": 4.1,
+      "form": 5.0,
+      "xgi_per90": 0.06,
+      "fixture": "Man City",
+      "home": false,
+      "difficulty": 5,
+      "status": "a",
+      "news": "",
+      "score": 12.31
+    },
+    {
       "id": 595,
       "name": "Gozo",
       "club": "Crystal Palace",
@@ -2782,6 +2797,21 @@
       "score": 12.01
     },
     {
+      "id": 372,
+      "name": "Mac Allister",
+      "club": "Liverpool",
+      "position": 3,
+      "price": 5.4,
+      "form": 2.3,
+      "xgi_per90": 0.28,
+      "fixture": "Spurs",
+      "home": true,
+      "difficulty": 3,
+      "status": "a",
+      "news": "",
+      "score": 11.99
+    },
+    {
       "id": 501,
       "name": "Danso",
       "club": "Sunderland",
@@ -2857,21 +2887,6 @@
       "score": 11.89
     },
     {
-      "id": 372,
-      "name": "Mac Allister",
-      "club": "Liverpool",
-      "position": 3,
-      "price": 5.4,
-      "form": 2.3,
-      "xgi_per90": 0.25,
-      "fixture": "Spurs",
-      "home": true,
-      "difficulty": 3,
-      "status": "a",
-      "news": "",
-      "score": 11.87
-    },
-    {
       "id": 489,
       "name": "Yates",
       "club": "Nott'm Forest",
@@ -2930,21 +2945,6 @@
       "status": "a",
       "news": "",
       "score": 11.72
-    },
-    {
-      "id": 586,
-      "name": "Mendy",
-      "club": "Hull City",
-      "position": 2,
-      "price": 4.1,
-      "form": 4.7,
-      "xgi_per90": 0.06,
-      "fixture": "Man City",
-      "home": false,
-      "difficulty": 5,
-      "status": "a",
-      "news": "",
-      "score": 11.71
     },
     {
       "id": 94,
@@ -3086,15 +3086,15 @@
       "name": "Belloumi",
       "club": "Hull City",
       "position": 3,
-      "price": 5.1,
+      "price": 5.0,
       "form": 3.7,
-      "xgi_per90": 0.4,
+      "xgi_per90": 0.41,
       "fixture": "Man City",
       "home": false,
       "difficulty": 5,
       "status": "a",
       "news": "",
-      "score": 11.42
+      "score": 11.43
     },
     {
       "id": 110,
@@ -3427,21 +3427,6 @@
       "score": 10.81
     },
     {
-      "id": 399,
-      "name": "Cherki",
-      "club": "Man City",
-      "position": 3,
-      "price": 7.5,
-      "form": 1.0,
-      "xgi_per90": 0.56,
-      "fixture": "Hull City",
-      "home": true,
-      "difficulty": 3,
-      "status": "a",
-      "news": "",
-      "score": 10.81
-    },
-    {
       "id": 72,
       "name": "Gannon-Doak",
       "club": "Bournemouth",
@@ -3455,6 +3440,21 @@
       "status": "a",
       "news": "",
       "score": 10.8
+    },
+    {
+      "id": 399,
+      "name": "Cherki",
+      "club": "Man City",
+      "position": 3,
+      "price": 7.5,
+      "form": 1.0,
+      "xgi_per90": 0.56,
+      "fixture": "Hull City",
+      "home": true,
+      "difficulty": 3,
+      "status": "a",
+      "news": "",
+      "score": 10.78
     },
     {
       "id": 456,
@@ -3514,7 +3514,7 @@
       "difficulty": 3,
       "status": "a",
       "news": "",
-      "score": 10.63
+      "score": 10.64
     },
     {
       "id": 41,
@@ -3761,7 +3761,7 @@
       "name": "McGinn",
       "club": "Aston Villa",
       "position": 3,
-      "price": 5.4,
+      "price": 5.3,
       "form": 2.0,
       "xgi_per90": 0.45,
       "fixture": "Chelsea",
@@ -4168,13 +4168,13 @@
       "position": 3,
       "price": 8.1,
       "form": 1.0,
-      "xgi_per90": 0.35,
+      "xgi_per90": 0.34,
       "fixture": "Hull City",
       "home": true,
       "difficulty": 3,
       "status": "a",
       "news": "",
-      "score": 9.73
+      "score": 9.72
     },
     {
       "id": 543,
@@ -4196,7 +4196,7 @@
       "name": "Cunha",
       "club": "Man Utd",
       "position": 3,
-      "price": 7.8,
+      "price": 7.7,
       "form": 2.8,
       "xgi_per90": 0.41,
       "fixture": "Arsenal",
@@ -4717,6 +4717,21 @@
       "score": 8.84
     },
     {
+      "id": 455,
+      "name": "Tonali",
+      "club": "Spurs",
+      "position": 3,
+      "price": 5.2,
+      "form": 1.8,
+      "xgi_per90": 0.25,
+      "fixture": "Liverpool",
+      "home": false,
+      "difficulty": 4,
+      "status": "a",
+      "news": "",
+      "score": 8.84
+    },
+    {
       "id": 244,
       "name": "Armstrong",
       "club": "Everton",
@@ -4835,21 +4850,6 @@
       "status": "a",
       "news": "",
       "score": 8.67
-    },
-    {
-      "id": 455,
-      "name": "Tonali",
-      "club": "Spurs",
-      "position": 3,
-      "price": 5.2,
-      "form": 1.7,
-      "xgi_per90": 0.25,
-      "fixture": "Liverpool",
-      "home": false,
-      "difficulty": 4,
-      "status": "a",
-      "news": "",
-      "score": 8.66
     },
     {
       "id": 620,
@@ -4999,7 +4999,7 @@
       "difficulty": 4,
       "status": "a",
       "news": "",
-      "score": 8.51
+      "score": 8.5
     },
     {
       "id": 668,
@@ -5032,21 +5032,6 @@
       "score": 8.47
     },
     {
-      "id": 357,
-      "name": "Frimpong",
-      "club": "Liverpool",
-      "position": 2,
-      "price": 5.1,
-      "form": 0.5,
-      "xgi_per90": 0.29,
-      "fixture": "Spurs",
-      "home": true,
-      "difficulty": 3,
-      "status": "a",
-      "news": "",
-      "score": 8.45
-    },
-    {
       "id": 465,
       "name": "Osula",
       "club": "Newcastle",
@@ -5075,6 +5060,21 @@
       "status": "a",
       "news": "",
       "score": 8.44
+    },
+    {
+      "id": 357,
+      "name": "Frimpong",
+      "club": "Liverpool",
+      "position": 2,
+      "price": 5.1,
+      "form": 0.5,
+      "xgi_per90": 0.28,
+      "fixture": "Spurs",
+      "home": true,
+      "difficulty": 3,
+      "status": "a",
+      "news": "",
+      "score": 8.42
     },
     {
       "id": 282,
@@ -5156,7 +5156,7 @@
       "name": "Affengruber",
       "club": "Fulham",
       "position": 2,
-      "price": 4.4,
+      "price": 4.3,
       "form": 2.0,
       "xgi_per90": 0.07,
       "fixture": "Leeds",
@@ -5246,7 +5246,7 @@
       "name": "Fernandes",
       "club": "Spurs",
       "position": 3,
-      "price": 5.6,
+      "price": 5.5,
       "form": 1.7,
       "xgi_per90": 0.17,
       "fixture": "Liverpool",
@@ -6236,7 +6236,7 @@
       "name": "Aina",
       "club": "Nott'm Forest",
       "position": 2,
-      "price": 4.1,
+      "price": 4.0,
       "form": 0.2,
       "xgi_per90": 0.12,
       "fixture": "Everton",
@@ -6517,6 +6517,21 @@
       "score": 6.6
     },
     {
+      "id": 632,
+      "name": "Ansah",
+      "club": "Hull City",
+      "position": 4,
+      "price": 4.9,
+      "form": 1.7,
+      "xgi_per90": 0.23,
+      "fixture": "Man City",
+      "home": false,
+      "difficulty": 5,
+      "status": "a",
+      "news": "",
+      "score": 6.53
+    },
+    {
       "id": 32,
       "name": "Cash",
       "club": "Aston Villa",
@@ -6710,21 +6725,6 @@
       "status": "i",
       "news": "Back injury - Unknown return date",
       "score": 6.26
-    },
-    {
-      "id": 632,
-      "name": "Ansah",
-      "club": "Hull City",
-      "position": 4,
-      "price": 4.9,
-      "form": 1.7,
-      "xgi_per90": 0.16,
-      "fixture": "Man City",
-      "home": false,
-      "difficulty": 5,
-      "status": "a",
-      "news": "",
-      "score": 6.22
     },
     {
       "id": 90,
@@ -7061,7 +7061,7 @@
       "name": "Wilson",
       "club": "Coventry City",
       "position": 1,
-      "price": 4.4,
+      "price": 4.3,
       "form": 0.0,
       "xgi_per90": 0,
       "fixture": "Bournemouth",
@@ -8812,6 +8812,21 @@
       "score": 3.93
     },
     {
+      "id": 285,
+      "name": "McNair",
+      "club": "Hull City",
+      "position": 2,
+      "price": 3.9,
+      "form": 0.3,
+      "xgi_per90": 0.16,
+      "fixture": "Man City",
+      "home": false,
+      "difficulty": 5,
+      "status": "a",
+      "news": "",
+      "score": 3.39
+    },
+    {
       "id": 421,
       "name": "Heaven",
       "club": "Man Utd",
@@ -8870,21 +8885,6 @@
       "status": "a",
       "news": "",
       "score": 3.01
-    },
-    {
-      "id": 285,
-      "name": "McNair",
-      "club": "Hull City",
-      "position": 2,
-      "price": 3.9,
-      "form": 0.3,
-      "xgi_per90": 0.03,
-      "fixture": "Man City",
-      "home": false,
-      "difficulty": 5,
-      "status": "a",
-      "news": "",
-      "score": 2.73
     },
     {
       "id": 645,

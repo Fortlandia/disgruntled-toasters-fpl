@@ -43,7 +43,7 @@
         "club": "Brighton",
         "club_id": 5,
         "position": 2,
-        "price": 5.7,
+        "price": 5.8,
         "minutes": 1228,
         "form": 2.7,
         "xgi_per90": 0.47,
@@ -81,7 +81,7 @@
         "xgi_per90": 0.5,
         "average_fixture_difficulty": 2.8,
         "fixtures_evaluated": 5,
-        "score": 22.91,
+        "score": 22.92,
         "already_owned": true,
         "club_full": false
       },
@@ -97,7 +97,7 @@
         "xgi_per90": 0.45,
         "average_fixture_difficulty": 2.8,
         "fixtures_evaluated": 5,
-        "score": 18.05,
+        "score": 18.06,
         "already_owned": true,
         "club_full": false
       },
@@ -155,13 +155,13 @@
         "club": "Man City",
         "club_id": 15,
         "position": 4,
-        "price": 15.8,
+        "price": 15.9,
         "minutes": 1429,
         "form": 7.3,
-        "xgi_per90": 0.86,
+        "xgi_per90": 0.87,
         "average_fixture_difficulty": 3.2,
         "fixtures_evaluated": 5,
-        "score": 24.5,
+        "score": 24.53,
         "already_owned": true,
         "club_full": false
       },
@@ -182,7 +182,7 @@
         "club_full": false
       }
     ],
-    "score": 191.0
+    "score": 191.05
   },
   "bench": [
     {
@@ -256,13 +256,13 @@
     "club": "Man City",
     "club_id": 15,
     "position": 4,
-    "price": 15.8,
+    "price": 15.9,
     "minutes": 1429,
     "form": 7.3,
-    "xgi_per90": 0.86,
+    "xgi_per90": 0.87,
     "average_fixture_difficulty": 3.2,
     "fixtures_evaluated": 5,
-    "score": 24.5,
+    "score": 24.53,
     "already_owned": true,
     "club_full": false
   },
@@ -278,7 +278,7 @@
     "xgi_per90": 0.5,
     "average_fixture_difficulty": 2.8,
     "fixtures_evaluated": 5,
-    "score": 22.91,
+    "score": 22.92,
     "already_owned": true,
     "club_full": false
   }
