@@ -31,9 +31,9 @@
         "home": true,
         "difficulty": 2,
         "expected_minutes": 82.1,
-        "xg90": 0.275,
+        "xg90": 0.277,
         "xa90": 0.216,
-        "projected_points": 5.88,
+        "projected_points": 5.89,
         "status": "a",
         "news": ""
       },
@@ -79,8 +79,8 @@
         "home": true,
         "difficulty": 2,
         "expected_minutes": 88.8,
-        "xg90": 0.289,
-        "xa90": 0.273,
+        "xg90": 0.29,
+        "xa90": 0.272,
         "projected_points": 5.07,
         "status": "a",
         "news": ""
@@ -182,7 +182,7 @@
         "news": ""
       }
     ],
-    "projected_points": 49.35
+    "projected_points": 49.36
   },
   "bench": [
     {
@@ -260,9 +260,9 @@
     "home": true,
     "difficulty": 2,
     "expected_minutes": 82.1,
-    "xg90": 0.275,
+    "xg90": 0.277,
     "xa90": 0.216,
-    "projected_points": 5.88,
+    "projected_points": 5.89,
     "status": "a",
     "news": ""
   },

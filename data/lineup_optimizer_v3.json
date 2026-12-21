@@ -35,12 +35,12 @@
         "home": true,
         "difficulty": 2,
         "expected_minutes": 82.1,
-        "xg90": 0.275,
+        "xg90": 0.277,
         "xa90": 0.216,
-        "projected_points": 5.88,
+        "projected_points": 5.89,
         "status": "a",
         "news": "",
-        "strength_adjusted_points": 6.14,
+        "strength_adjusted_points": 6.15,
         "opponent_adjustment": 0.26,
         "opponent_league_position": 18,
         "opponent_attack_index": 0.899,
@@ -98,8 +98,8 @@
         "home": true,
         "difficulty": 2,
         "expected_minutes": 88.8,
-        "xg90": 0.289,
-        "xa90": 0.273,
+        "xg90": 0.29,
+        "xa90": 0.272,
         "projected_points": 5.07,
         "status": "a",
         "news": "",
@@ -236,7 +236,7 @@
         "opponent_defensive_vulnerability_index": 1.206
       }
     ],
-    "projected_points": 50.43
+    "projected_points": 50.44
   },
   "bench": [
     {
@@ -334,12 +334,12 @@
     "home": true,
     "difficulty": 2,
     "expected_minutes": 82.1,
-    "xg90": 0.275,
+    "xg90": 0.277,
     "xa90": 0.216,
-    "projected_points": 5.88,
+    "projected_points": 5.89,
     "status": "a",
     "news": "",
-    "strength_adjusted_points": 6.14,
+    "strength_adjusted_points": 6.15,
     "opponent_adjustment": 0.26,
     "opponent_league_position": 18,
     "opponent_attack_index": 0.899,
@@ -355,8 +355,8 @@
     "home": true,
     "difficulty": 2,
     "expected_minutes": 88.8,
-    "xg90": 0.289,
-    "xa90": 0.273,
+    "xg90": 0.29,
+    "xa90": 0.272,
     "projected_points": 5.07,
     "status": "a",
     "news": "",
@@ -366,12 +366,12 @@
     "opponent_attack_index": 0.899,
     "opponent_defensive_vulnerability_index": 1.343
   },
-  "captain_adjusted_total": 56.57,
+  "captain_adjusted_total": 56.59,
   "comparison_to_v2": {
     "previous_formation": "3-5-2",
     "new_formation": "3-4-3",
-    "previous_projected_points": 49.35,
-    "new_projected_points": 50.43,
+    "previous_projected_points": 49.36,
+    "new_projected_points": 50.44,
     "players_added": [
       "N.Jackson"
     ],
