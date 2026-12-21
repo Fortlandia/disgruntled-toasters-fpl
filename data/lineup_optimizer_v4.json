@@ -17,15 +17,15 @@
         "expected_minutes": 90,
         "xg90": 0.0,
         "xa90": 0.0,
-        "projected_points": 3.58,
+        "projected_points": 3.51,
         "status": "a",
         "news": "",
-        "strength_adjusted_points": 3.77,
-        "opponent_adjustment": 0.19,
+        "strength_adjusted_points": 3.69,
+        "opponent_adjustment": 0.18,
         "opponent_league_position": 15,
         "opponent_attack_index": 0.831,
         "opponent_defensive_vulnerability_index": 1.411,
-        "v3_points": 3.77,
+        "v3_points": 3.69,
         "original_expected_minutes": 90,
         "recent_expected_minutes": 90,
         "minutes_adjustment_factor": 1.0,
@@ -37,7 +37,7 @@
           90,
           90
         ],
-        "minutes_adjusted_points": 3.77
+        "minutes_adjusted_points": 3.69
       },
       {
         "id": 115,
@@ -85,15 +85,15 @@
         "expected_minutes": 90,
         "xg90": 0.074,
         "xa90": 0.026,
-        "projected_points": 4.37,
+        "projected_points": 4.45,
         "status": "a",
         "news": "",
-        "strength_adjusted_points": 4.46,
-        "opponent_adjustment": 0.09,
+        "strength_adjusted_points": 4.55,
+        "opponent_adjustment": 0.1,
         "opponent_league_position": 16,
         "opponent_attack_index": 0.797,
         "opponent_defensive_vulnerability_index": 0.968,
-        "v3_points": 4.46,
+        "v3_points": 4.55,
         "original_expected_minutes": 90,
         "recent_expected_minutes": 90,
         "minutes_adjustment_factor": 1.0,
@@ -105,7 +105,7 @@
           90,
           90
         ],
-        "minutes_adjusted_points": 4.46
+        "minutes_adjusted_points": 4.55
       },
       {
         "id": 173,
@@ -176,40 +176,6 @@
         "minutes_adjusted_points": 5.58
       },
       {
-        "id": 68,
-        "name": "Tavernier",
-        "club": "Bournemouth",
-        "position": 3,
-        "price": 6.9,
-        "opponent": "Coventry City",
-        "home": true,
-        "difficulty": 2,
-        "expected_minutes": 84.9,
-        "xg90": 0.348,
-        "xa90": 0.211,
-        "projected_points": 4.9,
-        "status": "a",
-        "news": "",
-        "strength_adjusted_points": 4.26,
-        "opponent_adjustment": 0.43,
-        "opponent_league_position": 15,
-        "opponent_attack_index": 0.831,
-        "opponent_defensive_vulnerability_index": 1.411,
-        "v3_points": 5.33,
-        "original_expected_minutes": 84.9,
-        "recent_expected_minutes": 67.3,
-        "minutes_adjustment_factor": 0.8,
-        "rotation_risk": "Low",
-        "recent_minutes": [
-          90,
-          90,
-          28,
-          75,
-          71
-        ],
-        "minutes_adjusted_points": 4.26
-      },
-      {
         "id": 366,
         "name": "Wirtz",
         "club": "Liverpool",
@@ -244,6 +210,40 @@
         "minutes_adjusted_points": 4.22
       },
       {
+        "id": 68,
+        "name": "Tavernier",
+        "club": "Bournemouth",
+        "position": 3,
+        "price": 6.9,
+        "opponent": "Coventry City",
+        "home": true,
+        "difficulty": 2,
+        "expected_minutes": 84.9,
+        "xg90": 0.348,
+        "xa90": 0.211,
+        "projected_points": 4.82,
+        "status": "a",
+        "news": "",
+        "strength_adjusted_points": 4.19,
+        "opponent_adjustment": 0.42,
+        "opponent_league_position": 15,
+        "opponent_attack_index": 0.831,
+        "opponent_defensive_vulnerability_index": 1.411,
+        "v3_points": 5.24,
+        "original_expected_minutes": 84.9,
+        "recent_expected_minutes": 67.3,
+        "minutes_adjustment_factor": 0.8,
+        "rotation_risk": "Low",
+        "recent_minutes": [
+          90,
+          90,
+          28,
+          75,
+          71
+        ],
+        "minutes_adjusted_points": 4.19
+      },
+      {
         "id": 40,
         "name": "Rogers",
         "club": "Chelsea",
@@ -255,15 +255,15 @@
         "expected_minutes": 88.7,
         "xg90": 0.265,
         "xa90": 0.146,
-        "projected_points": 3.99,
+        "projected_points": 3.95,
         "status": "a",
         "news": "",
-        "strength_adjusted_points": 4.15,
+        "strength_adjusted_points": 4.11,
         "opponent_adjustment": 0.1,
         "opponent_league_position": 9,
         "opponent_attack_index": 1.206,
         "opponent_defensive_vulnerability_index": 1.07,
-        "v3_points": 4.09,
+        "v3_points": 4.05,
         "original_expected_minutes": 88.7,
         "recent_expected_minutes": 90,
         "minutes_adjustment_factor": 1.015,
@@ -275,7 +275,7 @@
           90,
           90
         ],
-        "minutes_adjusted_points": 4.15
+        "minutes_adjusted_points": 4.11
       },
       {
         "id": 368,
@@ -323,15 +323,15 @@
         "expected_minutes": 89.3,
         "xg90": 0.799,
         "xa90": 0.068,
-        "projected_points": 5.75,
+        "projected_points": 5.88,
         "status": "a",
         "news": "",
-        "strength_adjusted_points": 5.31,
-        "opponent_adjustment": -0.48,
+        "strength_adjusted_points": 5.43,
+        "opponent_adjustment": -0.49,
         "opponent_league_position": 6,
         "opponent_attack_index": 1.002,
         "opponent_defensive_vulnerability_index": 0.763,
-        "v3_points": 5.27,
+        "v3_points": 5.39,
         "original_expected_minutes": 89.3,
         "recent_expected_minutes": 90,
         "minutes_adjustment_factor": 1.008,
@@ -343,7 +343,7 @@
           90,
           90
         ],
-        "minutes_adjusted_points": 5.31
+        "minutes_adjusted_points": 5.43
       },
       {
         "id": 79,
@@ -357,15 +357,15 @@
         "expected_minutes": 82.1,
         "xg90": 0.418,
         "xa90": 0.097,
-        "projected_points": 3.83,
+        "projected_points": 3.78,
         "status": "a",
         "news": "",
-        "strength_adjusted_points": 4.09,
-        "opponent_adjustment": 0.34,
+        "strength_adjusted_points": 4.03,
+        "opponent_adjustment": 0.33,
         "opponent_league_position": 15,
         "opponent_attack_index": 0.831,
         "opponent_defensive_vulnerability_index": 1.411,
-        "v3_points": 4.17,
+        "v3_points": 4.11,
         "original_expected_minutes": 82.1,
         "recent_expected_minutes": 80.5,
         "minutes_adjustment_factor": 0.981,
@@ -377,10 +377,10 @@
           90,
           71
         ],
-        "minutes_adjusted_points": 4.09
+        "minutes_adjusted_points": 4.03
       }
     ],
-    "projected_points": 49.38
+    "projected_points": 49.34
   },
   "bench": [
     {
@@ -395,15 +395,15 @@
       "expected_minutes": 78.4,
       "xg90": 0.53,
       "xa90": 0.1,
-      "projected_points": 3.59,
+      "projected_points": 3.64,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 3.74,
+      "strength_adjusted_points": 3.79,
       "opponent_adjustment": 0.26,
       "opponent_league_position": 8,
       "opponent_attack_index": 1.309,
       "opponent_defensive_vulnerability_index": 1.206,
-      "v3_points": 3.85,
+      "v3_points": 3.9,
       "original_expected_minutes": 78.4,
       "recent_expected_minutes": 76.1,
       "minutes_adjustment_factor": 0.971,
@@ -415,7 +415,7 @@
         59,
         90
       ],
-      "minutes_adjusted_points": 3.74
+      "minutes_adjusted_points": 3.79
     },
     {
       "id": 469,
@@ -429,15 +429,15 @@
       "expected_minutes": 87.2,
       "xg90": 0.073,
       "xa90": 0.097,
-      "projected_points": 3.65,
+      "projected_points": 3.67,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 3.53,
+      "strength_adjusted_points": 3.55,
       "opponent_adjustment": 0.06,
       "opponent_league_position": 13,
       "opponent_attack_index": 0.865,
       "opponent_defensive_vulnerability_index": 1.002,
-      "v3_points": 3.71,
+      "v3_points": 3.73,
       "original_expected_minutes": 87.2,
       "recent_expected_minutes": 82.9,
       "minutes_adjustment_factor": 0.951,
@@ -449,7 +449,7 @@
         68,
         90
       ],
-      "minutes_adjusted_points": 3.53
+      "minutes_adjusted_points": 3.55
     },
     {
       "id": 31,
@@ -588,12 +588,12 @@
     ],
     "minutes_adjusted_points": 5.58
   },
-  "captain_adjusted_total": 55.35,
+  "captain_adjusted_total": 55.31,
   "comparison_to_v3": {
     "previous_formation": "3-4-3",
     "new_formation": "3-5-2",
-    "previous_projected_points": 50.44,
-    "new_projected_points": 49.38,
+    "previous_projected_points": 50.43,
+    "new_projected_points": 49.34,
     "players_added": [
       "Thomas",
       "Szoboszlai"
@@ -625,27 +625,27 @@
       "rotation_risk": "Low"
     },
     {
-      "name": "Tavernier",
-      "v3_points": 5.33,
-      "v4_points": 4.26,
-      "original_expected_minutes": 84.9,
-      "recent_expected_minutes": 67.3,
-      "adjustment_factor": 0.8,
-      "rotation_risk": "Low"
-    },
-    {
       "name": "Haaland",
-      "v3_points": 5.27,
-      "v4_points": 5.31,
+      "v3_points": 5.39,
+      "v4_points": 5.43,
       "original_expected_minutes": 89.3,
       "recent_expected_minutes": 90,
       "adjustment_factor": 1.008,
       "rotation_risk": "Low"
     },
     {
+      "name": "Tavernier",
+      "v3_points": 5.24,
+      "v4_points": 4.19,
+      "original_expected_minutes": 84.9,
+      "recent_expected_minutes": 67.3,
+      "adjustment_factor": 0.8,
+      "rotation_risk": "Low"
+    },
+    {
       "name": "Muharemović",
-      "v3_points": 4.46,
-      "v4_points": 4.46,
+      "v3_points": 4.55,
+      "v4_points": 4.55,
       "original_expected_minutes": 90,
       "recent_expected_minutes": 90,
       "adjustment_factor": 1.0,
@@ -653,8 +653,8 @@
     },
     {
       "name": "Evanilson",
-      "v3_points": 4.17,
-      "v4_points": 4.09,
+      "v3_points": 4.11,
+      "v4_points": 4.03,
       "original_expected_minutes": 82.1,
       "recent_expected_minutes": 80.5,
       "adjustment_factor": 0.981,
@@ -662,8 +662,8 @@
     },
     {
       "name": "Rogers",
-      "v3_points": 4.09,
-      "v4_points": 4.15,
+      "v3_points": 4.05,
+      "v4_points": 4.11,
       "original_expected_minutes": 88.7,
       "recent_expected_minutes": 90,
       "adjustment_factor": 1.015,
@@ -679,6 +679,15 @@
       "rotation_risk": "Low"
     },
     {
+      "name": "N.Jackson",
+      "v3_points": 3.9,
+      "v4_points": 3.79,
+      "original_expected_minutes": 78.4,
+      "recent_expected_minutes": 76.1,
+      "adjustment_factor": 0.971,
+      "rotation_risk": "Low"
+    },
+    {
       "name": "Konsa",
       "v3_points": 3.86,
       "v4_points": 3.09,
@@ -688,21 +697,12 @@
       "rotation_risk": "Medium"
     },
     {
-      "name": "N.Jackson",
-      "v3_points": 3.85,
-      "v4_points": 3.74,
-      "original_expected_minutes": 78.4,
-      "recent_expected_minutes": 76.1,
-      "adjustment_factor": 0.971,
-      "rotation_risk": "Low"
-    },
-    {
-      "name": "Petrović",
-      "v3_points": 3.77,
-      "v4_points": 3.77,
-      "original_expected_minutes": 90,
-      "recent_expected_minutes": 90,
-      "adjustment_factor": 1.0,
+      "name": "N.Williams",
+      "v3_points": 3.73,
+      "v4_points": 3.55,
+      "original_expected_minutes": 87.2,
+      "recent_expected_minutes": 82.9,
+      "adjustment_factor": 0.951,
       "rotation_risk": "Low"
     },
     {
@@ -715,12 +715,12 @@
       "rotation_risk": "Low"
     },
     {
-      "name": "N.Williams",
-      "v3_points": 3.71,
-      "v4_points": 3.53,
-      "original_expected_minutes": 87.2,
-      "recent_expected_minutes": 82.9,
-      "adjustment_factor": 0.951,
+      "name": "Petrović",
+      "v3_points": 3.69,
+      "v4_points": 3.69,
+      "original_expected_minutes": 90,
+      "recent_expected_minutes": 90,
+      "adjustment_factor": 1.0,
       "rotation_risk": "Low"
     },
     {
