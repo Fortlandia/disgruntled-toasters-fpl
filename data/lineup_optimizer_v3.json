@@ -139,13 +139,13 @@
         "opponent": "Aston Villa",
         "home": true,
         "difficulty": 3,
-        "expected_minutes": 88.7,
-        "xg90": 0.265,
-        "xa90": 0.146,
-        "projected_points": 3.95,
+        "expected_minutes": 88.8,
+        "xg90": 0.255,
+        "xa90": 0.141,
+        "projected_points": 3.94,
         "status": "a",
         "news": "",
-        "strength_adjusted_points": 4.05,
+        "strength_adjusted_points": 4.04,
         "opponent_adjustment": 0.1,
         "opponent_league_position": 9,
         "opponent_attack_index": 1.206,
@@ -223,9 +223,9 @@
         "opponent": "Chelsea",
         "home": false,
         "difficulty": 4,
-        "expected_minutes": 78.4,
-        "xg90": 0.53,
-        "xa90": 0.1,
+        "expected_minutes": 79.0,
+        "xg90": 0.5,
+        "xa90": 0.108,
         "projected_points": 3.64,
         "status": "a",
         "news": "",
@@ -236,7 +236,7 @@
         "opponent_defensive_vulnerability_index": 1.206
       }
     ],
-    "projected_points": 50.43
+    "projected_points": 50.42
   },
   "bench": [
     {
@@ -314,11 +314,11 @@
       "expected_minutes": 88.7,
       "xg90": 0.0,
       "xa90": 0.001,
-      "projected_points": 3.39,
+      "projected_points": 3.42,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 3.52,
-      "opponent_adjustment": 0.13,
+      "strength_adjusted_points": 3.56,
+      "opponent_adjustment": 0.14,
       "opponent_league_position": 19,
       "opponent_attack_index": 0.934,
       "opponent_defensive_vulnerability_index": 1.377
@@ -366,12 +366,12 @@
     "opponent_attack_index": 0.899,
     "opponent_defensive_vulnerability_index": 1.343
   },
-  "captain_adjusted_total": 56.58,
+  "captain_adjusted_total": 56.57,
   "comparison_to_v2": {
     "previous_formation": "3-5-2",
     "new_formation": "3-4-3",
-    "previous_projected_points": 49.33,
-    "new_projected_points": 50.43,
+    "previous_projected_points": 49.32,
+    "new_projected_points": 50.42,
     "players_added": [
       "N.Jackson"
     ],

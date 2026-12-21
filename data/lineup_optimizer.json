@@ -13,11 +13,11 @@
         "position": 1,
         "price": 6.2,
         "minutes": 1419,
-        "form": 2.0,
+        "form": 2.2,
         "xgi_per90": 0.0,
         "average_fixture_difficulty": 2.2,
         "fixtures_evaluated": 5,
-        "score": 11.6,
+        "score": 12.0,
         "already_owned": true,
         "club_full": false
       },
@@ -118,6 +118,22 @@
         "club_full": false
       },
       {
+        "id": 40,
+        "name": "Rogers",
+        "club": "Chelsea",
+        "club_id": 6,
+        "position": 3,
+        "price": 8.0,
+        "minutes": 1420,
+        "form": 3.8,
+        "xgi_per90": 0.4,
+        "average_fixture_difficulty": 2.4,
+        "fixtures_evaluated": 5,
+        "score": 16.78,
+        "already_owned": true,
+        "club_full": false
+      },
+      {
         "id": 68,
         "name": "Tavernier",
         "club": "Bournemouth",
@@ -132,22 +148,6 @@
         "score": 16.4,
         "already_owned": true,
         "club_full": true
-      },
-      {
-        "id": 40,
-        "name": "Rogers",
-        "club": "Chelsea",
-        "club_id": 6,
-        "position": 3,
-        "price": 8.0,
-        "minutes": 1330,
-        "form": 3.4,
-        "xgi_per90": 0.41,
-        "average_fixture_difficulty": 2.4,
-        "fixtures_evaluated": 5,
-        "score": 16.06,
-        "already_owned": true,
-        "club_full": false
       },
       {
         "id": 411,
@@ -172,17 +172,17 @@
         "club_id": 2,
         "position": 4,
         "price": 7.1,
-        "minutes": 1098,
-        "form": 5.0,
-        "xgi_per90": 0.63,
+        "minutes": 1185,
+        "form": 5.4,
+        "xgi_per90": 0.61,
         "average_fixture_difficulty": 3.4,
         "fixtures_evaluated": 5,
-        "score": 18.35,
+        "score": 19.04,
         "already_owned": true,
         "club_full": false
       }
     ],
-    "score": 199.63
+    "score": 201.44
   },
   "bench": [
     {
