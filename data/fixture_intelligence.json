@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-22T16:44:47.653265+00:00",
+  "generated_utc": "2026-12-22T23:05:11.685571+00:00",
   "source": "Official FPL API via fetch_fpl.py; optional manually maintained football_calendar.json",
   "current_gameweek": 17,
   "squad_source_gameweek": 16,
@@ -2131,7 +2131,268 @@
     }
   ],
   "unassigned_fixtures": [],
-  "fixture_changes_since_previous_run": [],
+  "fixture_changes_since_previous_run": [
+    {
+      "fixture_id": 237,
+      "home": "Leeds",
+      "away": "Bournemouth",
+      "previous_gameweek": 24,
+      "new_gameweek": 24,
+      "previous_kickoff": "2027-02-06T15:00:00Z",
+      "new_kickoff": "2027-02-05T20:00:00Z",
+      "note": "FPL fixture record changed; check official confirmation"
+    },
+    {
+      "fixture_id": 236,
+      "home": "Ipswich Town",
+      "away": "Spurs",
+      "previous_gameweek": 24,
+      "new_gameweek": 24,
+      "previous_kickoff": "2027-02-06T15:00:00Z",
+      "new_kickoff": "2027-02-06T12:30:00Z",
+      "note": "FPL fixture record changed; check official confirmation"
+    },
+    {
+      "fixture_id": 238,
+      "home": "Man Utd",
+      "away": "Chelsea",
+      "previous_gameweek": 24,
+      "new_gameweek": 24,
+      "previous_kickoff": "2027-02-06T15:00:00Z",
+      "new_kickoff": "2027-02-06T17:30:00Z",
+      "note": "FPL fixture record changed; check official confirmation"
+    },
+    {
+      "fixture_id": 234,
+      "home": "Everton",
+      "away": "Newcastle",
+      "previous_gameweek": 24,
+      "new_gameweek": 24,
+      "previous_kickoff": "2027-02-06T15:00:00Z",
+      "new_kickoff": "2027-02-07T14:00:00Z",
+      "note": "FPL fixture record changed; check official confirmation"
+    },
+    {
+      "fixture_id": 235,
+      "home": "Fulham",
+      "away": "Man City",
+      "previous_gameweek": 24,
+      "new_gameweek": 24,
+      "previous_kickoff": "2027-02-06T15:00:00Z",
+      "new_kickoff": "2027-02-07T14:00:00Z",
+      "note": "FPL fixture record changed; check official confirmation"
+    },
+    {
+      "fixture_id": 231,
+      "home": "Arsenal",
+      "away": "Liverpool",
+      "previous_gameweek": 24,
+      "new_gameweek": 24,
+      "previous_kickoff": "2027-02-06T15:00:00Z",
+      "new_kickoff": "2027-02-07T16:30:00Z",
+      "note": "FPL fixture record changed; check official confirmation"
+    },
+    {
+      "fixture_id": 241,
+      "home": "Aston Villa",
+      "away": "Bournemouth",
+      "previous_gameweek": 25,
+      "new_gameweek": 25,
+      "previous_kickoff": "2027-02-10T20:00:00Z",
+      "new_kickoff": "2027-02-09T19:30:00Z",
+      "note": "FPL fixture record changed; check official confirmation"
+    },
+    {
+      "fixture_id": 243,
+      "home": "Crystal Palace",
+      "away": "Brentford",
+      "previous_gameweek": 25,
+      "new_gameweek": 25,
+      "previous_kickoff": "2027-02-10T20:00:00Z",
+      "new_kickoff": "2027-02-09T19:30:00Z",
+      "note": "FPL fixture record changed; check official confirmation"
+    },
+    {
+      "fixture_id": 246,
+      "home": "Hull City",
+      "away": "Sunderland",
+      "previous_gameweek": 25,
+      "new_gameweek": 25,
+      "previous_kickoff": "2027-02-10T20:00:00Z",
+      "new_kickoff": "2027-02-09T19:30:00Z",
+      "note": "FPL fixture record changed; check official confirmation"
+    },
+    {
+      "fixture_id": 248,
+      "home": "Man Utd",
+      "away": "Brighton",
+      "previous_gameweek": 25,
+      "new_gameweek": 25,
+      "previous_kickoff": "2027-02-10T20:00:00Z",
+      "new_kickoff": "2027-02-09T20:15:00Z",
+      "note": "FPL fixture record changed; check official confirmation"
+    },
+    {
+      "fixture_id": 242,
+      "home": "Coventry City",
+      "away": "Liverpool",
+      "previous_gameweek": 25,
+      "new_gameweek": 25,
+      "previous_kickoff": "2027-02-10T20:00:00Z",
+      "new_kickoff": "2027-02-10T19:30:00Z",
+      "note": "FPL fixture record changed; check official confirmation"
+    },
+    {
+      "fixture_id": 244,
+      "home": "Everton",
+      "away": "Leeds",
+      "previous_gameweek": 25,
+      "new_gameweek": 25,
+      "previous_kickoff": "2027-02-10T20:00:00Z",
+      "new_kickoff": "2027-02-10T19:30:00Z",
+      "note": "FPL fixture record changed; check official confirmation"
+    },
+    {
+      "fixture_id": 245,
+      "home": "Fulham",
+      "away": "Nott'm Forest",
+      "previous_gameweek": 25,
+      "new_gameweek": 25,
+      "previous_kickoff": "2027-02-10T20:00:00Z",
+      "new_kickoff": "2027-02-10T19:30:00Z",
+      "note": "FPL fixture record changed; check official confirmation"
+    },
+    {
+      "fixture_id": 249,
+      "home": "Newcastle",
+      "away": "Chelsea",
+      "previous_gameweek": 25,
+      "new_gameweek": 25,
+      "previous_kickoff": "2027-02-10T20:00:00Z",
+      "new_kickoff": "2027-02-10T19:30:00Z",
+      "note": "FPL fixture record changed; check official confirmation"
+    },
+    {
+      "fixture_id": 250,
+      "home": "Spurs",
+      "away": "Man City",
+      "previous_gameweek": 25,
+      "new_gameweek": 25,
+      "previous_kickoff": "2027-02-10T20:00:00Z",
+      "new_kickoff": "2027-02-10T20:15:00Z",
+      "note": "FPL fixture record changed; check official confirmation"
+    },
+    {
+      "fixture_id": 247,
+      "home": "Ipswich Town",
+      "away": "Arsenal",
+      "previous_gameweek": 25,
+      "new_gameweek": 25,
+      "previous_kickoff": "2027-02-10T20:00:00Z",
+      "new_kickoff": "2027-02-11T20:00:00Z",
+      "note": "FPL fixture record changed; check official confirmation"
+    },
+    {
+      "fixture_id": 251,
+      "home": "Arsenal",
+      "away": "Fulham",
+      "previous_gameweek": 26,
+      "new_gameweek": 26,
+      "previous_kickoff": "2027-02-20T15:00:00Z",
+      "new_kickoff": "2027-02-20T12:30:00Z",
+      "note": "FPL fixture record changed; check official confirmation"
+    },
+    {
+      "fixture_id": 258,
+      "home": "Man City",
+      "away": "Newcastle",
+      "previous_gameweek": 26,
+      "new_gameweek": 26,
+      "previous_kickoff": "2027-02-20T15:00:00Z",
+      "new_kickoff": "2027-02-20T17:30:00Z",
+      "note": "FPL fixture record changed; check official confirmation"
+    },
+    {
+      "fixture_id": 257,
+      "home": "Liverpool",
+      "away": "Hull City",
+      "previous_gameweek": 26,
+      "new_gameweek": 26,
+      "previous_kickoff": "2027-02-20T15:00:00Z",
+      "new_kickoff": "2027-02-21T14:00:00Z",
+      "note": "FPL fixture record changed; check official confirmation"
+    },
+    {
+      "fixture_id": 259,
+      "home": "Nott'm Forest",
+      "away": "Man Utd",
+      "previous_gameweek": 26,
+      "new_gameweek": 26,
+      "previous_kickoff": "2027-02-20T15:00:00Z",
+      "new_kickoff": "2027-02-21T16:30:00Z",
+      "note": "FPL fixture record changed; check official confirmation"
+    },
+    {
+      "fixture_id": 254,
+      "home": "Brighton",
+      "away": "Spurs",
+      "previous_gameweek": 26,
+      "new_gameweek": 26,
+      "previous_kickoff": "2027-02-20T15:00:00Z",
+      "new_kickoff": "2027-02-22T20:00:00Z",
+      "note": "FPL fixture record changed; check official confirmation"
+    },
+    {
+      "fixture_id": 265,
+      "home": "Fulham",
+      "away": "Leeds",
+      "previous_gameweek": 27,
+      "new_gameweek": 27,
+      "previous_kickoff": "2027-02-27T15:00:00Z",
+      "new_kickoff": "2027-02-26T20:00:00Z",
+      "note": "FPL fixture record changed; check official confirmation"
+    },
+    {
+      "fixture_id": 266,
+      "home": "Hull City",
+      "away": "Man City",
+      "previous_gameweek": 27,
+      "new_gameweek": 27,
+      "previous_kickoff": "2027-02-27T15:00:00Z",
+      "new_kickoff": "2027-02-27T12:30:00Z",
+      "note": "FPL fixture record changed; check official confirmation"
+    },
+    {
+      "fixture_id": 270,
+      "home": "Spurs",
+      "away": "Liverpool",
+      "previous_gameweek": 27,
+      "new_gameweek": 27,
+      "previous_kickoff": "2027-02-27T15:00:00Z",
+      "new_kickoff": "2027-02-27T17:30:00Z",
+      "note": "FPL fixture record changed; check official confirmation"
+    },
+    {
+      "fixture_id": 261,
+      "home": "Aston Villa",
+      "away": "Chelsea",
+      "previous_gameweek": 27,
+      "new_gameweek": 27,
+      "previous_kickoff": "2027-02-27T15:00:00Z",
+      "new_kickoff": "2027-02-28T14:00:00Z",
+      "note": "FPL fixture record changed; check official confirmation"
+    },
+    {
+      "fixture_id": 268,
+      "home": "Man Utd",
+      "away": "Arsenal",
+      "previous_gameweek": 27,
+      "new_gameweek": 27,
+      "previous_kickoff": "2027-02-27T15:00:00Z",
+      "new_kickoff": "2027-02-28T16:30:00Z",
+      "note": "FPL fixture record changed; check official confirmation"
+    }
+  ],
   "calendar_events": [
     {
       "date": "2027-01-19",
