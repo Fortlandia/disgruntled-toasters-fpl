@@ -139,7 +139,7 @@
         "club": "Bournemouth",
         "club_id": 3,
         "position": 3,
-        "price": 6.9,
+        "price": 6.8,
         "minutes": 1274,
         "form": 3.6,
         "xgi_per90": 0.56,
@@ -177,12 +177,12 @@
         "xgi_per90": 0.61,
         "average_fixture_difficulty": 3.4,
         "fixtures_evaluated": 5,
-        "score": 19.04,
+        "score": 19.03,
         "already_owned": true,
         "club_full": false
       }
     ],
-    "score": 201.44
+    "score": 201.43
   },
   "bench": [
     {
