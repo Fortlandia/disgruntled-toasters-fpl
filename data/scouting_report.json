@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-23T13:47:05.196062+00:00",
+  "updated_utc": "2026-12-23T20:41:09.572101+00:00",
   "team": "Disgruntled Toasters",
   "next_gameweek": 17,
   "league_position": 13,
@@ -185,7 +185,7 @@
         "captain": false,
         "vice_captain": false,
         "total_points": 48,
-        "form": "1.5",
+        "form": "1.6",
         "status": "a",
         "news": ""
       },
@@ -218,7 +218,7 @@
         "captain": false,
         "vice_captain": false,
         "total_points": 58,
-        "form": "0.3",
+        "form": "1.2",
         "status": "a",
         "news": ""
       },
@@ -328,7 +328,7 @@
         "captain": false,
         "vice_captain": false,
         "total_points": 57,
-        "form": "1.8",
+        "form": "2.0",
         "status": "a",
         "news": ""
       },

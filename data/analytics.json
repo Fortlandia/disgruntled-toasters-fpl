@@ -130,14 +130,14 @@
       "club": "Brentford",
       "position": 3,
       "price": 5.0,
-      "form": 1.8,
+      "form": 1.0,
       "xgi_per90": 6.41,
       "fixture": "Ipswich Town",
       "home": false,
       "difficulty": 2,
       "status": "a",
       "news": "",
-      "score": 43.64
+      "score": 42.04
     },
     {
       "id": 426,
@@ -153,6 +153,21 @@
       "status": "a",
       "news": "",
       "score": 27.16
+    },
+    {
+      "id": 95,
+      "name": "O.Dango",
+      "club": "Brentford",
+      "position": 3,
+      "price": 6.4,
+      "form": 7.8,
+      "xgi_per90": 0.41,
+      "fixture": "Ipswich Town",
+      "home": false,
+      "difficulty": 2,
+      "status": "a",
+      "news": "",
+      "score": 25.67
     },
     {
       "id": 453,
@@ -183,21 +198,6 @@
       "status": "a",
       "news": "",
       "score": 24.69
-    },
-    {
-      "id": 95,
-      "name": "O.Dango",
-      "club": "Brentford",
-      "position": 3,
-      "price": 6.4,
-      "form": 7.0,
-      "xgi_per90": 0.41,
-      "fixture": "Ipswich Town",
-      "home": false,
-      "difficulty": 2,
-      "status": "a",
-      "news": "",
-      "score": 24.07
     },
     {
       "id": 127,
@@ -258,21 +258,6 @@
       "status": "a",
       "news": "",
       "score": 22.11
-    },
-    {
-      "id": 86,
-      "name": "Lewis-Potter",
-      "club": "Brentford",
-      "position": 3,
-      "price": 5.7,
-      "form": 5.7,
-      "xgi_per90": 0.36,
-      "fixture": "Ipswich Town",
-      "home": false,
-      "difficulty": 2,
-      "status": "a",
-      "news": "",
-      "score": 21.2
     },
     {
       "id": 126,
@@ -380,21 +365,6 @@
       "score": 20.03
     },
     {
-      "id": 105,
-      "name": "Anthony",
-      "club": "Brentford",
-      "position": 3,
-      "price": 5.9,
-      "form": 4.8,
-      "xgi_per90": 0.43,
-      "fixture": "Ipswich Town",
-      "home": false,
-      "difficulty": 2,
-      "status": "a",
-      "news": "",
-      "score": 19.76
-    },
-    {
       "id": 159,
       "name": "Caicedo",
       "club": "Chelsea",
@@ -455,6 +425,21 @@
       "score": 18.95
     },
     {
+      "id": 249,
+      "name": "Barry",
+      "club": "Everton",
+      "position": 4,
+      "price": 5.7,
+      "form": 3.8,
+      "xgi_per90": 0.67,
+      "fixture": "Sunderland",
+      "home": true,
+      "difficulty": 2,
+      "status": "a",
+      "news": "",
+      "score": 18.93
+    },
+    {
       "id": 504,
       "name": "Vuskovic",
       "club": "Brighton",
@@ -468,21 +453,6 @@
       "status": "a",
       "news": "",
       "score": 18.66
-    },
-    {
-      "id": 249,
-      "name": "Barry",
-      "club": "Everton",
-      "position": 4,
-      "price": 5.7,
-      "form": 3.5,
-      "xgi_per90": 0.67,
-      "fixture": "Sunderland",
-      "home": true,
-      "difficulty": 2,
-      "status": "a",
-      "news": "",
-      "score": 18.33
     },
     {
       "id": 339,
@@ -530,19 +500,19 @@
       "score": 18.05
     },
     {
-      "id": 183,
-      "name": "Rudoni",
-      "club": "Coventry City",
+      "id": 236,
+      "name": "Dewsbury-Hall",
+      "club": "Everton",
       "position": 3,
-      "price": 5.1,
-      "form": 4.8,
-      "xgi_per90": 0.47,
-      "fixture": "Chelsea",
+      "price": 6.7,
+      "form": 4.2,
+      "xgi_per90": 0.32,
+      "fixture": "Sunderland",
       "home": true,
-      "difficulty": 3,
+      "difficulty": 2,
       "status": "a",
       "news": "",
-      "score": 17.93
+      "score": 17.99
     },
     {
       "id": 598,
@@ -560,6 +530,21 @@
       "score": 17.84
     },
     {
+      "id": 105,
+      "name": "Anthony",
+      "club": "Brentford",
+      "position": 3,
+      "price": 5.9,
+      "form": 3.8,
+      "xgi_per90": 0.43,
+      "fixture": "Ipswich Town",
+      "home": false,
+      "difficulty": 2,
+      "status": "a",
+      "news": "",
+      "score": 17.76
+    },
+    {
       "id": 483,
       "name": "Ndoye",
       "club": "Nott'm Forest",
@@ -573,6 +558,21 @@
       "status": "a",
       "news": "",
       "score": 17.68
+    },
+    {
+      "id": 106,
+      "name": "Thiago",
+      "club": "Brentford",
+      "position": 4,
+      "price": 7.9,
+      "form": 3.2,
+      "xgi_per90": 0.65,
+      "fixture": "Ipswich Town",
+      "home": false,
+      "difficulty": 2,
+      "status": "a",
+      "news": "",
+      "score": 17.63
     }
   ],
   "all_players": [
@@ -597,14 +597,14 @@
       "club": "Brentford",
       "position": 3,
       "price": 5.0,
-      "form": 1.8,
+      "form": 1.0,
       "xgi_per90": 6.41,
       "fixture": "Ipswich Town",
       "home": false,
       "difficulty": 2,
       "status": "a",
       "news": "",
-      "score": 43.64
+      "score": 42.04
     },
     {
       "id": 426,
@@ -637,6 +637,21 @@
       "score": 27.13
     },
     {
+      "id": 95,
+      "name": "O.Dango",
+      "club": "Brentford",
+      "position": 3,
+      "price": 6.4,
+      "form": 7.8,
+      "xgi_per90": 0.41,
+      "fixture": "Ipswich Town",
+      "home": false,
+      "difficulty": 2,
+      "status": "a",
+      "news": "",
+      "score": 25.67
+    },
+    {
       "id": 453,
       "name": "Barnes",
       "club": "Newcastle",
@@ -665,21 +680,6 @@
       "status": "a",
       "news": "",
       "score": 24.69
-    },
-    {
-      "id": 95,
-      "name": "O.Dango",
-      "club": "Brentford",
-      "position": 3,
-      "price": 6.4,
-      "form": 7.0,
-      "xgi_per90": 0.41,
-      "fixture": "Ipswich Town",
-      "home": false,
-      "difficulty": 2,
-      "status": "a",
-      "news": "",
-      "score": 24.07
     },
     {
       "id": 127,
@@ -722,8 +722,8 @@
       "fixture": "Arsenal",
       "home": true,
       "difficulty": 4,
-      "status": "d",
-      "news": "Thigh injury - 75% chance of playing",
+      "status": "i",
+      "news": "Hamstring injury - Unknown return date",
       "score": 22.58
     },
     {
@@ -785,21 +785,6 @@
       "status": "a",
       "news": "",
       "score": 21.21
-    },
-    {
-      "id": 86,
-      "name": "Lewis-Potter",
-      "club": "Brentford",
-      "position": 3,
-      "price": 5.7,
-      "form": 5.7,
-      "xgi_per90": 0.36,
-      "fixture": "Ipswich Town",
-      "home": false,
-      "difficulty": 2,
-      "status": "a",
-      "news": "",
-      "score": 21.2
     },
     {
       "id": 170,
@@ -937,21 +922,6 @@
       "score": 19.83
     },
     {
-      "id": 105,
-      "name": "Anthony",
-      "club": "Brentford",
-      "position": 3,
-      "price": 5.9,
-      "form": 4.8,
-      "xgi_per90": 0.43,
-      "fixture": "Ipswich Town",
-      "home": false,
-      "difficulty": 2,
-      "status": "a",
-      "news": "",
-      "score": 19.76
-    },
-    {
       "id": 366,
       "name": "Wirtz",
       "club": "Liverpool",
@@ -1027,6 +997,21 @@
       "score": 18.95
     },
     {
+      "id": 249,
+      "name": "Barry",
+      "club": "Everton",
+      "position": 4,
+      "price": 5.7,
+      "form": 3.8,
+      "xgi_per90": 0.67,
+      "fixture": "Sunderland",
+      "home": true,
+      "difficulty": 2,
+      "status": "a",
+      "news": "",
+      "score": 18.93
+    },
+    {
       "id": 504,
       "name": "Vuskovic",
       "club": "Brighton",
@@ -1040,21 +1025,6 @@
       "status": "a",
       "news": "",
       "score": 18.66
-    },
-    {
-      "id": 249,
-      "name": "Barry",
-      "club": "Everton",
-      "position": 4,
-      "price": 5.7,
-      "form": 3.5,
-      "xgi_per90": 0.67,
-      "fixture": "Sunderland",
-      "home": true,
-      "difficulty": 2,
-      "status": "a",
-      "news": "",
-      "score": 18.33
     },
     {
       "id": 339,
@@ -1102,6 +1072,21 @@
       "score": 18.05
     },
     {
+      "id": 236,
+      "name": "Dewsbury-Hall",
+      "club": "Everton",
+      "position": 3,
+      "price": 6.7,
+      "form": 4.2,
+      "xgi_per90": 0.32,
+      "fixture": "Sunderland",
+      "home": true,
+      "difficulty": 2,
+      "status": "a",
+      "news": "",
+      "score": 17.99
+    },
+    {
       "id": 183,
       "name": "Rudoni",
       "club": "Coventry City",
@@ -1112,8 +1097,8 @@
       "fixture": "Chelsea",
       "home": true,
       "difficulty": 3,
-      "status": "a",
-      "news": "",
+      "status": "d",
+      "news": "Shoulder injury - 75% chance of playing",
       "score": 17.93
     },
     {
@@ -1132,6 +1117,21 @@
       "score": 17.84
     },
     {
+      "id": 105,
+      "name": "Anthony",
+      "club": "Brentford",
+      "position": 3,
+      "price": 5.9,
+      "form": 3.8,
+      "xgi_per90": 0.43,
+      "fixture": "Ipswich Town",
+      "home": false,
+      "difficulty": 2,
+      "status": "a",
+      "news": "",
+      "score": 17.76
+    },
+    {
       "id": 483,
       "name": "Ndoye",
       "club": "Nott'm Forest",
@@ -1145,6 +1145,21 @@
       "status": "a",
       "news": "",
       "score": 17.68
+    },
+    {
+      "id": 106,
+      "name": "Thiago",
+      "club": "Brentford",
+      "position": 4,
+      "price": 7.9,
+      "form": 3.2,
+      "xgi_per90": 0.65,
+      "fixture": "Ipswich Town",
+      "home": false,
+      "difficulty": 2,
+      "status": "a",
+      "news": "",
+      "score": 17.63
     },
     {
       "id": 40,
@@ -1192,21 +1207,6 @@
       "score": 17.52
     },
     {
-      "id": 82,
-      "name": "Kelleher",
-      "club": "Brentford",
-      "position": 1,
-      "price": 5.0,
-      "form": 4.7,
-      "xgi_per90": 0.0,
-      "fixture": "Ipswich Town",
-      "home": false,
-      "difficulty": 2,
-      "status": "s",
-      "news": "Suspended until 30 Dec",
-      "score": 17.42
-    },
-    {
       "id": 427,
       "name": "Mbeumo",
       "club": "Man Utd",
@@ -1252,36 +1252,6 @@
       "score": 17.3
     },
     {
-      "id": 88,
-      "name": "Kayode",
-      "club": "Brentford",
-      "position": 2,
-      "price": 4.5,
-      "form": 4.2,
-      "xgi_per90": 0.18,
-      "fixture": "Ipswich Town",
-      "home": false,
-      "difficulty": 2,
-      "status": "a",
-      "news": "",
-      "score": 17.28
-    },
-    {
-      "id": 87,
-      "name": "Ajer",
-      "club": "Brentford",
-      "position": 2,
-      "price": 4.7,
-      "form": 4.3,
-      "xgi_per90": 0.13,
-      "fixture": "Ipswich Town",
-      "home": false,
-      "difficulty": 2,
-      "status": "a",
-      "news": "",
-      "score": 17.25
-    },
-    {
       "id": 553,
       "name": "Isidor",
       "club": "Sunderland",
@@ -1307,24 +1277,9 @@
       "fixture": "Aston Villa",
       "home": false,
       "difficulty": 3,
-      "status": "a",
-      "news": "",
+      "status": "d",
+      "news": "Groin injury - 50% chance of playing",
       "score": 17.22
-    },
-    {
-      "id": 236,
-      "name": "Dewsbury-Hall",
-      "club": "Everton",
-      "position": 3,
-      "price": 6.7,
-      "form": 3.8,
-      "xgi_per90": 0.32,
-      "fixture": "Sunderland",
-      "home": true,
-      "difficulty": 2,
-      "status": "a",
-      "news": "",
-      "score": 17.19
     },
     {
       "id": 60,
@@ -1357,6 +1312,21 @@
       "score": 17.11
     },
     {
+      "id": 86,
+      "name": "Lewis-Potter",
+      "club": "Brentford",
+      "position": 3,
+      "price": 5.7,
+      "form": 3.6,
+      "xgi_per90": 0.36,
+      "fixture": "Ipswich Town",
+      "home": false,
+      "difficulty": 2,
+      "status": "a",
+      "news": "",
+      "score": 17.0
+    },
+    {
       "id": 239,
       "name": "Garner",
       "club": "Everton",
@@ -1387,6 +1357,21 @@
       "score": 16.84
     },
     {
+      "id": 82,
+      "name": "Kelleher",
+      "club": "Brentford",
+      "position": 1,
+      "price": 5.0,
+      "form": 4.4,
+      "xgi_per90": 0.0,
+      "fixture": "Ipswich Town",
+      "home": false,
+      "difficulty": 2,
+      "status": "s",
+      "news": "Suspended until 30 Dec",
+      "score": 16.82
+    },
+    {
       "id": 385,
       "name": "Trafford",
       "club": "Leeds",
@@ -1400,21 +1385,6 @@
       "status": "a",
       "news": "",
       "score": 16.81
-    },
-    {
-      "id": 85,
-      "name": "Van den Berg",
-      "club": "Brentford",
-      "position": 2,
-      "price": 4.9,
-      "form": 4.2,
-      "xgi_per90": 0.07,
-      "fixture": "Ipswich Town",
-      "home": false,
-      "difficulty": 2,
-      "status": "a",
-      "news": "",
-      "score": 16.74
     },
     {
       "id": 54,
@@ -1432,6 +1402,21 @@
       "score": 16.69
     },
     {
+      "id": 87,
+      "name": "Ajer",
+      "club": "Brentford",
+      "position": 2,
+      "price": 4.7,
+      "form": 4.0,
+      "xgi_per90": 0.13,
+      "fixture": "Ipswich Town",
+      "home": false,
+      "difficulty": 2,
+      "status": "a",
+      "news": "",
+      "score": 16.65
+    },
+    {
       "id": 154,
       "name": "Palmer",
       "club": "Chelsea",
@@ -1447,21 +1432,6 @@
       "score": 16.65
     },
     {
-      "id": 106,
-      "name": "Thiago",
-      "club": "Brentford",
-      "position": 4,
-      "price": 7.9,
-      "form": 2.7,
-      "xgi_per90": 0.65,
-      "fixture": "Ipswich Town",
-      "home": false,
-      "difficulty": 2,
-      "status": "a",
-      "news": "",
-      "score": 16.63
-    },
-    {
       "id": 452,
       "name": "Bruno G.",
       "club": "Arsenal",
@@ -1475,6 +1445,21 @@
       "status": "a",
       "news": "",
       "score": 16.54
+    },
+    {
+      "id": 88,
+      "name": "Kayode",
+      "club": "Brentford",
+      "position": 2,
+      "price": 4.5,
+      "form": 3.8,
+      "xgi_per90": 0.18,
+      "fixture": "Ipswich Town",
+      "home": false,
+      "difficulty": 2,
+      "status": "a",
+      "news": "",
+      "score": 16.48
     },
     {
       "id": 557,
@@ -1567,6 +1552,21 @@
       "score": 16.12
     },
     {
+      "id": 230,
+      "name": "Branthwaite",
+      "club": "Everton",
+      "position": 2,
+      "price": 5.5,
+      "form": 3.8,
+      "xgi_per90": 0.1,
+      "fixture": "Sunderland",
+      "home": true,
+      "difficulty": 2,
+      "status": "a",
+      "news": "",
+      "score": 16.09
+    },
+    {
       "id": 533,
       "name": "Mukiele",
       "club": "Sunderland",
@@ -1642,13 +1642,13 @@
       "score": 15.95
     },
     {
-      "id": 98,
-      "name": "Janelt",
+      "id": 85,
+      "name": "Van den Berg",
       "club": "Brentford",
-      "position": 3,
-      "price": 5.0,
-      "form": 3.7,
-      "xgi_per90": 0.11,
+      "position": 2,
+      "price": 4.9,
+      "form": 3.8,
+      "xgi_per90": 0.07,
       "fixture": "Ipswich Town",
       "home": false,
       "difficulty": 2,
@@ -1732,21 +1732,6 @@
       "score": 15.67
     },
     {
-      "id": 230,
-      "name": "Branthwaite",
-      "club": "Everton",
-      "position": 2,
-      "price": 5.5,
-      "form": 3.5,
-      "xgi_per90": 0.1,
-      "fixture": "Sunderland",
-      "home": true,
-      "difficulty": 2,
-      "status": "a",
-      "news": "",
-      "score": 15.49
-    },
-    {
       "id": 330,
       "name": "Bogle",
       "club": "Leeds",
@@ -1775,6 +1760,21 @@
       "status": "a",
       "news": "",
       "score": 15.42
+    },
+    {
+      "id": 108,
+      "name": "Wilson",
+      "club": "Brentford",
+      "position": 4,
+      "price": 5.3,
+      "form": 2.4,
+      "xgi_per90": 0.5,
+      "fixture": "Ipswich Town",
+      "home": false,
+      "difficulty": 2,
+      "status": "i",
+      "news": "Hamstring injury - Unknown return date",
+      "score": 15.29
     },
     {
       "id": 211,
@@ -1807,6 +1807,21 @@
       "score": 15.21
     },
     {
+      "id": 245,
+      "name": "Dibling",
+      "club": "Everton",
+      "position": 3,
+      "price": 5.3,
+      "form": 2.8,
+      "xgi_per90": 0.31,
+      "fixture": "Sunderland",
+      "home": true,
+      "difficulty": 2,
+      "status": "a",
+      "news": "",
+      "score": 15.13
+    },
+    {
       "id": 138,
       "name": "Kostoulas",
       "club": "Brighton",
@@ -1820,21 +1835,6 @@
       "status": "a",
       "news": "",
       "score": 15.11
-    },
-    {
-      "id": 108,
-      "name": "Wilson",
-      "club": "Brentford",
-      "position": 4,
-      "price": 5.3,
-      "form": 2.3,
-      "xgi_per90": 0.5,
-      "fixture": "Ipswich Town",
-      "home": false,
-      "difficulty": 2,
-      "status": "i",
-      "news": "Hamstring injury - Unknown return date",
-      "score": 15.09
     },
     {
       "id": 13,
@@ -2047,6 +2047,21 @@
       "score": 14.54
     },
     {
+      "id": 232,
+      "name": "O'Brien",
+      "club": "Everton",
+      "position": 2,
+      "price": 4.8,
+      "form": 3.0,
+      "xgi_per90": 0.1,
+      "fixture": "Sunderland",
+      "home": true,
+      "difficulty": 2,
+      "status": "a",
+      "news": "",
+      "score": 14.51
+    },
+    {
       "id": 501,
       "name": "Danso",
       "club": "Sunderland",
@@ -2107,21 +2122,6 @@
       "score": 14.4
     },
     {
-      "id": 96,
-      "name": "Damsgaard",
-      "club": "Brentford",
-      "position": 3,
-      "price": 5.2,
-      "form": 2.3,
-      "xgi_per90": 0.35,
-      "fixture": "Ipswich Town",
-      "home": false,
-      "difficulty": 2,
-      "status": "a",
-      "news": "",
-      "score": 14.37
-    },
-    {
       "id": 332,
       "name": "Justin",
       "club": "Leeds",
@@ -2135,6 +2135,21 @@
       "status": "a",
       "news": "",
       "score": 14.36
+    },
+    {
+      "id": 565,
+      "name": "M.Sangaré",
+      "club": "Brentford",
+      "position": 3,
+      "price": 5.2,
+      "form": 2.8,
+      "xgi_per90": 0.14,
+      "fixture": "Ipswich Town",
+      "home": false,
+      "difficulty": 2,
+      "status": "a",
+      "news": "",
+      "score": 14.32
     },
     {
       "id": 586,
@@ -2197,6 +2212,21 @@
       "score": 14.26
     },
     {
+      "id": 96,
+      "name": "Damsgaard",
+      "club": "Brentford",
+      "position": 3,
+      "price": 5.2,
+      "form": 2.2,
+      "xgi_per90": 0.35,
+      "fixture": "Ipswich Town",
+      "home": false,
+      "difficulty": 2,
+      "status": "a",
+      "news": "",
+      "score": 14.17
+    },
+    {
       "id": 338,
       "name": "Ampadu",
       "club": "Leeds",
@@ -2227,21 +2257,6 @@
       "score": 14.15
     },
     {
-      "id": 245,
-      "name": "Dibling",
-      "club": "Everton",
-      "position": 3,
-      "price": 5.3,
-      "form": 2.3,
-      "xgi_per90": 0.31,
-      "fixture": "Sunderland",
-      "home": true,
-      "difficulty": 2,
-      "status": "a",
-      "news": "",
-      "score": 14.13
-    },
-    {
       "id": 631,
       "name": "Mbaye",
       "club": "Aston Villa",
@@ -2257,19 +2272,19 @@
       "score": 14.12
     },
     {
-      "id": 232,
-      "name": "O'Brien",
-      "club": "Everton",
-      "position": 2,
-      "price": 4.8,
-      "form": 2.8,
-      "xgi_per90": 0.1,
-      "fixture": "Sunderland",
-      "home": true,
+      "id": 94,
+      "name": "Schade",
+      "club": "Brentford",
+      "position": 3,
+      "price": 5.8,
+      "form": 2.0,
+      "xgi_per90": 0.41,
+      "fixture": "Ipswich Town",
+      "home": false,
       "difficulty": 2,
       "status": "a",
       "news": "",
-      "score": 14.11
+      "score": 14.06
     },
     {
       "id": 572,
@@ -2422,36 +2437,6 @@
       "score": 13.73
     },
     {
-      "id": 565,
-      "name": "M.Sangaré",
-      "club": "Brentford",
-      "position": 3,
-      "price": 5.2,
-      "form": 2.5,
-      "xgi_per90": 0.14,
-      "fixture": "Ipswich Town",
-      "home": false,
-      "difficulty": 2,
-      "status": "a",
-      "news": "",
-      "score": 13.72
-    },
-    {
-      "id": 94,
-      "name": "Schade",
-      "club": "Brentford",
-      "position": 3,
-      "price": 5.8,
-      "form": 1.8,
-      "xgi_per90": 0.41,
-      "fixture": "Ipswich Town",
-      "home": false,
-      "difficulty": 2,
-      "status": "a",
-      "news": "",
-      "score": 13.66
-    },
-    {
       "id": 73,
       "name": "Adams",
       "club": "Bournemouth",
@@ -2540,6 +2525,21 @@
       "status": "a",
       "news": "",
       "score": 13.35
+    },
+    {
+      "id": 98,
+      "name": "Janelt",
+      "club": "Brentford",
+      "position": 3,
+      "price": 5.0,
+      "form": 2.4,
+      "xgi_per90": 0.11,
+      "fixture": "Ipswich Town",
+      "home": false,
+      "difficulty": 2,
+      "status": "a",
+      "news": "",
+      "score": 13.34
     },
     {
       "id": 571,
@@ -2722,6 +2722,21 @@
       "score": 13.02
     },
     {
+      "id": 247,
+      "name": "Hackney",
+      "club": "Everton",
+      "position": 3,
+      "price": 5.2,
+      "form": 2.2,
+      "xgi_per90": 0.12,
+      "fixture": "Sunderland",
+      "home": true,
+      "difficulty": 2,
+      "status": "a",
+      "news": "",
+      "score": 13.02
+    },
+    {
       "id": 5,
       "name": "J.Timber",
       "club": "Arsenal",
@@ -2735,6 +2750,21 @@
       "status": "a",
       "news": "",
       "score": 12.97
+    },
+    {
+      "id": 238,
+      "name": "Grealish",
+      "club": "Everton",
+      "position": 3,
+      "price": 6.5,
+      "form": 1.8,
+      "xgi_per90": 0.27,
+      "fixture": "Sunderland",
+      "home": true,
+      "difficulty": 2,
+      "status": "a",
+      "news": "",
+      "score": 12.95
     },
     {
       "id": 244,
@@ -2767,6 +2797,21 @@
       "score": 12.86
     },
     {
+      "id": 243,
+      "name": "Alcaraz",
+      "club": "Everton",
+      "position": 3,
+      "price": 4.7,
+      "form": 0.4,
+      "xgi_per90": 0.81,
+      "fixture": "Sunderland",
+      "home": true,
+      "difficulty": 2,
+      "status": "a",
+      "news": "",
+      "score": 12.85
+    },
+    {
       "id": 64,
       "name": "Smith",
       "club": "Bournemouth",
@@ -2793,7 +2838,7 @@
       "home": true,
       "difficulty": 4,
       "status": "d",
-      "news": "Ankle injury - 75% chance of playing",
+      "news": "Ankle injury - 50% chance of playing",
       "score": 12.83
     },
     {
@@ -2902,21 +2947,6 @@
       "score": 12.75
     },
     {
-      "id": 238,
-      "name": "Grealish",
-      "club": "Everton",
-      "position": 3,
-      "price": 6.5,
-      "form": 1.7,
-      "xgi_per90": 0.27,
-      "fixture": "Sunderland",
-      "home": true,
-      "difficulty": 2,
-      "status": "a",
-      "news": "",
-      "score": 12.75
-    },
-    {
       "id": 417,
       "name": "Dalot",
       "club": "Man Utd",
@@ -2945,36 +2975,6 @@
       "status": "a",
       "news": "",
       "score": 12.66
-    },
-    {
-      "id": 243,
-      "name": "Alcaraz",
-      "club": "Everton",
-      "position": 3,
-      "price": 4.7,
-      "form": 0.3,
-      "xgi_per90": 0.81,
-      "fixture": "Sunderland",
-      "home": true,
-      "difficulty": 2,
-      "status": "a",
-      "news": "",
-      "score": 12.65
-    },
-    {
-      "id": 247,
-      "name": "Hackney",
-      "club": "Everton",
-      "position": 3,
-      "price": 5.2,
-      "form": 2.0,
-      "xgi_per90": 0.12,
-      "fixture": "Sunderland",
-      "home": true,
-      "difficulty": 2,
-      "status": "a",
-      "news": "",
-      "score": 12.62
     },
     {
       "id": 173,
@@ -3097,21 +3097,6 @@
       "score": 12.27
     },
     {
-      "id": 97,
-      "name": "Jensen",
-      "club": "Brentford",
-      "position": 3,
-      "price": 5.4,
-      "form": 1.5,
-      "xgi_per90": 0.24,
-      "fixture": "Ipswich Town",
-      "home": false,
-      "difficulty": 2,
-      "status": "a",
-      "news": "",
-      "score": 12.18
-    },
-    {
       "id": 581,
       "name": "Diomande",
       "club": "Nott'm Forest",
@@ -3212,8 +3197,8 @@
       "fixture": "Spurs",
       "home": false,
       "difficulty": 3,
-      "status": "d",
-      "news": "Head injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "score": 12.0
     },
     {
@@ -3245,21 +3230,6 @@
       "status": "a",
       "news": "",
       "score": 11.95
-    },
-    {
-      "id": 102,
-      "name": "Yarmoliuk",
-      "club": "Brentford",
-      "position": 3,
-      "price": 4.6,
-      "form": 1.5,
-      "xgi_per90": 0.19,
-      "fixture": "Ipswich Town",
-      "home": false,
-      "difficulty": 2,
-      "status": "a",
-      "news": "",
-      "score": 11.94
     },
     {
       "id": 393,
@@ -3438,7 +3408,7 @@
       "home": false,
       "difficulty": 2,
       "status": "i",
-      "news": "Thigh injury - Expected back 27 Dec",
+      "news": "Thigh injury - Expected back 30 Dec",
       "score": 11.65
     },
     {
@@ -3697,6 +3667,21 @@
       "score": 11.35
     },
     {
+      "id": 102,
+      "name": "Yarmoliuk",
+      "club": "Brentford",
+      "position": 3,
+      "price": 4.6,
+      "form": 1.2,
+      "xgi_per90": 0.19,
+      "fixture": "Ipswich Town",
+      "home": false,
+      "difficulty": 2,
+      "status": "a",
+      "news": "",
+      "score": 11.34
+    },
+    {
       "id": 162,
       "name": "Andrey Santos",
       "club": "Man Utd",
@@ -3770,6 +3755,21 @@
       "status": "a",
       "news": "",
       "score": 11.25
+    },
+    {
+      "id": 226,
+      "name": "Pickford",
+      "club": "Everton",
+      "position": 1,
+      "price": 5.5,
+      "form": 1.6,
+      "xgi_per90": 0.01,
+      "fixture": "Sunderland",
+      "home": true,
+      "difficulty": 2,
+      "status": "a",
+      "news": "",
+      "score": 11.24
     },
     {
       "id": 455,
@@ -3862,6 +3862,21 @@
       "score": 11.19
     },
     {
+      "id": 97,
+      "name": "Jensen",
+      "club": "Brentford",
+      "position": 3,
+      "price": 5.4,
+      "form": 1.0,
+      "xgi_per90": 0.24,
+      "fixture": "Ipswich Town",
+      "home": false,
+      "difficulty": 2,
+      "status": "a",
+      "news": "",
+      "score": 11.18
+    },
+    {
       "id": 165,
       "name": "João Pedro",
       "club": "Chelsea",
@@ -3871,6 +3886,21 @@
       "xgi_per90": 0.56,
       "fixture": "Coventry City",
       "home": false,
+      "difficulty": 2,
+      "status": "a",
+      "news": "",
+      "score": 11.18
+    },
+    {
+      "id": 233,
+      "name": "Mykolenko",
+      "club": "Everton",
+      "position": 2,
+      "price": 4.5,
+      "form": 1.4,
+      "xgi_per90": 0.08,
+      "fixture": "Sunderland",
+      "home": true,
       "difficulty": 2,
       "status": "a",
       "news": "",
@@ -3967,36 +3997,6 @@
       "score": 11.09
     },
     {
-      "id": 209,
-      "name": "Johnson",
-      "club": "Everton",
-      "position": 3,
-      "price": 5.7,
-      "form": 0.7,
-      "xgi_per90": 0.34,
-      "fixture": "Sunderland",
-      "home": true,
-      "difficulty": 2,
-      "status": "a",
-      "news": "",
-      "score": 11.08
-    },
-    {
-      "id": 226,
-      "name": "Pickford",
-      "club": "Everton",
-      "position": 1,
-      "price": 5.5,
-      "form": 1.5,
-      "xgi_per90": 0.01,
-      "fixture": "Sunderland",
-      "home": true,
-      "difficulty": 2,
-      "status": "a",
-      "news": "",
-      "score": 11.04
-    },
-    {
       "id": 315,
       "name": "Fatawu",
       "club": "Ipswich Town",
@@ -4040,21 +4040,6 @@
       "status": "a",
       "news": "",
       "score": 11.0
-    },
-    {
-      "id": 233,
-      "name": "Mykolenko",
-      "club": "Everton",
-      "position": 2,
-      "price": 4.5,
-      "form": 1.3,
-      "xgi_per90": 0.08,
-      "fixture": "Sunderland",
-      "home": true,
-      "difficulty": 2,
-      "status": "a",
-      "news": "",
-      "score": 10.98
     },
     {
       "id": 320,
@@ -4130,6 +4115,21 @@
       "status": "s",
       "news": "Suspended until 30 Dec",
       "score": 10.89
+    },
+    {
+      "id": 209,
+      "name": "Johnson",
+      "club": "Everton",
+      "position": 3,
+      "price": 5.7,
+      "form": 0.6,
+      "xgi_per90": 0.34,
+      "fixture": "Sunderland",
+      "home": true,
+      "difficulty": 2,
+      "status": "a",
+      "news": "",
+      "score": 10.88
     },
     {
       "id": 488,
@@ -4265,6 +4265,21 @@
       "status": "d",
       "news": "Unspecified injury - 75% chance of playing",
       "score": 10.58
+    },
+    {
+      "id": 229,
+      "name": "Tarkowski",
+      "club": "Everton",
+      "position": 2,
+      "price": 6.1,
+      "form": 1.2,
+      "xgi_per90": 0.03,
+      "fixture": "Sunderland",
+      "home": true,
+      "difficulty": 2,
+      "status": "a",
+      "news": "",
+      "score": 10.56
     },
     {
       "id": 520,
@@ -4687,6 +4702,21 @@
       "score": 9.8
     },
     {
+      "id": 649,
+      "name": "Maitland-Niles",
+      "club": "Everton",
+      "position": 2,
+      "price": 4.3,
+      "form": 0.4,
+      "xgi_per90": 0.19,
+      "fixture": "Sunderland",
+      "home": true,
+      "difficulty": 2,
+      "status": "a",
+      "news": "",
+      "score": 9.77
+    },
+    {
       "id": 336,
       "name": "Okafor",
       "club": "Leeds",
@@ -4697,8 +4727,8 @@
       "fixture": "Aston Villa",
       "home": false,
       "difficulty": 3,
-      "status": "i",
-      "news": "Thigh injury - Expected back 1 Jan",
+      "status": "d",
+      "news": "Thigh injury - 50% chance of playing",
       "score": 9.69
     },
     {
@@ -4730,21 +4760,6 @@
       "status": "i",
       "news": "Hamstring injury - Unknown return date",
       "score": 9.61
-    },
-    {
-      "id": 649,
-      "name": "Maitland-Niles",
-      "club": "Everton",
-      "position": 2,
-      "price": 4.3,
-      "form": 0.3,
-      "xgi_per90": 0.19,
-      "fixture": "Sunderland",
-      "home": true,
-      "difficulty": 2,
-      "status": "a",
-      "news": "",
-      "score": 9.57
     },
     {
       "id": 19,
@@ -4862,8 +4877,8 @@
       "fixture": "Everton",
       "home": false,
       "difficulty": 3,
-      "status": "d",
-      "news": "Hamstring injury - 75% chance of playing",
+      "status": "i",
+      "news": "Unspecified injury - Unknown return date",
       "score": 9.35
     },
     {
@@ -5087,8 +5102,8 @@
       "fixture": "Man Utd",
       "home": false,
       "difficulty": 3,
-      "status": "i",
-      "news": "Hamstring injury - Expected back 2 Jan",
+      "status": "d",
+      "news": "Hamstring injury - 75% chance of playing",
       "score": 9.06
     },
     {
@@ -5103,7 +5118,7 @@
       "home": false,
       "difficulty": 2,
       "status": "i",
-      "news": "Knee injury - Expected back 26 Dec",
+      "news": "Knee injury - Unknown return date",
       "score": 9.05
     },
     {
@@ -5207,8 +5222,8 @@
       "fixture": "Aston Villa",
       "home": false,
       "difficulty": 3,
-      "status": "a",
-      "news": "",
+      "status": "d",
+      "news": "Knock - 50% chance of playing",
       "score": 8.91
     },
     {
@@ -5327,8 +5342,8 @@
       "fixture": "Arsenal",
       "home": true,
       "difficulty": 4,
-      "status": "a",
-      "news": "",
+      "status": "d",
+      "news": "Ankle injury - 75% chance of playing",
       "score": 8.8
     },
     {
@@ -5375,21 +5390,6 @@
       "status": "a",
       "news": "",
       "score": 8.77
-    },
-    {
-      "id": 229,
-      "name": "Tarkowski",
-      "club": "Everton",
-      "position": 2,
-      "price": 6.1,
-      "form": 0.3,
-      "xgi_per90": 0.03,
-      "fixture": "Sunderland",
-      "home": true,
-      "difficulty": 2,
-      "status": "a",
-      "news": "",
-      "score": 8.76
     },
     {
       "id": 224,
@@ -5587,21 +5587,6 @@
       "score": 8.4
     },
     {
-      "id": 21,
-      "name": "Nørgaard",
-      "club": "Everton",
-      "position": 3,
-      "price": 4.8,
-      "form": 0.2,
-      "xgi_per90": 0.0,
-      "fixture": "Sunderland",
-      "home": true,
-      "difficulty": 2,
-      "status": "i",
-      "news": "Achilles injury - Unknown return date",
-      "score": 8.4
-    },
-    {
       "id": 621,
       "name": "McAidoo",
       "club": "Man City",
@@ -5687,8 +5672,8 @@
       "fixture": "Aston Villa",
       "home": false,
       "difficulty": 3,
-      "status": "a",
-      "news": "",
+      "status": "d",
+      "news": "Groin injury - 75% chance of playing",
       "score": 8.28
     },
     {
@@ -5957,8 +5942,8 @@
       "fixture": "Ipswich Town",
       "home": false,
       "difficulty": 2,
-      "status": "i",
-      "news": "Foot injury - Expected back 26 Dec",
+      "status": "d",
+      "news": "Foot injury - 75% chance of playing",
       "score": 8.0
     },
     {
@@ -6214,6 +6199,21 @@
       "difficulty": 2,
       "status": "a",
       "news": "",
+      "score": 8.0
+    },
+    {
+      "id": 21,
+      "name": "Nørgaard",
+      "club": "Everton",
+      "position": 3,
+      "price": 4.8,
+      "form": 0.0,
+      "xgi_per90": 0.0,
+      "fixture": "Sunderland",
+      "home": true,
+      "difficulty": 2,
+      "status": "i",
+      "news": "Achilles injury - Unknown return date",
       "score": 8.0
     },
     {
@@ -6527,8 +6527,8 @@
       "fixture": "Arsenal",
       "home": true,
       "difficulty": 4,
-      "status": "d",
-      "news": "Leg injury - 75% chance of playing",
+      "status": "i",
+      "news": "Calf injury - Unknown return date",
       "score": 7.74
     },
     {
@@ -6962,8 +6962,8 @@
       "fixture": "Arsenal",
       "home": true,
       "difficulty": 4,
-      "status": "d",
-      "news": "Illness - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "score": 6.9
     },
     {
@@ -7412,8 +7412,8 @@
       "fixture": "Man Utd",
       "home": false,
       "difficulty": 3,
-      "status": "i",
-      "news": "Muscular injury - Expected back 30 Dec",
+      "status": "d",
+      "news": "Muscular injury - 75% chance of playing",
       "score": 6.06
     },
     {
@@ -7592,8 +7592,8 @@
       "fixture": "Spurs",
       "home": false,
       "difficulty": 3,
-      "status": "i",
-      "news": "Thigh injury - Unknown return date",
+      "status": "a",
+      "news": "",
       "score": 6.0
     },
     {
@@ -8027,8 +8027,8 @@
       "fixture": "Hull City",
       "home": false,
       "difficulty": 3,
-      "status": "i",
-      "news": "Knee injury - Expected back 30 Dec",
+      "status": "d",
+      "news": "Knee injury - 50% chance of playing",
       "score": 6.0
     },
     {
@@ -8568,7 +8568,7 @@
       "home": true,
       "difficulty": 4,
       "status": "d",
-      "news": "Knee injury - 25% chance of playing",
+      "news": "Knee injury - 50% chance of playing",
       "score": 5.57
     },
     {
@@ -8597,8 +8597,8 @@
       "fixture": "Man City",
       "home": true,
       "difficulty": 4,
-      "status": "d",
-      "news": "Back injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "score": 5.11
     },
     {
