@@ -5371,9 +5371,9 @@
     "expected_goals": "0.33",
     "expected_assists": "0.16",
     "minutes": 1027,
-    "status": "a",
-    "news": "",
-    "chance_next_round": 100
+    "status": "i",
+    "news": "Concussion - Expected back 29 Dec",
+    "chance_next_round": 0
   },
   {
     "id": 281,
@@ -5403,9 +5403,9 @@
     "expected_goals": "0.02",
     "expected_assists": "0.83",
     "minutes": 934,
-    "status": "i",
-    "news": "Calf injury - Expected back 26 Dec",
-    "chance_next_round": 0
+    "status": "d",
+    "news": "Calf injury - 50% chance of playing",
+    "chance_next_round": 50
   },
   {
     "id": 283,
@@ -9788,7 +9788,7 @@
     "expected_assists": "0.04",
     "minutes": 120,
     "status": "i",
-    "news": "Calf injury - Unknown return date",
+    "news": "Calf injury - Expected back 6 Jan",
     "chance_next_round": 0
   },
   {
@@ -10395,9 +10395,9 @@
     "expected_goals": "1.19",
     "expected_assists": "0.66",
     "minutes": 340,
-    "status": "i",
-    "news": "Fatigue - Expected back 26 Dec",
-    "chance_next_round": 0
+    "status": "a",
+    "news": "",
+    "chance_next_round": 100
   },
   {
     "id": 671,

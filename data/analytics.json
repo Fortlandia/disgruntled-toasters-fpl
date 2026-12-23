@@ -3767,8 +3767,8 @@
       "fixture": "Bournemouth",
       "home": true,
       "difficulty": 3,
-      "status": "i",
-      "news": "Fatigue - Expected back 26 Dec",
+      "status": "a",
+      "news": "",
       "score": 11.25
     },
     {
@@ -3812,8 +3812,8 @@
       "fixture": "Liverpool",
       "home": true,
       "difficulty": 4,
-      "status": "i",
-      "news": "Calf injury - Expected back 26 Dec",
+      "status": "d",
+      "news": "Calf injury - 50% chance of playing",
       "score": 11.21
     },
     {
@@ -5747,8 +5747,8 @@
       "fixture": "Liverpool",
       "home": true,
       "difficulty": 4,
-      "status": "a",
-      "news": "",
+      "status": "i",
+      "news": "Concussion - Expected back 29 Dec",
       "score": 8.21
     },
     {
@@ -7248,7 +7248,7 @@
       "home": true,
       "difficulty": 3,
       "status": "i",
-      "news": "Calf injury - Unknown return date",
+      "news": "Calf injury - Expected back 6 Jan",
       "score": 6.49
     },
     {
