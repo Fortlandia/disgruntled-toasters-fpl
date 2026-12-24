@@ -3122,8 +3122,8 @@
       "fixture": "Brentford",
       "home": true,
       "difficulty": 3,
-      "status": "d",
-      "news": "Illness - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "score": 12.14
     },
     {
@@ -4787,8 +4787,8 @@
       "fixture": "Brighton",
       "home": true,
       "difficulty": 4,
-      "status": "d",
-      "news": "Muscular injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "score": 9.53
     },
     {
@@ -6767,8 +6767,8 @@
       "fixture": "Brentford",
       "home": true,
       "difficulty": 3,
-      "status": "d",
-      "news": "Illness - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "score": 7.26
     },
     {
@@ -8627,8 +8627,8 @@
       "fixture": "Brighton",
       "home": true,
       "difficulty": 4,
-      "status": "d",
-      "news": "Hip injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "score": 4.88
     },
     {
