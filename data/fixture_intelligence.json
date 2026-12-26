@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-26T09:56:59.724966+00:00",
+  "generated_utc": "2026-12-26T17:40:33.193257+00:00",
   "source": "Official FPL API via fetch_fpl.py; optional manually maintained football_calendar.json",
   "current_gameweek": 17,
-  "squad_source_gameweek": 16,
+  "squad_source_gameweek": 17,
   "lookahead_gameweeks": 6,
   "gameweeks": [
     {
@@ -27,8 +27,8 @@
             }
           ],
           "owned_players": [
-            "Konsa",
-            "Raya"
+            "Raya",
+            "Konsa"
           ]
         },
         {
@@ -45,9 +45,7 @@
               "finished": false
             }
           ],
-          "owned_players": [
-            "N.Jackson"
-          ]
+          "owned_players": []
         },
         {
           "club": "Bournemouth",
@@ -64,8 +62,8 @@
             }
           ],
           "owned_players": [
-            "Petrović",
             "Tavernier",
+            "Petrović",
             "Evanilson"
           ]
         },
@@ -235,7 +233,8 @@
             }
           ],
           "owned_players": [
-            "Muharemović"
+            "Muharemović",
+            "Calvert-Lewin"
           ]
         },
         {
@@ -381,8 +380,8 @@
             }
           ],
           "owned_players": [
-            "Konsa",
-            "Raya"
+            "Raya",
+            "Konsa"
           ]
         },
         {
@@ -399,9 +398,7 @@
               "finished": false
             }
           ],
-          "owned_players": [
-            "N.Jackson"
-          ]
+          "owned_players": []
         },
         {
           "club": "Bournemouth",
@@ -418,8 +415,8 @@
             }
           ],
           "owned_players": [
-            "Petrović",
             "Tavernier",
+            "Petrović",
             "Evanilson"
           ]
         },
@@ -589,7 +586,8 @@
             }
           ],
           "owned_players": [
-            "Muharemović"
+            "Muharemović",
+            "Calvert-Lewin"
           ]
         },
         {
@@ -735,8 +733,8 @@
             }
           ],
           "owned_players": [
-            "Konsa",
-            "Raya"
+            "Raya",
+            "Konsa"
           ]
         },
         {
@@ -753,9 +751,7 @@
               "finished": false
             }
           ],
-          "owned_players": [
-            "N.Jackson"
-          ]
+          "owned_players": []
         },
         {
           "club": "Bournemouth",
@@ -772,8 +768,8 @@
             }
           ],
           "owned_players": [
-            "Petrović",
             "Tavernier",
+            "Petrović",
             "Evanilson"
           ]
         },
@@ -943,7 +939,8 @@
             }
           ],
           "owned_players": [
-            "Muharemović"
+            "Muharemović",
+            "Calvert-Lewin"
           ]
         },
         {
@@ -1089,8 +1086,8 @@
             }
           ],
           "owned_players": [
-            "Konsa",
-            "Raya"
+            "Raya",
+            "Konsa"
           ]
         },
         {
@@ -1107,9 +1104,7 @@
               "finished": false
             }
           ],
-          "owned_players": [
-            "N.Jackson"
-          ]
+          "owned_players": []
         },
         {
           "club": "Bournemouth",
@@ -1126,8 +1121,8 @@
             }
           ],
           "owned_players": [
-            "Petrović",
             "Tavernier",
+            "Petrović",
             "Evanilson"
           ]
         },
@@ -1297,7 +1292,8 @@
             }
           ],
           "owned_players": [
-            "Muharemović"
+            "Muharemović",
+            "Calvert-Lewin"
           ]
         },
         {
@@ -1443,8 +1439,8 @@
             }
           ],
           "owned_players": [
-            "Konsa",
-            "Raya"
+            "Raya",
+            "Konsa"
           ]
         },
         {
@@ -1461,9 +1457,7 @@
               "finished": false
             }
           ],
-          "owned_players": [
-            "N.Jackson"
-          ]
+          "owned_players": []
         },
         {
           "club": "Bournemouth",
@@ -1480,8 +1474,8 @@
             }
           ],
           "owned_players": [
-            "Petrović",
             "Tavernier",
+            "Petrović",
             "Evanilson"
           ]
         },
@@ -1651,7 +1645,8 @@
             }
           ],
           "owned_players": [
-            "Muharemović"
+            "Muharemović",
+            "Calvert-Lewin"
           ]
         },
         {
@@ -1797,8 +1792,8 @@
             }
           ],
           "owned_players": [
-            "Konsa",
-            "Raya"
+            "Raya",
+            "Konsa"
           ]
         },
         {
@@ -1815,9 +1810,7 @@
               "finished": false
             }
           ],
-          "owned_players": [
-            "N.Jackson"
-          ]
+          "owned_players": []
         },
         {
           "club": "Bournemouth",
@@ -1834,8 +1827,8 @@
             }
           ],
           "owned_players": [
-            "Petrović",
             "Tavernier",
+            "Petrović",
             "Evanilson"
           ]
         },
@@ -2005,7 +1998,8 @@
             }
           ],
           "owned_players": [
-            "Muharemović"
+            "Muharemović",
+            "Calvert-Lewin"
           ]
         },
         {
