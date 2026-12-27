@@ -90,7 +90,7 @@
         "name": "Tavernier",
         "club": "Bournemouth",
         "position": 3,
-        "price": 6.8,
+        "price": 6.7,
         "opponent": "Spurs",
         "home": false,
         "difficulty": 3,
@@ -106,7 +106,7 @@
         "name": "Rogers",
         "club": "Chelsea",
         "position": 3,
-        "price": 8.0,
+        "price": 8.1,
         "opponent": "Coventry City",
         "home": false,
         "difficulty": 2,
@@ -158,10 +158,10 @@
         "opponent": "Newcastle",
         "home": false,
         "difficulty": 3,
-        "expected_minutes": 88.9,
-        "xg90": 0.789,
-        "xa90": 0.076,
-        "projected_points": 5.91,
+        "expected_minutes": 89.4,
+        "xg90": 0.796,
+        "xa90": 0.075,
+        "projected_points": 5.97,
         "status": "a",
         "news": ""
       },
@@ -182,7 +182,7 @@
         "news": ""
       }
     ],
-    "projected_points": 49.45
+    "projected_points": 49.51
   },
   "bench": [
     {
@@ -190,7 +190,7 @@
       "name": "N.Williams",
       "club": "Nott'm Forest",
       "position": 2,
-      "price": 4.8,
+      "price": 4.7,
       "opponent": "Man Utd",
       "home": false,
       "difficulty": 3,
@@ -206,14 +206,14 @@
       "name": "Evanilson",
       "club": "Bournemouth",
       "position": 4,
-      "price": 6.7,
+      "price": 6.6,
       "opponent": "Spurs",
       "home": false,
       "difficulty": 3,
       "expected_minutes": 83.8,
-      "xg90": 0.425,
+      "xg90": 0.421,
       "xa90": 0.097,
-      "projected_points": 3.57,
+      "projected_points": 3.56,
       "status": "a",
       "news": ""
     },
@@ -275,10 +275,10 @@
     "opponent": "Newcastle",
     "home": false,
     "difficulty": 3,
-    "expected_minutes": 88.9,
-    "xg90": 0.789,
-    "xa90": 0.076,
-    "projected_points": 5.91,
+    "expected_minutes": 89.4,
+    "xg90": 0.796,
+    "xa90": 0.075,
+    "projected_points": 5.97,
     "status": "a",
     "news": ""
   }

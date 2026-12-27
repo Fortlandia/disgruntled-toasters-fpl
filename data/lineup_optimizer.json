@@ -123,7 +123,7 @@
         "club": "Chelsea",
         "club_id": 6,
         "position": 3,
-        "price": 8.0,
+        "price": 8.1,
         "minutes": 1420,
         "form": 3.2,
         "xgi_per90": 0.4,
@@ -139,7 +139,7 @@
         "club": "Bournemouth",
         "club_id": 3,
         "position": 3,
-        "price": 6.8,
+        "price": 6.7,
         "minutes": 1364,
         "form": 3.3,
         "xgi_per90": 0.55,
@@ -156,12 +156,12 @@
         "club_id": 15,
         "position": 4,
         "price": 15.9,
-        "minutes": 1512,
+        "minutes": 1519,
         "form": 9.0,
-        "xgi_per90": 0.86,
+        "xgi_per90": 0.87,
         "average_fixture_difficulty": 3.0,
         "fixtures_evaluated": 5,
-        "score": 28.32,
+        "score": 28.35,
         "already_owned": true,
         "club_full": false
       },
@@ -182,7 +182,7 @@
         "club_full": false
       }
     ],
-    "score": 198.73
+    "score": 198.76
   },
   "bench": [
     {
@@ -191,13 +191,13 @@
       "club": "Bournemouth",
       "club_id": 3,
       "position": 4,
-      "price": 6.7,
+      "price": 6.6,
       "minutes": 1341,
       "form": 2.7,
       "xgi_per90": 0.52,
       "average_fixture_difficulty": 2.8,
       "fixtures_evaluated": 5,
-      "score": 14.41,
+      "score": 14.39,
       "already_owned": true,
       "club_full": true
     },
@@ -207,7 +207,7 @@
       "club": "Nott'm Forest",
       "club_id": 18,
       "position": 2,
-      "price": 4.8,
+      "price": 4.7,
       "minutes": 1308,
       "form": 1.8,
       "xgi_per90": 0.17,
@@ -257,12 +257,12 @@
     "club_id": 15,
     "position": 4,
     "price": 15.9,
-    "minutes": 1512,
+    "minutes": 1519,
     "form": 9.0,
-    "xgi_per90": 0.86,
+    "xgi_per90": 0.87,
     "average_fixture_difficulty": 3.0,
     "fixtures_evaluated": 5,
-    "score": 28.32,
+    "score": 28.35,
     "already_owned": true,
     "club_full": false
   },

@@ -180,7 +180,7 @@
         "name": "Rogers",
         "club": "Chelsea",
         "position": 3,
-        "price": 8.0,
+        "price": 8.1,
         "opponent": "Coventry City",
         "home": false,
         "difficulty": 2,
@@ -282,7 +282,7 @@
         "name": "Tavernier",
         "club": "Bournemouth",
         "position": 3,
-        "price": 6.8,
+        "price": 6.7,
         "opponent": "Spurs",
         "home": false,
         "difficulty": 3,
@@ -320,21 +320,21 @@
         "opponent": "Newcastle",
         "home": false,
         "difficulty": 3,
-        "expected_minutes": 88.9,
-        "xg90": 0.789,
-        "xa90": 0.076,
-        "projected_points": 5.91,
+        "expected_minutes": 89.4,
+        "xg90": 0.796,
+        "xa90": 0.075,
+        "projected_points": 5.97,
         "status": "a",
         "news": "",
-        "strength_adjusted_points": 5.87,
+        "strength_adjusted_points": 5.9,
         "opponent_adjustment": -0.11,
         "opponent_league_position": 8,
         "opponent_attack_index": 1.075,
         "opponent_defensive_vulnerability_index": 0.947,
-        "v3_points": 5.8,
-        "original_expected_minutes": 88.9,
+        "v3_points": 5.86,
+        "original_expected_minutes": 89.4,
         "recent_expected_minutes": 90,
-        "minutes_adjustment_factor": 1.012,
+        "minutes_adjustment_factor": 1.007,
         "rotation_risk": "Low",
         "recent_minutes": [
           90,
@@ -343,7 +343,7 @@
           90,
           90
         ],
-        "minutes_adjusted_points": 5.87
+        "minutes_adjusted_points": 5.9
       },
       {
         "id": 346,
@@ -380,7 +380,7 @@
         "minutes_adjusted_points": 4.85
       }
     ],
-    "projected_points": 48.78
+    "projected_points": 48.81
   },
   "bench": [
     {
@@ -422,7 +422,7 @@
       "name": "N.Williams",
       "club": "Nott'm Forest",
       "position": 2,
-      "price": 4.8,
+      "price": 4.7,
       "opponent": "Man Utd",
       "home": false,
       "difficulty": 3,
@@ -456,22 +456,22 @@
       "name": "Evanilson",
       "club": "Bournemouth",
       "position": 4,
-      "price": 6.7,
+      "price": 6.6,
       "opponent": "Spurs",
       "home": false,
       "difficulty": 3,
       "expected_minutes": 83.8,
-      "xg90": 0.425,
+      "xg90": 0.421,
       "xa90": 0.097,
-      "projected_points": 3.57,
+      "projected_points": 3.56,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 2.96,
+      "strength_adjusted_points": 2.95,
       "opponent_adjustment": -0.23,
       "opponent_league_position": 12,
       "opponent_attack_index": 0.819,
       "opponent_defensive_vulnerability_index": 0.819,
-      "v3_points": 3.34,
+      "v3_points": 3.33,
       "original_expected_minutes": 83.8,
       "recent_expected_minutes": 74.3,
       "minutes_adjustment_factor": 0.887,
@@ -483,7 +483,7 @@
         71,
         64
       ],
-      "minutes_adjusted_points": 2.96
+      "minutes_adjusted_points": 2.95
     },
     {
       "id": 57,
@@ -563,21 +563,21 @@
     "opponent": "Newcastle",
     "home": false,
     "difficulty": 3,
-    "expected_minutes": 88.9,
-    "xg90": 0.789,
-    "xa90": 0.076,
-    "projected_points": 5.91,
+    "expected_minutes": 89.4,
+    "xg90": 0.796,
+    "xa90": 0.075,
+    "projected_points": 5.97,
     "status": "a",
     "news": "",
-    "strength_adjusted_points": 5.87,
+    "strength_adjusted_points": 5.9,
     "opponent_adjustment": -0.11,
     "opponent_league_position": 8,
     "opponent_attack_index": 1.075,
     "opponent_defensive_vulnerability_index": 0.947,
-    "v3_points": 5.8,
-    "original_expected_minutes": 88.9,
+    "v3_points": 5.86,
+    "original_expected_minutes": 89.4,
     "recent_expected_minutes": 90,
-    "minutes_adjustment_factor": 1.012,
+    "minutes_adjustment_factor": 1.007,
     "rotation_risk": "Low",
     "recent_minutes": [
       90,
@@ -586,14 +586,14 @@
       90,
       90
     ],
-    "minutes_adjusted_points": 5.87
+    "minutes_adjusted_points": 5.9
   },
-  "captain_adjusted_total": 54.95,
+  "captain_adjusted_total": 54.98,
   "comparison_to_v3": {
     "previous_formation": "3-5-2",
     "new_formation": "3-5-2",
-    "previous_projected_points": 49.19,
-    "new_projected_points": 48.78,
+    "previous_projected_points": 49.25,
+    "new_projected_points": 48.81,
     "players_added": [
       "Thomas"
     ],
@@ -615,11 +615,11 @@
     },
     {
       "name": "Haaland",
-      "v3_points": 5.8,
-      "v4_points": 5.87,
-      "original_expected_minutes": 88.9,
+      "v3_points": 5.86,
+      "v4_points": 5.9,
+      "original_expected_minutes": 89.4,
       "recent_expected_minutes": 90,
-      "adjustment_factor": 1.012,
+      "adjustment_factor": 1.007,
       "rotation_risk": "Low"
     },
     {
@@ -723,8 +723,8 @@
     },
     {
       "name": "Evanilson",
-      "v3_points": 3.34,
-      "v4_points": 2.96,
+      "v3_points": 3.33,
+      "v4_points": 2.95,
       "original_expected_minutes": 83.8,
       "recent_expected_minutes": 74.3,
       "adjustment_factor": 0.887,
