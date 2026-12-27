@@ -1397,8 +1397,8 @@
       "fixture": "Chelsea",
       "home": true,
       "difficulty": 3,
-      "status": "d",
-      "news": "Shoulder injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "score": 16.33
     },
     {
@@ -2567,8 +2567,8 @@
       "fixture": "Man City",
       "home": true,
       "difficulty": 4,
-      "status": "a",
-      "news": "",
+      "status": "d",
+      "news": "Head injury - 75% chance of playing",
       "score": 13.19
     },
     {
@@ -4533,7 +4533,7 @@
       "home": true,
       "difficulty": 2,
       "status": "d",
-      "news": "Unspecified injury - 75% chance of playing",
+      "news": "Unspecified injury - 25% chance of playing",
       "score": 10.07
     },
     {
@@ -6062,8 +6062,8 @@
       "fixture": "Coventry City",
       "home": false,
       "difficulty": 2,
-      "status": "d",
-      "news": "Unspecified injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "score": 8.0
     },
     {

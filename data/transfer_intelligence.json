@@ -647,6 +647,22 @@
       "club_full": false
     },
     {
+      "id": 183,
+      "name": "Rudoni",
+      "club": "Coventry City",
+      "club_id": 7,
+      "position": 3,
+      "price": 5.0,
+      "minutes": 1215,
+      "form": 4.0,
+      "xgi_per90": 0.47,
+      "average_fixture_difficulty": 3.0,
+      "fixtures_evaluated": 5,
+      "score": 16.33,
+      "already_owned": false,
+      "club_full": false
+    },
+    {
       "id": 249,
       "name": "Barry",
       "club": "Everton",
@@ -835,22 +851,6 @@
       "average_fixture_difficulty": 3.4,
       "fixtures_evaluated": 5,
       "score": 15.35,
-      "already_owned": false,
-      "club_full": false
-    },
-    {
-      "id": 553,
-      "name": "Isidor",
-      "club": "Sunderland",
-      "club_id": 20,
-      "position": 4,
-      "price": 5.3,
-      "minutes": 648,
-      "form": 3.7,
-      "xgi_per90": 0.55,
-      "average_fixture_difficulty": 3.4,
-      "fixtures_evaluated": 5,
-      "score": 15.34,
       "already_owned": false,
       "club_full": false
     }
