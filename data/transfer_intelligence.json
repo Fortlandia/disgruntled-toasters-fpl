@@ -303,10 +303,10 @@
       "price": 7.5,
       "minutes": 1232,
       "form": 5.7,
-      "xgi_per90": 0.47,
+      "xgi_per90": 0.46,
       "average_fixture_difficulty": 2.4,
       "fixtures_evaluated": 5,
-      "score": 20.93,
+      "score": 20.89,
       "already_owned": false,
       "club_full": false
     },
@@ -354,7 +354,7 @@
       "xgi_per90": 0.51,
       "average_fixture_difficulty": 2.4,
       "fixtures_evaluated": 5,
-      "score": 19.16,
+      "score": 19.15,
       "already_owned": false,
       "club_full": false
     },
@@ -391,6 +391,22 @@
       "club_full": false
     },
     {
+      "id": 647,
+      "name": "Osorio",
+      "club": "Crystal Palace",
+      "club_id": 8,
+      "position": 3,
+      "price": 5.4,
+      "minutes": 365,
+      "form": 5.7,
+      "xgi_per90": 0.57,
+      "average_fixture_difficulty": 3.6,
+      "fixtures_evaluated": 5,
+      "score": 19.05,
+      "already_owned": false,
+      "club_full": false
+    },
+    {
       "id": 123,
       "name": "Hinshelwood",
       "club": "Brighton",
@@ -419,22 +435,6 @@
       "average_fixture_difficulty": 2.2,
       "fixtures_evaluated": 5,
       "score": 18.88,
-      "already_owned": false,
-      "club_full": false
-    },
-    {
-      "id": 647,
-      "name": "Osorio",
-      "club": "Crystal Palace",
-      "club_id": 8,
-      "position": 3,
-      "price": 5.4,
-      "minutes": 365,
-      "form": 5.7,
-      "xgi_per90": 0.52,
-      "average_fixture_difficulty": 3.6,
-      "fixtures_evaluated": 5,
-      "score": 18.79,
       "already_owned": false,
       "club_full": false
     },
@@ -786,7 +786,7 @@
       "xgi_per90": 0.39,
       "average_fixture_difficulty": 3.6,
       "fixtures_evaluated": 5,
-      "score": 15.75,
+      "score": 15.76,
       "already_owned": false,
       "club_full": false
     },
@@ -857,13 +857,13 @@
   ],
   "club_counts": {
     "1": 2,
-    "5": 2,
-    "13": 2,
-    "14": 2,
-    "3": 3,
-    "6": 1,
-    "15": 1,
     "7": 1,
+    "13": 2,
+    "5": 2,
+    "14": 2,
+    "6": 1,
+    "3": 3,
+    "15": 1,
     "18": 1
   }
 }

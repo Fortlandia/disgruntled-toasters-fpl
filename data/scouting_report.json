@@ -1,9 +1,9 @@
 {
-  "updated_utc": "2026-12-28T01:04:37.004148+00:00",
+  "updated_utc": "2026-12-28T11:27:45.630866+00:00",
   "team": "Disgruntled Toasters",
   "next_gameweek": 17,
-  "league_position": 13,
-  "total_points": 984,
+  "league_position": 12,
+  "total_points": 985,
   "bank_millions": 2.4,
   "my_squad_gameweek": 17,
   "my_squad": [
@@ -19,31 +19,20 @@
       "news": ""
     },
     {
-      "name": "Konsa",
-      "club": "Arsenal",
+      "name": "Thomas",
+      "club": "Coventry City",
       "position": 2,
       "captain": false,
       "vice_captain": false,
-      "total_points": 63,
-      "form": "0.8",
-      "status": "a",
-      "news": ""
-    },
-    {
-      "name": "De Cuyper",
-      "club": "Brighton",
-      "position": 3,
-      "captain": false,
-      "vice_captain": false,
-      "total_points": 115,
-      "form": "6.5",
+      "total_points": 51,
+      "form": "2.7",
       "status": "a",
       "news": ""
     },
     {
       "name": "Muharemović",
       "club": "Leeds",
-      "position": 4,
+      "position": 3,
       "captain": false,
       "vice_captain": false,
       "total_points": 86,
@@ -52,20 +41,20 @@
       "news": ""
     },
     {
-      "name": "Szoboszlai",
-      "club": "Liverpool",
-      "position": 5,
+      "name": "De Cuyper",
+      "club": "Brighton",
+      "position": 4,
       "captain": false,
       "vice_captain": false,
-      "total_points": 67,
-      "form": "4.8",
+      "total_points": 115,
+      "form": "6.5",
       "status": "a",
       "news": ""
     },
     {
       "name": "Groß",
       "club": "Brighton",
-      "position": 6,
+      "position": 5,
       "captain": false,
       "vice_captain": false,
       "total_points": 103,
@@ -74,20 +63,9 @@
       "news": ""
     },
     {
-      "name": "Tavernier",
-      "club": "Bournemouth",
-      "position": 7,
-      "captain": false,
-      "vice_captain": false,
-      "total_points": 86,
-      "form": "3.3",
-      "status": "a",
-      "news": ""
-    },
-    {
       "name": "Wirtz",
       "club": "Liverpool",
-      "position": 8,
+      "position": 6,
       "captain": false,
       "vice_captain": true,
       "total_points": 89,
@@ -98,7 +76,7 @@
     {
       "name": "Rogers",
       "club": "Chelsea",
-      "position": 9,
+      "position": 7,
       "captain": false,
       "vice_captain": false,
       "total_points": 81,
@@ -107,24 +85,46 @@
       "news": ""
     },
     {
-      "name": "Haaland",
-      "club": "Man City",
-      "position": 10,
-      "captain": true,
+      "name": "Tavernier",
+      "club": "Bournemouth",
+      "position": 8,
+      "captain": false,
       "vice_captain": false,
-      "total_points": 126,
-      "form": "9.0",
+      "total_points": 86,
+      "form": "3.3",
+      "status": "a",
+      "news": ""
+    },
+    {
+      "name": "Szoboszlai",
+      "club": "Liverpool",
+      "position": 9,
+      "captain": false,
+      "vice_captain": false,
+      "total_points": 67,
+      "form": "4.8",
       "status": "a",
       "news": ""
     },
     {
       "name": "Calvert-Lewin",
       "club": "Leeds",
-      "position": 11,
+      "position": 10,
       "captain": false,
       "vice_captain": false,
       "total_points": 85,
       "form": "6.2",
+      "status": "a",
+      "news": ""
+    },
+    {
+      "name": "Haaland",
+      "club": "Man City",
+      "position": 11,
+      "captain": true,
+      "vice_captain": false,
+      "total_points": 126,
+      "form": "9.0",
       "status": "a",
       "news": ""
     },
@@ -151,13 +151,13 @@
       "news": ""
     },
     {
-      "name": "Thomas",
-      "club": "Coventry City",
+      "name": "Konsa",
+      "club": "Arsenal",
       "position": 14,
       "captain": false,
       "vice_captain": false,
-      "total_points": 51,
-      "form": "2.7",
+      "total_points": 63,
+      "form": "0.8",
       "status": "a",
       "news": ""
     },

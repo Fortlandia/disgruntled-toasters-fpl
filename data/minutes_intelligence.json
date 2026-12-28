@@ -17,12 +17,6 @@
       ],
       "fixture_details": [
         {
-          "fixture_id": 111,
-          "gameweek": 12,
-          "minutes": 90,
-          "history_record_found": true
-        },
-        {
           "fixture_id": 123,
           "gameweek": 13,
           "minutes": 90,
@@ -43,6 +37,12 @@
         {
           "fixture_id": 151,
           "gameweek": 16,
+          "minutes": 90,
+          "history_record_found": true
+        },
+        {
+          "fixture_id": 163,
+          "gameweek": 17,
           "minutes": 90,
           "history_record_found": true
         }
@@ -60,114 +60,57 @@
       "news": ""
     },
     {
-      "id": 31,
-      "name": "Konsa",
-      "club_id": 1,
+      "id": 173,
+      "name": "Thomas",
+      "club_id": 7,
       "position": 2,
       "matches_analyzed": 5,
       "last_five_minutes": [
         90,
-        0,
         90,
-        0,
+        90,
+        90,
         90
       ],
       "fixture_details": [
         {
-          "fixture_id": 111,
-          "gameweek": 12,
+          "fixture_id": 125,
+          "gameweek": 13,
           "minutes": 90,
           "history_record_found": true
         },
         {
-          "fixture_id": 123,
-          "gameweek": 13,
-          "minutes": 0,
-          "history_record_found": true
-        },
-        {
-          "fixture_id": 140,
+          "fixture_id": 137,
           "gameweek": 14,
           "minutes": 90,
           "history_record_found": true
         },
         {
-          "fixture_id": 141,
-          "gameweek": 15,
-          "minutes": 0,
-          "history_record_found": true
-        },
-        {
-          "fixture_id": 151,
-          "gameweek": 16,
-          "minutes": 90,
-          "history_record_found": true
-        }
-      ],
-      "missing_history_records": 0,
-      "average_minutes": 54,
-      "weighted_minutes": 54.0,
-      "expected_minutes": 54.0,
-      "appearance_rate": 0.6,
-      "sixty_minute_rate": 0.6,
-      "minutes_trend": 15,
-      "missed_recently": true,
-      "rotation_risk": "Medium",
-      "status": "a",
-      "news": ""
-    },
-    {
-      "id": 115,
-      "name": "De Cuyper",
-      "club_id": 5,
-      "position": 2,
-      "matches_analyzed": 5,
-      "last_five_minutes": [
-        90,
-        69,
-        67,
-        90,
-        86
-      ],
-      "fixture_details": [
-        {
-          "fixture_id": 112,
-          "gameweek": 12,
-          "minutes": 90,
-          "history_record_found": true
-        },
-        {
-          "fixture_id": 122,
-          "gameweek": 13,
-          "minutes": 69,
-          "history_record_found": true
-        },
-        {
-          "fixture_id": 139,
-          "gameweek": 14,
-          "minutes": 67,
-          "history_record_found": true
-        },
-        {
-          "fixture_id": 142,
+          "fixture_id": 143,
           "gameweek": 15,
           "minutes": 90,
           "history_record_found": true
         },
         {
-          "fixture_id": 154,
+          "fixture_id": 152,
           "gameweek": 16,
-          "minutes": 86,
+          "minutes": 90,
+          "history_record_found": true
+        },
+        {
+          "fixture_id": 162,
+          "gameweek": 17,
+          "minutes": 90,
           "history_record_found": true
         }
       ],
       "missing_history_records": 0,
-      "average_minutes": 80.4,
-      "weighted_minutes": 81.3,
-      "expected_minutes": 81.3,
+      "average_minutes": 90,
+      "weighted_minutes": 90.0,
+      "expected_minutes": 90,
       "appearance_rate": 1.0,
       "sixty_minute_rate": 1.0,
-      "minutes_trend": 1.5,
+      "minutes_trend": 0,
       "missed_recently": false,
       "rotation_risk": "Low",
       "status": "a",
@@ -187,12 +130,6 @@
         90
       ],
       "fixture_details": [
-        {
-          "fixture_id": 117,
-          "gameweek": 12,
-          "minutes": 90,
-          "history_record_found": true
-        },
         {
           "fixture_id": 128,
           "gameweek": 13,
@@ -216,6 +153,12 @@
           "gameweek": 16,
           "minutes": 90,
           "history_record_found": true
+        },
+        {
+          "fixture_id": 161,
+          "gameweek": 17,
+          "minutes": 90,
+          "history_record_found": true
         }
       ],
       "missing_history_records": 0,
@@ -231,57 +174,57 @@
       "news": ""
     },
     {
-      "id": 368,
-      "name": "Szoboszlai",
-      "club_id": 14,
-      "position": 3,
+      "id": 115,
+      "name": "De Cuyper",
+      "club_id": 5,
+      "position": 2,
       "matches_analyzed": 5,
       "last_five_minutes": [
+        69,
+        67,
         90,
-        90,
-        90,
-        90,
-        77
+        86,
+        80
       ],
       "fixture_details": [
         {
-          "fixture_id": 114,
-          "gameweek": 12,
-          "minutes": 90,
-          "history_record_found": true
-        },
-        {
-          "fixture_id": 127,
+          "fixture_id": 122,
           "gameweek": 13,
-          "minutes": 90,
+          "minutes": 69,
           "history_record_found": true
         },
         {
-          "fixture_id": 134,
+          "fixture_id": 139,
           "gameweek": 14,
-          "minutes": 90,
+          "minutes": 67,
           "history_record_found": true
         },
         {
-          "fixture_id": 148,
+          "fixture_id": 142,
           "gameweek": 15,
           "minutes": 90,
           "history_record_found": true
         },
         {
-          "fixture_id": 157,
+          "fixture_id": 154,
           "gameweek": 16,
-          "minutes": 77,
+          "minutes": 86,
+          "history_record_found": true
+        },
+        {
+          "fixture_id": 165,
+          "gameweek": 17,
+          "minutes": 80,
           "history_record_found": true
         }
       ],
       "missing_history_records": 0,
-      "average_minutes": 87.4,
-      "weighted_minutes": 85.7,
-      "expected_minutes": 85.7,
+      "average_minutes": 78.4,
+      "weighted_minutes": 81.1,
+      "expected_minutes": 81.1,
       "appearance_rate": 1.0,
       "sixty_minute_rate": 1.0,
-      "minutes_trend": -4.3,
+      "minutes_trend": 17.3,
       "missed_recently": false,
       "rotation_risk": "Low",
       "status": "a",
@@ -301,12 +244,6 @@
         90
       ],
       "fixture_details": [
-        {
-          "fixture_id": 112,
-          "gameweek": 12,
-          "minutes": 90,
-          "history_record_found": true
-        },
         {
           "fixture_id": 122,
           "gameweek": 13,
@@ -330,6 +267,12 @@
           "gameweek": 16,
           "minutes": 90,
           "history_record_found": true
+        },
+        {
+          "fixture_id": 165,
+          "gameweek": 17,
+          "minutes": 90,
+          "history_record_found": true
         }
       ],
       "missing_history_records": 0,
@@ -345,82 +288,19 @@
       "news": ""
     },
     {
-      "id": 68,
-      "name": "Tavernier",
-      "club_id": 3,
-      "position": 3,
-      "matches_analyzed": 5,
-      "last_five_minutes": [
-        90,
-        28,
-        75,
-        71,
-        80
-      ],
-      "fixture_details": [
-        {
-          "fixture_id": 115,
-          "gameweek": 12,
-          "minutes": 90,
-          "history_record_found": true
-        },
-        {
-          "fixture_id": 122,
-          "gameweek": 13,
-          "minutes": 28,
-          "history_record_found": true
-        },
-        {
-          "fixture_id": 132,
-          "gameweek": 14,
-          "minutes": 75,
-          "history_record_found": true
-        },
-        {
-          "fixture_id": 141,
-          "gameweek": 15,
-          "minutes": 71,
-          "history_record_found": true
-        },
-        {
-          "fixture_id": 152,
-          "gameweek": 16,
-          "minutes": 80,
-          "history_record_found": true
-        }
-      ],
-      "missing_history_records": 0,
-      "average_minutes": 68.8,
-      "weighted_minutes": 70.3,
-      "expected_minutes": 70.3,
-      "appearance_rate": 1.0,
-      "sixty_minute_rate": 0.8,
-      "minutes_trend": 16.3,
-      "missed_recently": false,
-      "rotation_risk": "Low",
-      "status": "a",
-      "news": ""
-    },
-    {
       "id": 366,
       "name": "Wirtz",
       "club_id": 14,
       "position": 3,
       "matches_analyzed": 5,
       "last_five_minutes": [
-        88,
         90,
         82,
         90,
-        90
+        90,
+        19
       ],
       "fixture_details": [
-        {
-          "fixture_id": 114,
-          "gameweek": 12,
-          "minutes": 88,
-          "history_record_found": true
-        },
         {
           "fixture_id": 127,
           "gameweek": 13,
@@ -444,15 +324,21 @@
           "gameweek": 16,
           "minutes": 90,
           "history_record_found": true
+        },
+        {
+          "fixture_id": 166,
+          "gameweek": 17,
+          "minutes": 19,
+          "history_record_found": true
         }
       ],
       "missing_history_records": 0,
-      "average_minutes": 88,
-      "weighted_minutes": 88.3,
-      "expected_minutes": 88.3,
+      "average_minutes": 74.2,
+      "weighted_minutes": 65.3,
+      "expected_minutes": 65.3,
       "appearance_rate": 1.0,
-      "sixty_minute_rate": 1.0,
-      "minutes_trend": -1.7,
+      "sixty_minute_rate": 0.8,
+      "minutes_trend": -19.7,
       "missed_recently": false,
       "rotation_risk": "Low",
       "status": "a",
@@ -472,12 +358,6 @@
         90
       ],
       "fixture_details": [
-        {
-          "fixture_id": 119,
-          "gameweek": 12,
-          "minutes": 90,
-          "history_record_found": true
-        },
         {
           "fixture_id": 124,
           "gameweek": 13,
@@ -499,6 +379,183 @@
         {
           "fixture_id": 155,
           "gameweek": 16,
+          "minutes": 90,
+          "history_record_found": true
+        },
+        {
+          "fixture_id": 162,
+          "gameweek": 17,
+          "minutes": 90,
+          "history_record_found": true
+        }
+      ],
+      "missing_history_records": 0,
+      "average_minutes": 90,
+      "weighted_minutes": 90.0,
+      "expected_minutes": 90,
+      "appearance_rate": 1.0,
+      "sixty_minute_rate": 1.0,
+      "minutes_trend": 0,
+      "missed_recently": false,
+      "rotation_risk": "Low",
+      "status": "a",
+      "news": ""
+    },
+    {
+      "id": 68,
+      "name": "Tavernier",
+      "club_id": 3,
+      "position": 3,
+      "matches_analyzed": 5,
+      "last_five_minutes": [
+        28,
+        75,
+        71,
+        80,
+        90
+      ],
+      "fixture_details": [
+        {
+          "fixture_id": 122,
+          "gameweek": 13,
+          "minutes": 28,
+          "history_record_found": true
+        },
+        {
+          "fixture_id": 132,
+          "gameweek": 14,
+          "minutes": 75,
+          "history_record_found": true
+        },
+        {
+          "fixture_id": 141,
+          "gameweek": 15,
+          "minutes": 71,
+          "history_record_found": true
+        },
+        {
+          "fixture_id": 152,
+          "gameweek": 16,
+          "minutes": 80,
+          "history_record_found": true
+        },
+        {
+          "fixture_id": 170,
+          "gameweek": 17,
+          "minutes": 90,
+          "history_record_found": true
+        }
+      ],
+      "missing_history_records": 0,
+      "average_minutes": 68.8,
+      "weighted_minutes": 77.4,
+      "expected_minutes": 77.4,
+      "appearance_rate": 1.0,
+      "sixty_minute_rate": 0.8,
+      "minutes_trend": 28.8,
+      "missed_recently": false,
+      "rotation_risk": "Low",
+      "status": "a",
+      "news": ""
+    },
+    {
+      "id": 368,
+      "name": "Szoboszlai",
+      "club_id": 14,
+      "position": 3,
+      "matches_analyzed": 5,
+      "last_five_minutes": [
+        90,
+        90,
+        90,
+        77,
+        90
+      ],
+      "fixture_details": [
+        {
+          "fixture_id": 127,
+          "gameweek": 13,
+          "minutes": 90,
+          "history_record_found": true
+        },
+        {
+          "fixture_id": 134,
+          "gameweek": 14,
+          "minutes": 90,
+          "history_record_found": true
+        },
+        {
+          "fixture_id": 148,
+          "gameweek": 15,
+          "minutes": 90,
+          "history_record_found": true
+        },
+        {
+          "fixture_id": 157,
+          "gameweek": 16,
+          "minutes": 77,
+          "history_record_found": true
+        },
+        {
+          "fixture_id": 166,
+          "gameweek": 17,
+          "minutes": 90,
+          "history_record_found": true
+        }
+      ],
+      "missing_history_records": 0,
+      "average_minutes": 87.4,
+      "weighted_minutes": 86.5,
+      "expected_minutes": 86.5,
+      "appearance_rate": 1.0,
+      "sixty_minute_rate": 1.0,
+      "minutes_trend": -4.3,
+      "missed_recently": false,
+      "rotation_risk": "Low",
+      "status": "a",
+      "news": ""
+    },
+    {
+      "id": 346,
+      "name": "Calvert-Lewin",
+      "club_id": 13,
+      "position": 4,
+      "matches_analyzed": 5,
+      "last_five_minutes": [
+        90,
+        90,
+        90,
+        90,
+        90
+      ],
+      "fixture_details": [
+        {
+          "fixture_id": 128,
+          "gameweek": 13,
+          "minutes": 90,
+          "history_record_found": true
+        },
+        {
+          "fixture_id": 136,
+          "gameweek": 14,
+          "minutes": 90,
+          "history_record_found": true
+        },
+        {
+          "fixture_id": 148,
+          "gameweek": 15,
+          "minutes": 90,
+          "history_record_found": true
+        },
+        {
+          "fixture_id": 156,
+          "gameweek": 16,
+          "minutes": 90,
+          "history_record_found": true
+        },
+        {
+          "fixture_id": 161,
+          "gameweek": 17,
           "minutes": 90,
           "history_record_found": true
         }
@@ -530,12 +587,6 @@
       ],
       "fixture_details": [
         {
-          "fixture_id": 111,
-          "gameweek": 12,
-          "minutes": 90,
-          "history_record_found": true
-        },
-        {
           "fixture_id": 128,
           "gameweek": 13,
           "minutes": 90,
@@ -558,6 +609,12 @@
           "gameweek": 16,
           "minutes": 90,
           "history_record_found": true
+        },
+        {
+          "fixture_id": 169,
+          "gameweek": 17,
+          "minutes": 90,
+          "history_record_found": true
         }
       ],
       "missing_history_records": 0,
@@ -567,63 +624,6 @@
       "appearance_rate": 1.0,
       "sixty_minute_rate": 1.0,
       "minutes_trend": 0,
-      "missed_recently": false,
-      "rotation_risk": "Low",
-      "status": "a",
-      "news": ""
-    },
-    {
-      "id": 346,
-      "name": "Calvert-Lewin",
-      "club_id": 13,
-      "position": 4,
-      "matches_analyzed": 5,
-      "last_five_minutes": [
-        76,
-        90,
-        90,
-        90,
-        90
-      ],
-      "fixture_details": [
-        {
-          "fixture_id": 117,
-          "gameweek": 12,
-          "minutes": 76,
-          "history_record_found": true
-        },
-        {
-          "fixture_id": 128,
-          "gameweek": 13,
-          "minutes": 90,
-          "history_record_found": true
-        },
-        {
-          "fixture_id": 136,
-          "gameweek": 14,
-          "minutes": 90,
-          "history_record_found": true
-        },
-        {
-          "fixture_id": 148,
-          "gameweek": 15,
-          "minutes": 90,
-          "history_record_found": true
-        },
-        {
-          "fixture_id": 156,
-          "gameweek": 16,
-          "minutes": 90,
-          "history_record_found": true
-        }
-      ],
-      "missing_history_records": 0,
-      "average_minutes": 87.2,
-      "weighted_minutes": 89.1,
-      "expected_minutes": 89.1,
-      "appearance_rate": 1.0,
-      "sixty_minute_rate": 1.0,
-      "minutes_trend": 7,
       "missed_recently": false,
       "rotation_risk": "Low",
       "status": "a",
@@ -643,12 +643,6 @@
         90
       ],
       "fixture_details": [
-        {
-          "fixture_id": 115,
-          "gameweek": 12,
-          "minutes": 90,
-          "history_record_found": true
-        },
         {
           "fixture_id": 122,
           "gameweek": 13,
@@ -670,6 +664,12 @@
         {
           "fixture_id": 152,
           "gameweek": 16,
+          "minutes": 90,
+          "history_record_found": true
+        },
+        {
+          "fixture_id": 170,
+          "gameweek": 17,
           "minutes": 90,
           "history_record_found": true
         }
@@ -693,19 +693,13 @@
       "position": 4,
       "matches_analyzed": 5,
       "last_five_minutes": [
-        84,
         78,
         90,
         71,
-        64
+        64,
+        27
       ],
       "fixture_details": [
-        {
-          "fixture_id": 115,
-          "gameweek": 12,
-          "minutes": 84,
-          "history_record_found": true
-        },
         {
           "fixture_id": 122,
           "gameweek": 13,
@@ -729,74 +723,80 @@
           "gameweek": 16,
           "minutes": 64,
           "history_record_found": true
+        },
+        {
+          "fixture_id": 170,
+          "gameweek": 17,
+          "minutes": 27,
+          "history_record_found": true
         }
       ],
       "missing_history_records": 0,
-      "average_minutes": 77.4,
-      "weighted_minutes": 74.3,
-      "expected_minutes": 74.3,
+      "average_minutes": 66,
+      "weighted_minutes": 57.5,
+      "expected_minutes": 57.5,
       "appearance_rate": 1.0,
-      "sixty_minute_rate": 1.0,
-      "minutes_trend": -6,
+      "sixty_minute_rate": 0.8,
+      "minutes_trend": -30,
       "missed_recently": false,
-      "rotation_risk": "Low",
+      "rotation_risk": "Medium",
       "status": "a",
       "news": ""
     },
     {
-      "id": 173,
-      "name": "Thomas",
-      "club_id": 7,
+      "id": 31,
+      "name": "Konsa",
+      "club_id": 1,
       "position": 2,
       "matches_analyzed": 5,
       "last_five_minutes": [
+        0,
         90,
+        0,
         90,
-        90,
-        90,
-        90
+        0
       ],
       "fixture_details": [
         {
-          "fixture_id": 117,
-          "gameweek": 12,
-          "minutes": 90,
-          "history_record_found": true
-        },
-        {
-          "fixture_id": 125,
+          "fixture_id": 123,
           "gameweek": 13,
-          "minutes": 90,
+          "minutes": 0,
           "history_record_found": true
         },
         {
-          "fixture_id": 137,
+          "fixture_id": 140,
           "gameweek": 14,
           "minutes": 90,
           "history_record_found": true
         },
         {
-          "fixture_id": 143,
+          "fixture_id": 141,
           "gameweek": 15,
+          "minutes": 0,
+          "history_record_found": true
+        },
+        {
+          "fixture_id": 151,
+          "gameweek": 16,
           "minutes": 90,
           "history_record_found": true
         },
         {
-          "fixture_id": 152,
-          "gameweek": 16,
-          "minutes": 90,
+          "fixture_id": 163,
+          "gameweek": 17,
+          "minutes": 0,
           "history_record_found": true
         }
       ],
       "missing_history_records": 0,
-      "average_minutes": 90,
-      "weighted_minutes": 90.0,
-      "expected_minutes": 90,
-      "appearance_rate": 1.0,
-      "sixty_minute_rate": 1.0,
-      "minutes_trend": 0,
-      "missed_recently": false,
-      "rotation_risk": "Low",
+      "average_minutes": 36,
+      "weighted_minutes": 36.0,
+      "expected_minutes": 36.0,
+      "appearance_rate": 0.4,
+      "sixty_minute_rate": 0.4,
+      "minutes_trend": -15,
+      "missed_recently": true,
+      "rotation_risk": "High",
       "status": "a",
       "news": ""
     },
@@ -808,18 +808,12 @@
       "matches_analyzed": 5,
       "last_five_minutes": [
         90,
-        90,
         68,
         90,
-        6
+        6,
+        45
       ],
       "fixture_details": [
-        {
-          "fixture_id": 119,
-          "gameweek": 12,
-          "minutes": 90,
-          "history_record_found": true
-        },
         {
           "fixture_id": 126,
           "gameweek": 13,
@@ -843,15 +837,21 @@
           "gameweek": 16,
           "minutes": 6,
           "history_record_found": true
+        },
+        {
+          "fixture_id": 168,
+          "gameweek": 17,
+          "minutes": 45,
+          "history_record_found": true
         }
       ],
       "missing_history_records": 0,
-      "average_minutes": 68.8,
-      "weighted_minutes": 57.6,
-      "expected_minutes": 57.6,
+      "average_minutes": 59.8,
+      "weighted_minutes": 49.7,
+      "expected_minutes": 49.7,
       "appearance_rate": 1.0,
-      "sixty_minute_rate": 0.8,
-      "minutes_trend": -35.3,
+      "sixty_minute_rate": 0.6,
+      "minutes_trend": -32,
       "missed_recently": false,
       "rotation_risk": "Medium",
       "status": "a",

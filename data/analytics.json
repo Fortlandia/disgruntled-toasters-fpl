@@ -221,13 +221,13 @@
       "position": 4,
       "price": 7.5,
       "form": 5.7,
-      "xgi_per90": 0.47,
+      "xgi_per90": 0.46,
       "fixture": "Crystal Palace",
       "home": false,
       "difficulty": 2,
       "status": "a",
       "news": "",
-      "score": 21.73
+      "score": 21.69
     },
     {
       "id": 515,
@@ -317,7 +317,7 @@
       "difficulty": 2,
       "status": "a",
       "news": "",
-      "score": 19.96
+      "score": 19.95
     },
     {
       "id": 504,
@@ -440,6 +440,21 @@
       "score": 18.25
     },
     {
+      "id": 647,
+      "name": "Osorio",
+      "club": "Crystal Palace",
+      "position": 3,
+      "price": 5.4,
+      "form": 5.7,
+      "xgi_per90": 0.57,
+      "fixture": "Arsenal",
+      "home": true,
+      "difficulty": 4,
+      "status": "a",
+      "news": "",
+      "score": 18.25
+    },
+    {
       "id": 138,
       "name": "Kostoulas",
       "club": "Brighton",
@@ -483,21 +498,6 @@
       "status": "a",
       "news": "",
       "score": 18.0
-    },
-    {
-      "id": 647,
-      "name": "Osorio",
-      "club": "Crystal Palace",
-      "position": 3,
-      "price": 5.4,
-      "form": 5.7,
-      "xgi_per90": 0.52,
-      "fixture": "Arsenal",
-      "home": true,
-      "difficulty": 4,
-      "status": "a",
-      "news": "",
-      "score": 17.99
     },
     {
       "id": 328,
@@ -727,21 +727,6 @@
       "score": 21.89
     },
     {
-      "id": 26,
-      "name": "Havertz",
-      "club": "Arsenal",
-      "position": 4,
-      "price": 7.5,
-      "form": 5.7,
-      "xgi_per90": 0.47,
-      "fixture": "Crystal Palace",
-      "home": false,
-      "difficulty": 2,
-      "status": "a",
-      "news": "",
-      "score": 21.73
-    },
-    {
       "id": 346,
       "name": "Calvert-Lewin",
       "club": "Leeds",
@@ -755,6 +740,21 @@
       "status": "a",
       "news": "",
       "score": 21.73
+    },
+    {
+      "id": 26,
+      "name": "Havertz",
+      "club": "Arsenal",
+      "position": 4,
+      "price": 7.5,
+      "form": 5.7,
+      "xgi_per90": 0.46,
+      "fixture": "Crystal Palace",
+      "home": false,
+      "difficulty": 2,
+      "status": "a",
+      "news": "",
+      "score": 21.69
     },
     {
       "id": 515,
@@ -874,7 +874,7 @@
       "difficulty": 2,
       "status": "a",
       "news": "",
-      "score": 19.96
+      "score": 19.95
     },
     {
       "id": 504,
@@ -1027,6 +1027,21 @@
       "score": 18.25
     },
     {
+      "id": 647,
+      "name": "Osorio",
+      "club": "Crystal Palace",
+      "position": 3,
+      "price": 5.4,
+      "form": 5.7,
+      "xgi_per90": 0.57,
+      "fixture": "Arsenal",
+      "home": true,
+      "difficulty": 4,
+      "status": "a",
+      "news": "",
+      "score": 18.25
+    },
+    {
       "id": 366,
       "name": "Wirtz",
       "club": "Liverpool",
@@ -1100,21 +1115,6 @@
       "status": "a",
       "news": "",
       "score": 18.0
-    },
-    {
-      "id": 647,
-      "name": "Osorio",
-      "club": "Crystal Palace",
-      "position": 3,
-      "price": 5.4,
-      "form": 5.7,
-      "xgi_per90": 0.52,
-      "fixture": "Arsenal",
-      "home": true,
-      "difficulty": 4,
-      "status": "a",
-      "news": "",
-      "score": 17.99
     },
     {
       "id": 328,
@@ -1909,7 +1909,7 @@
       "difficulty": 4,
       "status": "a",
       "news": "",
-      "score": 14.95
+      "score": 14.96
     },
     {
       "id": 144,
@@ -2353,13 +2353,13 @@
       "position": 3,
       "price": 5.6,
       "form": 1.7,
-      "xgi_per90": 0.47,
+      "xgi_per90": 0.46,
       "fixture": "Crystal Palace",
       "home": false,
       "difficulty": 2,
       "status": "a",
       "news": "",
-      "score": 13.74
+      "score": 13.72
     },
     {
       "id": 343,
@@ -3362,8 +3362,8 @@
       "fixture": "Man Utd",
       "home": false,
       "difficulty": 3,
-      "status": "a",
-      "news": "",
+      "status": "d",
+      "news": "Knee injury - 75% chance of playing",
       "score": 11.94
     },
     {
@@ -3484,7 +3484,7 @@
       "difficulty": 4,
       "status": "a",
       "news": "",
-      "score": 11.8
+      "score": 11.81
     },
     {
       "id": 136,
@@ -3530,21 +3530,6 @@
       "status": "a",
       "news": "",
       "score": 11.68
-    },
-    {
-      "id": 20,
-      "name": "Dowman",
-      "club": "Arsenal",
-      "position": 3,
-      "price": 5.2,
-      "form": 0.5,
-      "xgi_per90": 0.53,
-      "fixture": "Crystal Palace",
-      "home": false,
-      "difficulty": 2,
-      "status": "a",
-      "news": "",
-      "score": 11.67
     },
     {
       "id": 67,
@@ -3710,6 +3695,21 @@
       "status": "a",
       "news": "",
       "score": 11.5
+    },
+    {
+      "id": 20,
+      "name": "Dowman",
+      "club": "Arsenal",
+      "position": 3,
+      "price": 5.2,
+      "form": 0.5,
+      "xgi_per90": 0.5,
+      "fixture": "Crystal Palace",
+      "home": false,
+      "difficulty": 2,
+      "status": "a",
+      "news": "",
+      "score": 11.49
     },
     {
       "id": 589,
@@ -5332,6 +5332,21 @@
       "score": 8.91
     },
     {
+      "id": 224,
+      "name": "Nketiah",
+      "club": "Crystal Palace",
+      "position": 4,
+      "price": 5.2,
+      "form": 0.7,
+      "xgi_per90": 0.7,
+      "fixture": "Arsenal",
+      "home": true,
+      "difficulty": 4,
+      "status": "a",
+      "news": "",
+      "score": 8.89
+    },
+    {
       "id": 632,
       "name": "Ansah",
       "club": "Hull City",
@@ -5360,21 +5375,6 @@
       "status": "d",
       "news": "Knee injury - 25% chance of playing",
       "score": 8.85
-    },
-    {
-      "id": 224,
-      "name": "Nketiah",
-      "club": "Crystal Palace",
-      "position": 4,
-      "price": 5.2,
-      "form": 0.7,
-      "xgi_per90": 0.69,
-      "fixture": "Arsenal",
-      "home": true,
-      "difficulty": 4,
-      "status": "a",
-      "news": "",
-      "score": 8.83
     },
     {
       "id": 471,

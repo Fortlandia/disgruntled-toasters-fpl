@@ -534,22 +534,6 @@
       "news": ""
     },
     {
-      "id": 20,
-      "name": "Dowman",
-      "club": "Arsenal",
-      "position": 3,
-      "price": 5.2,
-      "opponent": "Crystal Palace",
-      "home": false,
-      "difficulty": 2,
-      "expected_minutes": 90,
-      "xg90": 0.432,
-      "xa90": 0.102,
-      "projected_points": 4.84,
-      "status": "a",
-      "news": ""
-    },
-    {
       "id": 480,
       "name": "Gibbs-White",
       "club": "Nott'm Forest",
@@ -610,6 +594,22 @@
       "xg90": 0.127,
       "xa90": 0.133,
       "projected_points": 4.65,
+      "status": "a",
+      "news": ""
+    },
+    {
+      "id": 20,
+      "name": "Dowman",
+      "club": "Arsenal",
+      "position": 3,
+      "price": 5.2,
+      "opponent": "Crystal Palace",
+      "home": false,
+      "difficulty": 2,
+      "expected_minutes": 90,
+      "xg90": 0.395,
+      "xa90": 0.102,
+      "projected_points": 4.63,
       "status": "a",
       "news": ""
     },
@@ -784,8 +784,8 @@
       "difficulty": 2,
       "expected_minutes": 90,
       "xg90": 0.292,
-      "xa90": 0.177,
-      "projected_points": 4.43,
+      "xa90": 0.173,
+      "projected_points": 4.42,
       "status": "a",
       "news": ""
     },
@@ -896,7 +896,7 @@
       "difficulty": 2,
       "expected_minutes": 81.4,
       "xg90": 0.241,
-      "xa90": 0.27,
+      "xa90": 0.269,
       "projected_points": 4.36,
       "status": "a",
       "news": ""
