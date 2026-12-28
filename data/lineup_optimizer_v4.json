@@ -14,21 +14,21 @@
         "opponent": "Crystal Palace",
         "home": false,
         "difficulty": 2,
-        "expected_minutes": 85.8,
+        "expected_minutes": 88.8,
         "xg90": 0.0,
         "xa90": 0.001,
-        "projected_points": 3.28,
+        "projected_points": 3.42,
         "status": "a",
         "news": "",
-        "strength_adjusted_points": 3.56,
-        "opponent_adjustment": 0.11,
+        "strength_adjusted_points": 3.59,
+        "opponent_adjustment": 0.12,
         "opponent_league_position": 18,
         "opponent_attack_index": 0.979,
         "opponent_defensive_vulnerability_index": 1.493,
-        "v3_points": 3.39,
-        "original_expected_minutes": 85.8,
+        "v3_points": 3.54,
+        "original_expected_minutes": 88.8,
         "recent_expected_minutes": 90,
-        "minutes_adjustment_factor": 1.049,
+        "minutes_adjustment_factor": 1.014,
         "rotation_risk": "Low",
         "recent_minutes": [
           90,
@@ -37,7 +37,7 @@
           90,
           90
         ],
-        "minutes_adjusted_points": 3.56
+        "minutes_adjusted_points": 3.59
       },
       {
         "id": 115,
@@ -186,16 +186,16 @@
         "difficulty": 2,
         "expected_minutes": 88.8,
         "xg90": 0.243,
-        "xa90": 0.147,
-        "projected_points": 4.26,
+        "xa90": 0.145,
+        "projected_points": 4.31,
         "status": "a",
         "news": "",
-        "strength_adjusted_points": 4.69,
-        "opponent_adjustment": 0.37,
+        "strength_adjusted_points": 4.75,
+        "opponent_adjustment": 0.38,
         "opponent_league_position": 15,
         "opponent_attack_index": 0.819,
         "opponent_defensive_vulnerability_index": 1.364,
-        "v3_points": 4.63,
+        "v3_points": 4.69,
         "original_expected_minutes": 88.8,
         "recent_expected_minutes": 90,
         "minutes_adjustment_factor": 1.014,
@@ -207,7 +207,7 @@
           90,
           90
         ],
-        "minutes_adjusted_points": 4.69
+        "minutes_adjusted_points": 4.75
       },
       {
         "id": 366,
@@ -380,7 +380,7 @@
         "minutes_adjusted_points": 4.85
       }
     ],
-    "projected_points": 48.88
+    "projected_points": 48.97
   },
   "bench": [
     {
@@ -395,15 +395,15 @@
       "expected_minutes": 90,
       "xg90": 0.071,
       "xa90": 0.096,
-      "projected_points": 3.73,
+      "projected_points": 3.75,
       "status": "a",
       "news": "",
-      "strength_adjusted_points": 3.1,
+      "strength_adjusted_points": 3.11,
       "opponent_adjustment": 0.14,
       "opponent_league_position": 20,
       "opponent_attack_index": 0.947,
       "opponent_defensive_vulnerability_index": 1.397,
-      "v3_points": 3.87,
+      "v3_points": 3.89,
       "original_expected_minutes": 90,
       "recent_expected_minutes": 57.6,
       "minutes_adjustment_factor": 0.8,
@@ -415,7 +415,7 @@
         90,
         6
       ],
-      "minutes_adjusted_points": 3.1
+      "minutes_adjusted_points": 3.11
     },
     {
       "id": 31,
@@ -588,12 +588,12 @@
     ],
     "minutes_adjusted_points": 5.9
   },
-  "captain_adjusted_total": 55.05,
+  "captain_adjusted_total": 55.14,
   "comparison_to_v3": {
     "previous_formation": "3-5-2",
     "new_formation": "3-5-2",
-    "previous_projected_points": 49.3,
-    "new_projected_points": 48.88,
+    "previous_projected_points": 49.53,
+    "new_projected_points": 48.97,
     "players_added": [
       "Thomas",
       "Muharemović"
@@ -644,8 +644,8 @@
     },
     {
       "name": "Rogers",
-      "v3_points": 4.63,
-      "v4_points": 4.69,
+      "v3_points": 4.69,
+      "v4_points": 4.75,
       "original_expected_minutes": 88.8,
       "recent_expected_minutes": 90,
       "adjustment_factor": 1.014,
@@ -662,8 +662,8 @@
     },
     {
       "name": "N.Williams",
-      "v3_points": 3.87,
-      "v4_points": 3.1,
+      "v3_points": 3.89,
+      "v4_points": 3.11,
       "original_expected_minutes": 90,
       "recent_expected_minutes": 57.6,
       "adjustment_factor": 0.8,
@@ -706,21 +706,21 @@
       "rotation_risk": "Low"
     },
     {
+      "name": "Raya",
+      "v3_points": 3.54,
+      "v4_points": 3.59,
+      "original_expected_minutes": 88.8,
+      "recent_expected_minutes": 90,
+      "adjustment_factor": 1.014,
+      "rotation_risk": "Low"
+    },
+    {
       "name": "Thomas",
       "v3_points": 3.44,
       "v4_points": 3.55,
       "original_expected_minutes": 87.1,
       "recent_expected_minutes": 90,
       "adjustment_factor": 1.033,
-      "rotation_risk": "Low"
-    },
-    {
-      "name": "Raya",
-      "v3_points": 3.39,
-      "v4_points": 3.56,
-      "original_expected_minutes": 85.8,
-      "recent_expected_minutes": 90,
-      "adjustment_factor": 1.049,
       "rotation_risk": "Low"
     },
     {
