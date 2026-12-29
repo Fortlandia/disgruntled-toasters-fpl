@@ -13,11 +13,11 @@
         "position": 1,
         "price": 4.5,
         "minutes": 1530,
-        "form": 2.7,
+        "form": 2.8,
         "xgi_per90": 0.0,
         "average_fixture_difficulty": 2.8,
         "fixtures_evaluated": 5,
-        "score": 11.8,
+        "score": 12.0,
         "already_owned": true,
         "club_full": true
       },
@@ -29,11 +29,11 @@
         "position": 2,
         "price": 5.8,
         "minutes": 1394,
-        "form": 6.5,
+        "form": 7.4,
         "xgi_per90": 0.5,
         "average_fixture_difficulty": 3.2,
         "fixtures_evaluated": 5,
-        "score": 21.12,
+        "score": 22.92,
         "already_owned": true,
         "club_full": false
       },
@@ -70,38 +70,6 @@
         "club_full": false
       },
       {
-        "id": 366,
-        "name": "Wirtz",
-        "club": "Liverpool",
-        "club_id": 14,
-        "position": 3,
-        "price": 8.1,
-        "minutes": 1340,
-        "form": 4.8,
-        "xgi_per90": 0.51,
-        "average_fixture_difficulty": 2.6,
-        "fixtures_evaluated": 5,
-        "score": 18.94,
-        "already_owned": true,
-        "club_full": false
-      },
-      {
-        "id": 368,
-        "name": "Szoboszlai",
-        "club": "Liverpool",
-        "club_id": 14,
-        "position": 3,
-        "price": 6.9,
-        "minutes": 1188,
-        "form": 4.8,
-        "xgi_per90": 0.49,
-        "average_fixture_difficulty": 2.6,
-        "fixtures_evaluated": 5,
-        "score": 18.83,
-        "already_owned": true,
-        "club_full": false
-      },
-      {
         "id": 124,
         "name": "Groß",
         "club": "Brighton",
@@ -109,11 +77,27 @@
         "position": 3,
         "price": 6.4,
         "minutes": 1510,
-        "form": 4.8,
+        "form": 5.4,
         "xgi_per90": 0.57,
         "average_fixture_difficulty": 3.2,
         "fixtures_evaluated": 5,
-        "score": 18.05,
+        "score": 19.25,
+        "already_owned": true,
+        "club_full": false
+      },
+      {
+        "id": 366,
+        "name": "Wirtz",
+        "club": "Liverpool",
+        "club_id": 14,
+        "position": 3,
+        "price": 8.1,
+        "minutes": 1340,
+        "form": 4.4,
+        "xgi_per90": 0.51,
+        "average_fixture_difficulty": 2.6,
+        "fixtures_evaluated": 5,
+        "score": 18.14,
         "already_owned": true,
         "club_full": false
       },
@@ -134,6 +118,22 @@
         "club_full": false
       },
       {
+        "id": 368,
+        "name": "Szoboszlai",
+        "club": "Liverpool",
+        "club_id": 14,
+        "position": 3,
+        "price": 6.9,
+        "minutes": 1188,
+        "form": 3.8,
+        "xgi_per90": 0.49,
+        "average_fixture_difficulty": 2.6,
+        "fixtures_evaluated": 5,
+        "score": 16.83,
+        "already_owned": true,
+        "club_full": false
+      },
+      {
         "id": 68,
         "name": "Tavernier",
         "club": "Bournemouth",
@@ -141,11 +141,11 @@
         "position": 3,
         "price": 6.7,
         "minutes": 1364,
-        "form": 3.3,
+        "form": 2.0,
         "xgi_per90": 0.55,
         "average_fixture_difficulty": 2.8,
         "fixtures_evaluated": 5,
-        "score": 15.74,
+        "score": 13.14,
         "already_owned": true,
         "club_full": true
       },
@@ -182,7 +182,7 @@
         "club_full": false
       }
     ],
-    "score": 197.49
+    "score": 195.29
   },
   "bench": [
     {
@@ -193,11 +193,11 @@
       "position": 4,
       "price": 6.6,
       "minutes": 1341,
-      "form": 2.7,
+      "form": 1.8,
       "xgi_per90": 0.52,
       "average_fixture_difficulty": 2.8,
       "fixtures_evaluated": 5,
-      "score": 14.39,
+      "score": 12.59,
       "already_owned": true,
       "club_full": true
     },
@@ -274,11 +274,11 @@
     "position": 2,
     "price": 5.8,
     "minutes": 1394,
-    "form": 6.5,
+    "form": 7.4,
     "xgi_per90": 0.5,
     "average_fixture_difficulty": 3.2,
     "fixtures_evaluated": 5,
-    "score": 21.12,
+    "score": 22.92,
     "already_owned": true,
     "club_full": false
   }
