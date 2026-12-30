@@ -27,7 +27,7 @@
         "club": "Brighton",
         "club_id": 5,
         "position": 2,
-        "price": 5.8,
+        "price": 5.9,
         "minutes": 1461,
         "form": 6.5,
         "xgi_per90": 0.48,
@@ -78,10 +78,10 @@
         "price": 6.4,
         "minutes": 1600,
         "form": 5.3,
-        "xgi_per90": 0.56,
+        "xgi_per90": 0.58,
         "average_fixture_difficulty": 3.2,
         "fixtures_evaluated": 5,
-        "score": 19.01,
+        "score": 19.1,
         "already_owned": true,
         "club_full": false
       },
@@ -91,7 +91,7 @@
         "club": "Liverpool",
         "club_id": 14,
         "position": 3,
-        "price": 8.1,
+        "price": 8.0,
         "minutes": 1340,
         "form": 3.7,
         "xgi_per90": 0.51,
@@ -155,7 +155,7 @@
         "club": "Leeds",
         "club_id": 13,
         "position": 4,
-        "price": 6.5,
+        "price": 6.6,
         "minutes": 1545,
         "form": 6.0,
         "xgi_per90": 0.69,
@@ -171,7 +171,7 @@
         "club": "Arsenal",
         "club_id": 1,
         "position": 4,
-        "price": 7.5,
+        "price": 7.6,
         "minutes": 1232,
         "form": 4.3,
         "xgi_per90": 0.46,
@@ -182,7 +182,7 @@
         "club_full": false
       }
     ],
-    "score": 189.78
+    "score": 189.87
   },
   "bench": [
     {
@@ -272,7 +272,7 @@
     "club": "Leeds",
     "club_id": 13,
     "position": 4,
-    "price": 6.5,
+    "price": 6.6,
     "minutes": 1545,
     "form": 6.0,
     "xgi_per90": 0.69,
