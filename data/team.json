@@ -21,9 +21,9 @@
             "last_rank": 43760,
             "league_id": 13,
             "phase": 1,
-            "rank": 43606,
+            "rank": 43607,
             "rank_count": 116699,
-            "rank_sort": 43610,
+            "rank_sort": 43611,
             "total": 1008
           },
           {
@@ -32,9 +32,9 @@
             "last_rank": 72556,
             "league_id": 13,
             "phase": 6,
-            "rank": 71609,
+            "rank": 71611,
             "rank_count": 116699,
-            "rank_sort": 71617,
+            "rank_sort": 71619,
             "total": 300
           },
           {
@@ -43,9 +43,9 @@
             "last_rank": 46981,
             "league_id": 13,
             "phase": 12,
-            "rank": 46771,
+            "rank": 46772,
             "rank_count": 116699,
-            "rank_sort": 46807,
+            "rank_sort": 46808,
             "total": 165
           }
         ],
@@ -59,7 +59,7 @@
         "entry_can_leave": false,
         "entry_last_rank": 43760,
         "entry_percentile_rank": 40,
-        "entry_rank": 43606,
+        "entry_rank": 43607,
         "featured_entry_ids": [],
         "has_cup": true,
         "id": 13,
@@ -150,9 +150,9 @@
             "last_rank": 5116734,
             "league_id": 276,
             "phase": 6,
-            "rank": 4526037,
+            "rank": 4526031,
             "rank_count": 8881616,
-            "rank_sort": 4526818,
+            "rank_sort": 4526812,
             "total": 300
           },
           {
@@ -161,9 +161,9 @@
             "last_rank": 3342326,
             "league_id": 276,
             "phase": 12,
-            "rank": 2542899,
+            "rank": 2542892,
             "rank_count": 8881616,
-            "rank_sort": 2544904,
+            "rank_sort": 2544897,
             "total": 165
           }
         ],
@@ -209,9 +209,9 @@
             "last_rank": 6024629,
             "league_id": 314,
             "phase": 6,
-            "rank": 5276052,
+            "rank": 5276045,
             "rank_count": 11443250,
-            "rank_sort": 5276833,
+            "rank_sort": 5276826,
             "total": 300
           },
           {
@@ -220,9 +220,9 @@
             "last_rank": 3828545,
             "league_id": 314,
             "phase": 12,
-            "rank": 2890628,
+            "rank": 2890621,
             "rank_count": 11443250,
-            "rank_sort": 2892633,
+            "rank_sort": 2892626,
             "total": 165
           }
         ],
@@ -375,9 +375,9 @@
             "last_rank": 836224,
             "league_id": 431170,
             "phase": 1,
-            "rank": 776987,
+            "rank": 777826,
             "rank_count": 3054909,
-            "rank_sort": 777158,
+            "rank_sort": 777997,
             "total": 1008
           },
           {
@@ -386,9 +386,9 @@
             "last_rank": 1727581,
             "league_id": 431170,
             "phase": 6,
-            "rank": 1534541,
+            "rank": 1536176,
             "rank_count": 3054909,
-            "rank_sort": 1534821,
+            "rank_sort": 1536456,
             "total": 300
           },
           {
@@ -397,9 +397,9 @@
             "last_rank": 1120756,
             "league_id": 431170,
             "phase": 12,
-            "rank": 863919,
+            "rank": 865058,
             "rank_count": 3054909,
-            "rank_sort": 864687,
+            "rank_sort": 865827,
             "total": 165
           }
         ],
@@ -413,7 +413,7 @@
         "entry_can_leave": false,
         "entry_last_rank": 836224,
         "entry_percentile_rank": 30,
-        "entry_rank": 776987,
+        "entry_rank": 777826,
         "featured_entry_ids": [],
         "has_cup": false,
         "id": 431170,
@@ -434,9 +434,9 @@
             "last_rank": 1601006,
             "league_id": 2430021,
             "phase": 1,
-            "rank": 1377571,
+            "rank": 1377572,
             "rank_count": 11443250,
-            "rank_sort": 1378314,
+            "rank_sort": 1378315,
             "total": 724
           },
           {
@@ -445,9 +445,9 @@
             "last_rank": 6024629,
             "league_id": 2430021,
             "phase": 6,
-            "rank": 5276052,
+            "rank": 5276045,
             "rank_count": 11443250,
-            "rank_sort": 5276833,
+            "rank_sort": 5276826,
             "total": 300
           },
           {
@@ -456,9 +456,9 @@
             "last_rank": 3828545,
             "league_id": 2430021,
             "phase": 12,
-            "rank": 2890628,
+            "rank": 2890621,
             "rank_count": 11443250,
-            "rank_sort": 2892633,
+            "rank_sort": 2892626,
             "total": 165
           }
         ],
@@ -472,7 +472,7 @@
         "entry_can_leave": false,
         "entry_last_rank": 1601006,
         "entry_percentile_rank": 15,
-        "entry_rank": 1377571,
+        "entry_rank": 1377572,
         "featured_entry_ids": [],
         "has_cup": false,
         "id": 2430021,
@@ -583,6 +583,6 @@
   "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/2859977/0e815eb9-2afa-4e66-b2e0-0df613deaf5f.png",
   "summary_overall_points": 1008,
   "summary_event_points": 23,
-  "summary_event_rank": 1900112,
+  "summary_event_rank": 1900108,
   "summary_overall_rank": 2556910
 }
