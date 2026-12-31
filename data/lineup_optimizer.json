@@ -1,5 +1,5 @@
 {
-  "gameweek": 18,
+  "gameweek": 19,
   "squad_source_gameweek": 18,
   "methodology": "Formation optimization using five-week heuristic scouting scores. Not projected FPL points. Players excluded from the rankings due to availability or minimum minutes are not considered. Results require manual review.",
   "recommended_lineup": {
@@ -47,9 +47,9 @@
         "minutes": 1620,
         "form": 4.3,
         "xgi_per90": 0.09,
-        "average_fixture_difficulty": 3.2,
+        "average_fixture_difficulty": 3.0,
         "fixtures_evaluated": 5,
-        "score": 14.66,
+        "score": 15.06,
         "already_owned": true,
         "club_full": false
       },
@@ -143,9 +143,9 @@
         "minutes": 1609,
         "form": 7.8,
         "xgi_per90": 0.83,
-        "average_fixture_difficulty": 3.2,
+        "average_fixture_difficulty": 3.4,
         "fixtures_evaluated": 5,
-        "score": 25.36,
+        "score": 24.96,
         "already_owned": true,
         "club_full": false
       },
@@ -159,9 +159,9 @@
         "minutes": 1545,
         "form": 6.0,
         "xgi_per90": 0.69,
-        "average_fixture_difficulty": 3.2,
+        "average_fixture_difficulty": 3.0,
         "fixtures_evaluated": 5,
-        "score": 21.03,
+        "score": 21.43,
         "already_owned": true,
         "club_full": false
       },
@@ -175,14 +175,14 @@
         "minutes": 1308,
         "form": 5.2,
         "xgi_per90": 0.47,
-        "average_fixture_difficulty": 2.6,
+        "average_fixture_difficulty": 3.2,
         "fixtures_evaluated": 5,
-        "score": 19.54,
+        "score": 18.34,
         "already_owned": true,
         "club_full": false
       }
     ],
-    "score": 208.98
+    "score": 208.18
   },
   "bench": [
     {
@@ -227,9 +227,9 @@
       "minutes": 1443,
       "form": 2.3,
       "xgi_per90": 0.17,
-      "average_fixture_difficulty": 3.2,
+      "average_fixture_difficulty": 3.4,
       "fixtures_evaluated": 5,
-      "score": 11.04,
+      "score": 10.64,
       "already_owned": true,
       "club_full": false
     },
@@ -243,9 +243,9 @@
       "minutes": 1599,
       "form": 2.2,
       "xgi_per90": 0.0,
-      "average_fixture_difficulty": 2.6,
+      "average_fixture_difficulty": 3.2,
       "fixtures_evaluated": 5,
-      "score": 11.2,
+      "score": 10.0,
       "already_owned": true,
       "club_full": false
     }
@@ -260,9 +260,9 @@
     "minutes": 1609,
     "form": 7.8,
     "xgi_per90": 0.83,
-    "average_fixture_difficulty": 3.2,
+    "average_fixture_difficulty": 3.4,
     "fixtures_evaluated": 5,
-    "score": 25.36,
+    "score": 24.96,
     "already_owned": true,
     "club_full": false
   },
