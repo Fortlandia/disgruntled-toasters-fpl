@@ -78,10 +78,10 @@
         "price": 8.0,
         "minutes": 1430,
         "form": 6.3,
-        "xgi_per90": 0.56,
+        "xgi_per90": 0.55,
         "average_fixture_difficulty": 2.6,
         "fixtures_evaluated": 5,
-        "score": 22.21,
+        "score": 22.17,
         "already_owned": true,
         "club_full": false
       },
@@ -93,11 +93,11 @@
         "position": 3,
         "price": 8.1,
         "minutes": 1600,
-        "form": 6.5,
+        "form": 6.3,
         "xgi_per90": 0.38,
         "average_fixture_difficulty": 2.6,
         "fixtures_evaluated": 5,
-        "score": 21.69,
+        "score": 21.29,
         "already_owned": true,
         "club_full": false
       },
@@ -110,10 +110,10 @@
         "price": 6.9,
         "minutes": 1278,
         "form": 5.0,
-        "xgi_per90": 0.5,
+        "xgi_per90": 0.51,
         "average_fixture_difficulty": 2.6,
         "fixtures_evaluated": 5,
-        "score": 19.28,
+        "score": 19.34,
         "already_owned": true,
         "club_full": false
       },
@@ -182,7 +182,7 @@
         "club_full": false
       }
     ],
-    "score": 209.36
+    "score": 208.98
   },
   "bench": [
     {
@@ -191,13 +191,13 @@
       "club": "Bournemouth",
       "club_id": 3,
       "position": 3,
-      "price": 6.7,
+      "price": 6.6,
       "minutes": 1391,
       "form": 1.8,
       "xgi_per90": 0.56,
       "average_fixture_difficulty": 2.8,
       "fixtures_evaluated": 5,
-      "score": 12.79,
+      "score": 12.8,
       "already_owned": true,
       "club_full": false
     },
@@ -275,10 +275,10 @@
     "price": 8.0,
     "minutes": 1430,
     "form": 6.3,
-    "xgi_per90": 0.56,
+    "xgi_per90": 0.55,
     "average_fixture_difficulty": 2.6,
     "fixtures_evaluated": 5,
-    "score": 22.21,
+    "score": 22.17,
     "already_owned": true,
     "club_full": false
   }
