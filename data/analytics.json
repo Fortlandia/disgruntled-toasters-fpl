@@ -587,8 +587,8 @@
       "fixture": "Hull City",
       "home": true,
       "difficulty": 3,
-      "status": "i",
-      "news": "Knee injury - Expected back 2 Jan",
+      "status": "d",
+      "news": "Knee injury - 50% chance of playing",
       "score": 82.5
     },
     {
@@ -1083,7 +1083,7 @@
       "home": true,
       "difficulty": 2,
       "status": "d",
-      "news": "Thigh injury - 25% chance of playing",
+      "news": "Hip injury - 25% chance of playing",
       "score": 18.75
     },
     {
@@ -3167,8 +3167,8 @@
       "fixture": "Coventry City",
       "home": true,
       "difficulty": 2,
-      "status": "a",
-      "news": "",
+      "status": "d",
+      "news": "Illness - 75% chance of playing",
       "score": 11.91
     },
     {
@@ -3227,8 +3227,8 @@
       "fixture": "Aston Villa",
       "home": true,
       "difficulty": 3,
-      "status": "a",
-      "news": "",
+      "status": "d",
+      "news": "Illness - 75% chance of playing",
       "score": 11.83
     },
     {
@@ -4307,8 +4307,8 @@
       "fixture": "Sunderland",
       "home": false,
       "difficulty": 3,
-      "status": "d",
-      "news": "Concussion - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "score": 9.61
     },
     {
@@ -4353,7 +4353,7 @@
       "home": true,
       "difficulty": 3,
       "status": "d",
-      "news": "Unspecified injury - 50% chance of playing",
+      "news": "Unspecified injury - 75% chance of playing",
       "score": 9.58
     },
     {
@@ -4368,7 +4368,7 @@
       "home": true,
       "difficulty": 2,
       "status": "d",
-      "news": "Knee injury - 50% chance of playing",
+      "news": "Knee injury - 25% chance of playing",
       "score": 9.45
     },
     {
@@ -5087,8 +5087,8 @@
       "fixture": "Coventry City",
       "home": true,
       "difficulty": 2,
-      "status": "i",
-      "news": "Foot injury - Unknown return date",
+      "status": "d",
+      "news": "Foot injury - 50% chance of playing",
       "score": 8.45
     },
     {
@@ -6363,7 +6363,7 @@
       "home": true,
       "difficulty": 3,
       "status": "d",
-      "news": "Muscular injury - 25% chance of playing",
+      "news": "Muscular injury - 50% chance of playing",
       "score": 7.13
     },
     {
@@ -6752,8 +6752,8 @@
       "fixture": "Sunderland",
       "home": false,
       "difficulty": 3,
-      "status": "i",
-      "news": "Calf injury - Unknown return date",
+      "status": "d",
+      "news": "Calf injury - 50% chance of playing",
       "score": 6.72
     },
     {
@@ -8208,7 +8208,7 @@
       "home": false,
       "difficulty": 5,
       "status": "d",
-      "news": "Unspecified injury - 75% chance of playing",
+      "news": "Hamstring injury - 50% chance of playing",
       "score": 5.04
     },
     {

@@ -630,22 +630,6 @@
       "news": ""
     },
     {
-      "id": 77,
-      "name": "Adli",
-      "club": "Bournemouth",
-      "position": 3,
-      "price": 4.8,
-      "opponent": "Aston Villa",
-      "home": true,
-      "difficulty": 3,
-      "expected_minutes": 90,
-      "xg90": 0.416,
-      "xa90": 0.229,
-      "projected_points": 4.76,
-      "status": "a",
-      "news": ""
-    },
-    {
       "id": 346,
       "name": "Calvert-Lewin",
       "club": "Leeds",
@@ -1042,6 +1026,22 @@
       "xg90": 0.322,
       "xa90": 0.239,
       "projected_points": 4.23,
+      "status": "a",
+      "news": ""
+    },
+    {
+      "id": 94,
+      "name": "Schade",
+      "club": "Brentford",
+      "position": 3,
+      "price": 5.7,
+      "opponent": "Crystal Palace",
+      "home": true,
+      "difficulty": 2,
+      "expected_minutes": 90,
+      "xg90": 0.322,
+      "xa90": 0.063,
+      "projected_points": 4.21,
       "status": "a",
       "news": ""
     }
