@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2027-01-01T17:23:21.709022+00:00",
+  "generated_utc": "2027-01-01T23:36:32.135751+00:00",
   "source": "Official FPL API via fetch_fpl.py; optional manually maintained football_calendar.json",
   "current_gameweek": 19,
-  "squad_source_gameweek": 18,
+  "squad_source_gameweek": 19,
   "lookahead_gameweeks": 6,
   "gameweeks": [
     {
@@ -62,8 +62,8 @@
             }
           ],
           "owned_players": [
-            "Tavernier",
-            "Petrović"
+            "Petrović",
+            "Tavernier"
           ]
         },
         {
@@ -253,8 +253,8 @@
             }
           ],
           "owned_players": [
-            "Wirtz",
-            "Szoboszlai"
+            "Szoboszlai",
+            "Wirtz"
           ]
         },
         {
@@ -416,8 +416,8 @@
             }
           ],
           "owned_players": [
-            "Tavernier",
-            "Petrović"
+            "Petrović",
+            "Tavernier"
           ]
         },
         {
@@ -607,8 +607,8 @@
             }
           ],
           "owned_players": [
-            "Wirtz",
-            "Szoboszlai"
+            "Szoboszlai",
+            "Wirtz"
           ]
         },
         {
@@ -770,8 +770,8 @@
             }
           ],
           "owned_players": [
-            "Tavernier",
-            "Petrović"
+            "Petrović",
+            "Tavernier"
           ]
         },
         {
@@ -961,8 +961,8 @@
             }
           ],
           "owned_players": [
-            "Wirtz",
-            "Szoboszlai"
+            "Szoboszlai",
+            "Wirtz"
           ]
         },
         {
@@ -1124,8 +1124,8 @@
             }
           ],
           "owned_players": [
-            "Tavernier",
-            "Petrović"
+            "Petrović",
+            "Tavernier"
           ]
         },
         {
@@ -1315,8 +1315,8 @@
             }
           ],
           "owned_players": [
-            "Wirtz",
-            "Szoboszlai"
+            "Szoboszlai",
+            "Wirtz"
           ]
         },
         {
@@ -1478,8 +1478,8 @@
             }
           ],
           "owned_players": [
-            "Tavernier",
-            "Petrović"
+            "Petrović",
+            "Tavernier"
           ]
         },
         {
@@ -1669,8 +1669,8 @@
             }
           ],
           "owned_players": [
-            "Wirtz",
-            "Szoboszlai"
+            "Szoboszlai",
+            "Wirtz"
           ]
         },
         {
@@ -1832,8 +1832,8 @@
             }
           ],
           "owned_players": [
-            "Tavernier",
-            "Petrović"
+            "Petrović",
+            "Tavernier"
           ]
         },
         {
@@ -2023,8 +2023,8 @@
             }
           ],
           "owned_players": [
-            "Wirtz",
-            "Szoboszlai"
+            "Szoboszlai",
+            "Wirtz"
           ]
         },
         {

@@ -288,59 +288,59 @@
       "news": ""
     },
     {
-      "id": 68,
-      "name": "Tavernier",
-      "club_id": 3,
+      "id": 368,
+      "name": "Szoboszlai",
+      "club_id": 14,
       "position": 3,
       "matches_analyzed": 5,
       "last_five_minutes": [
-        75,
-        71,
-        80,
         90,
-        27
+        90,
+        77,
+        90,
+        90
       ],
       "fixture_details": [
         {
-          "fixture_id": 132,
+          "fixture_id": 134,
           "gameweek": 14,
-          "minutes": 75,
+          "minutes": 90,
           "history_record_found": true
         },
         {
-          "fixture_id": 141,
+          "fixture_id": 148,
           "gameweek": 15,
-          "minutes": 71,
+          "minutes": 90,
           "history_record_found": true
         },
         {
-          "fixture_id": 152,
+          "fixture_id": 157,
           "gameweek": 16,
-          "minutes": 80,
+          "minutes": 77,
           "history_record_found": true
         },
         {
-          "fixture_id": 170,
+          "fixture_id": 166,
           "gameweek": 17,
           "minutes": 90,
           "history_record_found": true
         },
         {
-          "fixture_id": 173,
+          "fixture_id": 171,
           "gameweek": 18,
-          "minutes": 27,
+          "minutes": 90,
           "history_record_found": true
         }
       ],
       "missing_history_records": 0,
-      "average_minutes": 68.6,
-      "weighted_minutes": 63.5,
-      "expected_minutes": 63.5,
+      "average_minutes": 87.4,
+      "weighted_minutes": 87.4,
+      "expected_minutes": 87.4,
       "appearance_rate": 1.0,
-      "sixty_minute_rate": 0.8,
-      "minutes_trend": -7.3,
+      "sixty_minute_rate": 1.0,
+      "minutes_trend": -4.3,
       "missed_recently": false,
-      "rotation_risk": "Medium",
+      "rotation_risk": "Low",
       "status": "a",
       "news": ""
     },
@@ -687,59 +687,116 @@
       "news": ""
     },
     {
-      "id": 368,
-      "name": "Szoboszlai",
-      "club_id": 14,
-      "position": 3,
+      "id": 469,
+      "name": "N.Williams",
+      "club_id": 18,
+      "position": 2,
       "matches_analyzed": 5,
       "last_five_minutes": [
+        68,
         90,
-        90,
-        77,
-        90,
+        6,
+        45,
         90
       ],
       "fixture_details": [
         {
-          "fixture_id": 134,
+          "fixture_id": 139,
           "gameweek": 14,
-          "minutes": 90,
+          "minutes": 68,
           "history_record_found": true
         },
         {
-          "fixture_id": 148,
+          "fixture_id": 150,
           "gameweek": 15,
           "minutes": 90,
           "history_record_found": true
         },
         {
-          "fixture_id": 157,
+          "fixture_id": 159,
           "gameweek": 16,
-          "minutes": 77,
+          "minutes": 6,
           "history_record_found": true
         },
         {
-          "fixture_id": 166,
+          "fixture_id": 168,
           "gameweek": 17,
-          "minutes": 90,
+          "minutes": 45,
           "history_record_found": true
         },
         {
-          "fixture_id": 171,
+          "fixture_id": 179,
           "gameweek": 18,
           "minutes": 90,
           "history_record_found": true
         }
       ],
       "missing_history_records": 0,
-      "average_minutes": 87.4,
-      "weighted_minutes": 87.4,
-      "expected_minutes": 87.4,
+      "average_minutes": 59.8,
+      "weighted_minutes": 59.7,
+      "expected_minutes": 59.7,
       "appearance_rate": 1.0,
-      "sixty_minute_rate": 1.0,
-      "minutes_trend": -4.3,
+      "sixty_minute_rate": 0.6,
+      "minutes_trend": -32,
       "missed_recently": false,
-      "rotation_risk": "Low",
+      "rotation_risk": "Medium",
+      "status": "a",
+      "news": ""
+    },
+    {
+      "id": 68,
+      "name": "Tavernier",
+      "club_id": 3,
+      "position": 3,
+      "matches_analyzed": 5,
+      "last_five_minutes": [
+        75,
+        71,
+        80,
+        90,
+        27
+      ],
+      "fixture_details": [
+        {
+          "fixture_id": 132,
+          "gameweek": 14,
+          "minutes": 75,
+          "history_record_found": true
+        },
+        {
+          "fixture_id": 141,
+          "gameweek": 15,
+          "minutes": 71,
+          "history_record_found": true
+        },
+        {
+          "fixture_id": 152,
+          "gameweek": 16,
+          "minutes": 80,
+          "history_record_found": true
+        },
+        {
+          "fixture_id": 170,
+          "gameweek": 17,
+          "minutes": 90,
+          "history_record_found": true
+        },
+        {
+          "fixture_id": 173,
+          "gameweek": 18,
+          "minutes": 27,
+          "history_record_found": true
+        }
+      ],
+      "missing_history_records": 0,
+      "average_minutes": 68.6,
+      "weighted_minutes": 63.5,
+      "expected_minutes": 63.5,
+      "appearance_rate": 1.0,
+      "sixty_minute_rate": 0.8,
+      "minutes_trend": -7.3,
+      "missed_recently": false,
+      "rotation_risk": "Medium",
       "status": "a",
       "news": ""
     },
@@ -797,63 +854,6 @@
       "minutes_trend": 0,
       "missed_recently": false,
       "rotation_risk": "Low",
-      "status": "a",
-      "news": ""
-    },
-    {
-      "id": 469,
-      "name": "N.Williams",
-      "club_id": 18,
-      "position": 2,
-      "matches_analyzed": 5,
-      "last_five_minutes": [
-        68,
-        90,
-        6,
-        45,
-        90
-      ],
-      "fixture_details": [
-        {
-          "fixture_id": 139,
-          "gameweek": 14,
-          "minutes": 68,
-          "history_record_found": true
-        },
-        {
-          "fixture_id": 150,
-          "gameweek": 15,
-          "minutes": 90,
-          "history_record_found": true
-        },
-        {
-          "fixture_id": 159,
-          "gameweek": 16,
-          "minutes": 6,
-          "history_record_found": true
-        },
-        {
-          "fixture_id": 168,
-          "gameweek": 17,
-          "minutes": 45,
-          "history_record_found": true
-        },
-        {
-          "fixture_id": 179,
-          "gameweek": 18,
-          "minutes": 90,
-          "history_record_found": true
-        }
-      ],
-      "missing_history_records": 0,
-      "average_minutes": 59.8,
-      "weighted_minutes": 59.7,
-      "expected_minutes": 59.7,
-      "appearance_rate": 1.0,
-      "sixty_minute_rate": 0.6,
-      "minutes_trend": -32,
-      "missed_recently": false,
-      "rotation_risk": "Medium",
       "status": "a",
       "news": ""
     }
