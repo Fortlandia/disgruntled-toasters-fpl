@@ -91,7 +91,7 @@
         "club": "Liverpool",
         "club_id": 14,
         "position": 3,
-        "price": 8.1,
+        "price": 8.2,
         "minutes": 1430,
         "form": 4.7,
         "xgi_per90": 0.55,
@@ -142,10 +142,10 @@
         "price": 6.6,
         "minutes": 1635,
         "form": 7.7,
-        "xgi_per90": 0.73,
+        "xgi_per90": 0.72,
         "average_fixture_difficulty": 3.0,
         "fixtures_evaluated": 5,
-        "score": 25.03,
+        "score": 25.0,
         "already_owned": true,
         "club_full": false
       },
@@ -182,7 +182,7 @@
         "club_full": false
       }
     ],
-    "score": 198.07
+    "score": 198.04
   },
   "bench": [
     {
@@ -191,7 +191,7 @@
       "club": "Bournemouth",
       "club_id": 3,
       "position": 3,
-      "price": 6.6,
+      "price": 6.5,
       "minutes": 1391,
       "form": 1.7,
       "xgi_per90": 0.56,
@@ -259,10 +259,10 @@
     "price": 6.6,
     "minutes": 1635,
     "form": 7.7,
-    "xgi_per90": 0.73,
+    "xgi_per90": 0.72,
     "average_fixture_difficulty": 3.0,
     "fixtures_evaluated": 5,
-    "score": 25.03,
+    "score": 25.0,
     "already_owned": true,
     "club_full": false
   },

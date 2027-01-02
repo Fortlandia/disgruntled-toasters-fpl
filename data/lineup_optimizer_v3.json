@@ -114,7 +114,7 @@
         "name": "Wirtz",
         "club": "Liverpool",
         "position": 3,
-        "price": 8.1,
+        "price": 8.2,
         "opponent": "Coventry City",
         "home": true,
         "difficulty": 2,
@@ -156,7 +156,7 @@
         "name": "Tavernier",
         "club": "Bournemouth",
         "position": 3,
-        "price": 6.6,
+        "price": 6.5,
         "opponent": "Aston Villa",
         "home": true,
         "difficulty": 3,
@@ -203,12 +203,12 @@
         "home": true,
         "difficulty": 3,
         "expected_minutes": 86.1,
-        "xg90": 0.682,
+        "xg90": 0.677,
         "xa90": 0.043,
-        "projected_points": 5.07,
+        "projected_points": 5.05,
         "status": "a",
         "news": "",
-        "strength_adjusted_points": 5.05,
+        "strength_adjusted_points": 5.03,
         "opponent_adjustment": -0.02,
         "opponent_league_position": 14,
         "opponent_attack_index": 0.781,
@@ -236,7 +236,7 @@
         "opponent_defensive_vulnerability_index": 1.402
       }
     ],
-    "projected_points": 52.6
+    "projected_points": 52.58
   },
   "bench": [
     {
@@ -366,12 +366,12 @@
     "opponent_attack_index": 0.988,
     "opponent_defensive_vulnerability_index": 1.283
   },
-  "captain_adjusted_total": 58.57,
+  "captain_adjusted_total": 58.55,
   "comparison_to_v2": {
     "previous_formation": "3-5-2",
     "new_formation": "3-4-3",
-    "previous_projected_points": 50.92,
-    "new_projected_points": 52.6,
+    "previous_projected_points": 50.9,
+    "new_projected_points": 52.58,
     "players_added": [
       "Havertz"
     ],

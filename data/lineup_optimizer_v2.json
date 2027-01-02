@@ -90,7 +90,7 @@
         "name": "Wirtz",
         "club": "Liverpool",
         "position": 3,
-        "price": 8.1,
+        "price": 8.2,
         "opponent": "Coventry City",
         "home": true,
         "difficulty": 2,
@@ -122,7 +122,7 @@
         "name": "Tavernier",
         "club": "Bournemouth",
         "position": 3,
-        "price": 6.6,
+        "price": 6.5,
         "opponent": "Aston Villa",
         "home": true,
         "difficulty": 3,
@@ -175,14 +175,14 @@
         "home": true,
         "difficulty": 3,
         "expected_minutes": 86.1,
-        "xg90": 0.682,
+        "xg90": 0.677,
         "xa90": 0.043,
-        "projected_points": 5.07,
+        "projected_points": 5.05,
         "status": "a",
         "news": ""
       }
     ],
-    "projected_points": 50.92
+    "projected_points": 50.9
   },
   "bench": [
     {

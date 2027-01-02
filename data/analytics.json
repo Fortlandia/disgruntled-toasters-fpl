@@ -9,13 +9,13 @@
       "position": 4,
       "price": 6.6,
       "form": 7.7,
-      "xgi_per90": 0.73,
+      "xgi_per90": 0.72,
       "fixture": "Everton",
       "home": true,
       "difficulty": 3,
       "status": "a",
       "news": "",
-      "score": 25.03
+      "score": 25.0
     },
     {
       "id": 411,
@@ -67,7 +67,7 @@
       "name": "Wirtz",
       "club": "Liverpool",
       "position": 3,
-      "price": 8.1,
+      "price": 8.2,
       "form": 4.7,
       "xgi_per90": 0.55,
       "fixture": "Coventry City",
@@ -112,7 +112,7 @@
       "name": "Tavernier",
       "club": "Bournemouth",
       "position": 3,
-      "price": 6.6,
+      "price": 6.5,
       "form": 1.7,
       "xgi_per90": 0.56,
       "fixture": "Aston Villa",
@@ -279,7 +279,7 @@
       "name": "Delap",
       "club": "Nott'm Forest",
       "position": 4,
-      "price": 5.3,
+      "price": 5.4,
       "form": 4.7,
       "xgi_per90": 0.46,
       "fixture": "Fulham",
@@ -461,13 +461,13 @@
       "position": 3,
       "price": 4.8,
       "form": 5.0,
-      "xgi_per90": 0.27,
+      "xgi_per90": 0.26,
       "fixture": "Everton",
       "home": true,
       "difficulty": 3,
       "status": "a",
       "news": "",
-      "score": 17.33
+      "score": 17.32
     },
     {
       "id": 429,
@@ -504,7 +504,7 @@
       "name": "João Pedro",
       "club": "Chelsea",
       "position": 4,
-      "price": 7.8,
+      "price": 7.9,
       "form": 3.8,
       "xgi_per90": 0.73,
       "fixture": "Newcastle",
@@ -557,7 +557,7 @@
       "difficulty": 3,
       "status": "a",
       "news": "",
-      "score": 16.74
+      "score": 16.73
     },
     {
       "id": 85,
@@ -613,13 +613,13 @@
       "position": 4,
       "price": 6.6,
       "form": 7.7,
-      "xgi_per90": 0.73,
+      "xgi_per90": 0.72,
       "fixture": "Everton",
       "home": true,
       "difficulty": 3,
       "status": "a",
       "news": "",
-      "score": 25.03
+      "score": 25.0
     },
     {
       "id": 426,
@@ -776,7 +776,7 @@
       "name": "Wirtz",
       "club": "Liverpool",
       "position": 3,
-      "price": 8.1,
+      "price": 8.2,
       "form": 4.7,
       "xgi_per90": 0.55,
       "fixture": "Coventry City",
@@ -866,7 +866,7 @@
       "name": "Delap",
       "club": "Nott'm Forest",
       "position": 4,
-      "price": 5.3,
+      "price": 5.4,
       "form": 4.7,
       "xgi_per90": 0.46,
       "fixture": "Fulham",
@@ -1078,13 +1078,13 @@
       "position": 3,
       "price": 4.8,
       "form": 5.0,
-      "xgi_per90": 0.27,
+      "xgi_per90": 0.26,
       "fixture": "Everton",
       "home": true,
       "difficulty": 3,
       "status": "a",
       "news": "",
-      "score": 17.33
+      "score": 17.32
     },
     {
       "id": 429,
@@ -1121,7 +1121,7 @@
       "name": "João Pedro",
       "club": "Chelsea",
       "position": 4,
-      "price": 7.8,
+      "price": 7.9,
       "form": 3.8,
       "xgi_per90": 0.73,
       "fixture": "Newcastle",
@@ -1174,7 +1174,7 @@
       "difficulty": 3,
       "status": "a",
       "news": "",
-      "score": 16.74
+      "score": 16.73
     },
     {
       "id": 367,
@@ -1796,7 +1796,7 @@
       "name": "Ayari",
       "club": "Brighton",
       "position": 3,
-      "price": 5.2,
+      "price": 5.1,
       "form": 2.0,
       "xgi_per90": 0.37,
       "fixture": "Man Utd",
@@ -2194,7 +2194,7 @@
       "difficulty": 3,
       "status": "a",
       "news": "",
-      "score": 12.95
+      "score": 12.94
     },
     {
       "id": 74,
@@ -2231,7 +2231,7 @@
       "name": "Muñoz",
       "club": "Nott'm Forest",
       "position": 2,
-      "price": 5.2,
+      "price": 5.1,
       "form": 2.0,
       "xgi_per90": 0.17,
       "fixture": "Fulham",
@@ -2291,7 +2291,7 @@
       "name": "Dewsbury-Hall",
       "club": "Everton",
       "position": 3,
-      "price": 6.6,
+      "price": 6.5,
       "form": 3.5,
       "xgi_per90": 0.34,
       "fixture": "Leeds",
@@ -2299,14 +2299,14 @@
       "difficulty": 4,
       "status": "a",
       "news": "",
-      "score": 12.71
+      "score": 12.7
     },
     {
       "id": 60,
       "name": "Hill",
       "club": "Bournemouth",
       "position": 2,
-      "price": 6.0,
+      "price": 5.9,
       "form": 3.0,
       "xgi_per90": 0.13,
       "fixture": "Aston Villa",
@@ -2486,7 +2486,7 @@
       "name": "Belloumi",
       "club": "Hull City",
       "position": 3,
-      "price": 5.0,
+      "price": 4.9,
       "form": 2.2,
       "xgi_per90": 0.39,
       "fixture": "Sunderland",
@@ -2531,7 +2531,7 @@
       "name": "Tavernier",
       "club": "Bournemouth",
       "position": 3,
-      "price": 6.6,
+      "price": 6.5,
       "form": 1.7,
       "xgi_per90": 0.56,
       "fixture": "Aston Villa",
@@ -2606,7 +2606,7 @@
       "name": "Ndiaye",
       "club": "Man City",
       "position": 3,
-      "price": 5.6,
+      "price": 5.5,
       "form": 2.0,
       "xgi_per90": 0.42,
       "fixture": "Spurs",
@@ -2734,7 +2734,7 @@
       "difficulty": 4,
       "status": "a",
       "news": "",
-      "score": 11.91
+      "score": 11.92
     },
     {
       "id": 536,
@@ -2906,7 +2906,7 @@
       "name": "Evanilson",
       "club": "Bournemouth",
       "position": 4,
-      "price": 6.5,
+      "price": 6.4,
       "form": 1.5,
       "xgi_per90": 0.53,
       "fixture": "Aston Villa",
@@ -2942,8 +2942,8 @@
       "fixture": "Ipswich Town",
       "home": true,
       "difficulty": 2,
-      "status": "i",
-      "news": "Thigh injury - Expected back 2 Jan",
+      "status": "d",
+      "news": "Thigh injury - 50% chance of playing",
       "score": 11.65
     },
     {
@@ -2990,21 +2990,6 @@
       "status": "a",
       "news": "",
       "score": 11.56
-    },
-    {
-      "id": 336,
-      "name": "Okafor",
-      "club": "Leeds",
-      "position": 3,
-      "price": 5.6,
-      "form": 2.0,
-      "xgi_per90": 0.31,
-      "fixture": "Everton",
-      "home": true,
-      "difficulty": 3,
-      "status": "a",
-      "news": "",
-      "score": 11.55
     },
     {
       "id": 580,
@@ -3065,6 +3050,21 @@
       "status": "d",
       "news": "Knee injury - 75% chance of playing",
       "score": 11.49
+    },
+    {
+      "id": 336,
+      "name": "Okafor",
+      "club": "Leeds",
+      "position": 3,
+      "price": 5.6,
+      "form": 2.0,
+      "xgi_per90": 0.29,
+      "fixture": "Everton",
+      "home": true,
+      "difficulty": 3,
+      "status": "a",
+      "news": "",
+      "score": 11.45
     },
     {
       "id": 8,
@@ -3187,6 +3187,21 @@
       "score": 11.16
     },
     {
+      "id": 338,
+      "name": "Ampadu",
+      "club": "Leeds",
+      "position": 3,
+      "price": 5.3,
+      "form": 2.3,
+      "xgi_per90": 0.11,
+      "fixture": "Everton",
+      "home": true,
+      "difficulty": 3,
+      "status": "a",
+      "news": "",
+      "score": 11.15
+    },
+    {
       "id": 397,
       "name": "Semenyo",
       "club": "Man City",
@@ -3200,21 +3215,6 @@
       "status": "a",
       "news": "",
       "score": 11.15
-    },
-    {
-      "id": 338,
-      "name": "Ampadu",
-      "club": "Leeds",
-      "position": 3,
-      "price": 5.3,
-      "form": 2.3,
-      "xgi_per90": 0.11,
-      "fixture": "Everton",
-      "home": true,
-      "difficulty": 3,
-      "status": "a",
-      "news": "",
-      "score": 11.14
     },
     {
       "id": 67,
@@ -3335,6 +3335,21 @@
       "status": "a",
       "news": "",
       "score": 10.95
+    },
+    {
+      "id": 243,
+      "name": "Alcaraz",
+      "club": "Everton",
+      "position": 3,
+      "price": 4.7,
+      "form": 2.2,
+      "xgi_per90": 0.51,
+      "fixture": "Leeds",
+      "home": false,
+      "difficulty": 4,
+      "status": "a",
+      "news": "",
+      "score": 10.93
     },
     {
       "id": 47,
@@ -3560,21 +3575,6 @@
       "status": "a",
       "news": "",
       "score": 10.53
-    },
-    {
-      "id": 243,
-      "name": "Alcaraz",
-      "club": "Everton",
-      "position": 3,
-      "price": 4.7,
-      "form": 2.0,
-      "xgi_per90": 0.5,
-      "fixture": "Leeds",
-      "home": false,
-      "difficulty": 4,
-      "status": "a",
-      "news": "",
-      "score": 10.51
     },
     {
       "id": 108,
@@ -4007,8 +4007,8 @@
       "fixture": "Hull City",
       "home": true,
       "difficulty": 3,
-      "status": "d",
-      "news": "Unspecified injury - 50% chance of playing",
+      "status": "i",
+      "news": "Unspecified injury - Unknown return date",
       "score": 9.65
     },
     {
@@ -5357,8 +5357,8 @@
       "fixture": "Man Utd",
       "home": true,
       "difficulty": 2,
-      "status": "d",
-      "news": "Lack of match fitness - 50% chance of playing",
+      "status": "i",
+      "news": "Lack of match fitness - Expected back 5 Jan",
       "score": 8.0
     },
     {
@@ -5996,7 +5996,7 @@
       "name": "Fofana",
       "club": "Sunderland",
       "position": 3,
-      "price": 5.3,
+      "price": 5.2,
       "form": 0.2,
       "xgi_per90": 0.21,
       "fixture": "Hull City",
@@ -6941,7 +6941,7 @@
       "name": "J.Cuenca",
       "club": "Fulham",
       "position": 2,
-      "price": 4.4,
+      "price": 4.3,
       "form": 0.0,
       "xgi_per90": 0.02,
       "fixture": "Nott'm Forest",
@@ -7706,7 +7706,7 @@
       "name": "Samba",
       "club": "Man City",
       "position": 3,
-      "price": 4.4,
+      "price": 4.3,
       "form": 0.0,
       "xgi_per90": 0,
       "fixture": "Spurs",
@@ -7871,7 +7871,7 @@
       "name": "Grimes",
       "club": "Coventry City",
       "position": 3,
-      "price": 4.7,
+      "price": 4.6,
       "form": 0.7,
       "xgi_per90": 0.06,
       "fixture": "Liverpool",
