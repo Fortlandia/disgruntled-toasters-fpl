@@ -28,12 +28,12 @@
         "club_id": 5,
         "position": 2,
         "price": 5.9,
-        "minutes": 1461,
-        "form": 5.7,
-        "xgi_per90": 0.48,
+        "minutes": 1512,
+        "form": 6.7,
+        "xgi_per90": 0.5,
         "average_fixture_difficulty": 3.2,
         "fixtures_evaluated": 5,
-        "score": 19.41,
+        "score": 21.49,
         "already_owned": true,
         "club_full": false
       },
@@ -124,12 +124,12 @@
         "club_id": 5,
         "position": 3,
         "price": 6.4,
-        "minutes": 1600,
-        "form": 4.8,
-        "xgi_per90": 0.58,
+        "minutes": 1651,
+        "form": 5.0,
+        "xgi_per90": 0.59,
         "average_fixture_difficulty": 3.2,
         "fixtures_evaluated": 5,
-        "score": 18.1,
+        "score": 18.55,
         "already_owned": true,
         "club_full": false
       },
@@ -182,7 +182,7 @@
         "club_full": false
       }
     ],
-    "score": 198.04
+    "score": 200.57
   },
   "bench": [
     {

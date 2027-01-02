@@ -30,10 +30,10 @@
         "opponent": "Man Utd",
         "home": true,
         "difficulty": 2,
-        "expected_minutes": 81.2,
-        "xg90": 0.249,
-        "xa90": 0.233,
-        "projected_points": 5.78,
+        "expected_minutes": 79.6,
+        "xg90": 0.27,
+        "xa90": 0.229,
+        "projected_points": 5.89,
         "status": "a",
         "news": ""
       },
@@ -78,10 +78,10 @@
         "opponent": "Man Utd",
         "home": true,
         "difficulty": 2,
-        "expected_minutes": 88.9,
-        "xg90": 0.313,
-        "xa90": 0.267,
-        "projected_points": 5.17,
+        "expected_minutes": 86.9,
+        "xg90": 0.303,
+        "xa90": 0.288,
+        "projected_points": 5.09,
         "status": "a",
         "news": ""
       },
@@ -182,7 +182,7 @@
         "news": ""
       }
     ],
-    "projected_points": 50.9
+    "projected_points": 50.93
   },
   "bench": [
     {
@@ -259,10 +259,10 @@
     "opponent": "Man Utd",
     "home": true,
     "difficulty": 2,
-    "expected_minutes": 81.2,
-    "xg90": 0.249,
-    "xa90": 0.233,
-    "projected_points": 5.78,
+    "expected_minutes": 79.6,
+    "xg90": 0.27,
+    "xa90": 0.229,
+    "projected_points": 5.89,
     "status": "a",
     "news": ""
   },
